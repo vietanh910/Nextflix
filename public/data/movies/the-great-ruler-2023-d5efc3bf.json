@@ -9,7 +9,7 @@
   "year": 2023,
   "type": "anime",
   "status": "ongoing",
-  "episodeCurrent": "Tập 100",
+  "episodeCurrent": "Tập 101",
   "categories": [
     {
       "name": "Hành Động",
@@ -841,13 +841,21 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261120/MutjWuKK/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261120/MutjWuKK/index.m3u8"
+    },
+    {
+      "name": "Tập 101",
+      "slug": "tap-101",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261127/gmGVjo4v/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261127/gmGVjo4v/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "dai-chua-te-3d",
-      "episodeCount": 100,
+      "episodeCount": 101,
       "priority": 1
     }
   ],

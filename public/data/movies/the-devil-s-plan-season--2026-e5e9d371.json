@@ -8,8 +8,8 @@
   "thumbUrl": "https://phimimg.com/uploads/movies/20261112/ke-hoach-cua-quy-du-phan-3-thumb.webp",
   "year": 2026,
   "type": "series",
-  "status": "ongoing",
-  "episodeCurrent": "Tập 5",
+  "status": "completed",
+  "episodeCurrent": "Hoàn Tất (14/14)",
   "categories": [
     {
       "name": "Chính Kịch",
@@ -69,13 +69,85 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261112/l0azanLx/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261112/l0azanLx/index.m3u8"
+    },
+    {
+      "name": "Tập 06",
+      "slug": "tap-06",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/hzweElba/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261122/hzweElba/index.m3u8"
+    },
+    {
+      "name": "Tập 07",
+      "slug": "tap-07",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/kPYwL4bt/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261122/kPYwL4bt/index.m3u8"
+    },
+    {
+      "name": "Tập 08",
+      "slug": "tap-08",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/siSFLjJk/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261122/siSFLjJk/index.m3u8"
+    },
+    {
+      "name": "Tập 09",
+      "slug": "tap-09",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/9jI203jw/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261122/9jI203jw/index.m3u8"
+    },
+    {
+      "name": "Tập 10",
+      "slug": "tap-10",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/DKrZzQmx/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261122/DKrZzQmx/index.m3u8"
+    },
+    {
+      "name": "Tập 11",
+      "slug": "tap-11",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261129/5hZXgdae/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261129/5hZXgdae/index.m3u8"
+    },
+    {
+      "name": "Tập 12",
+      "slug": "tap-12",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261129/2lqeDVay/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261129/2lqeDVay/index.m3u8"
+    },
+    {
+      "name": "Tập 13",
+      "slug": "tap-13",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261129/jTcETBGM/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261129/jTcETBGM/index.m3u8"
+    },
+    {
+      "name": "Tập 14",
+      "slug": "tap-14",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261129/SRwfbCs5/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261129/SRwfbCs5/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "ke-hoach-cua-quy-du-phan-3",
-      "episodeCount": 5,
+      "episodeCount": 14,
       "priority": 1
     }
   ],

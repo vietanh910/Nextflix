@@ -5,39 +5,142 @@
   "totalPages": 16,
   "items": [
     {
-      "id": "her-in-frame-2026-af1ceace",
+      "id": "my-loong-2026-6bb9cc80",
       "source": "phimapi",
-      "slug": "em-trong-khung-anh",
-      "name": "Em Trong Khung Ảnh",
-      "originName": "Her in Frame",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261029/em-trong-khung-anh-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261029/em-trong-khung-anh-thumb.webp",
+      "slug": "du-thuong-long",
+      "name": "Dữ Thương Long",
+      "originName": "My Loong",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261022/du-thuong-long-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261022/du-thuong-long-thumb.webp",
       "year": 2026,
-      "type": "single",
+      "type": "series",
       "status": "completed",
-      "episodeCurrent": "Full",
+      "episodeCurrent": "Hoàn Tất (24/24)",
       "categories": [
         {
-          "name": "Tình Cảm",
-          "slug": "tinh-cam"
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Cổ Trang",
+          "slug": "co-trang"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Trung Quốc",
+          "slug": "trung-quoc"
+        }
+      ]
+    },
+    {
+      "id": "even-though-i-m-a-super--2026-7ffdd0df",
+      "source": "phimapi",
+      "slug": "du-toi-la-mot-co-gai-quy-toc-cuc-ky-nhut-nhat-toi-da-chap-nhan-loi-ca-cuoc-tu-vi-hon-phu-xao-quyet-cua-minh",
+      "name": "Dù Tôi Là Một Cô Gái Quý Tộc Cực Kỳ Nhút Nhát, Tôi Đã Chấp Nhận Lời Cá Cược Từ Vị Hôn Phu Xảo Quyệt Của Mình",
+      "originName": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261005/du-toi-la-mot-co-gai-quy-toc-cuc-ky-nhut-nhat-toi-da-chap-nhan-loi-ca-cuoc-tu-vi-hon-phu-xao-quyet-cua-minh-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261005/du-toi-la-mot-co-gai-quy-toc-cuc-ky-nhut-nhat-toi-da-chap-nhan-loi-ca-cuoc-tu-vi-hon-phu-xao-quyet-cua-minh-thumb.webp",
+      "year": 2026,
+      "type": "anime",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 8",
+      "categories": [
+        {
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
         },
         {
           "name": "Hài Hước",
           "slug": "hai-huoc"
         },
         {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
         },
         {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
         }
       ],
       "countries": [
         {
-          "name": "Thái Lan",
-          "slug": "thai-lan"
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "id": "the-child-2026-a12fdf05",
+      "source": "phimapi",
+      "slug": "dua-tre",
+      "name": "Đứa Trẻ",
+      "originName": "The Child",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261128/dua-tre-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261128/dua-tre-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Tây Ban Nha",
+          "slug": "tay-ban-nha"
+        }
+      ]
+    },
+    {
+      "id": "the-apothecary-diaries-s-2026-dc35c423",
+      "source": "phimapi",
+      "slug": "duoc-su-tu-su-phan-3",
+      "name": "Dược Sư Tự Sự (Phần 3)",
+      "originName": "The Apothecary Diaries (Season 3)",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261004/duoc-su-tu-su-phan-3-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261004/duoc-su-tu-su-phan-3-thumb.webp",
+      "year": 2026,
+      "type": "anime",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 9",
+      "categories": [
+        {
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Bí Ẩn",
+          "slug": "bi-an"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
         }
       ]
     },
@@ -79,39 +182,6 @@
       ]
     },
     {
-      "id": "gail-daughtry-and-the-ce-2026-624e31df",
-      "source": "phimapi",
-      "slug": "gail-daughtry-va-tam-ve-ngoai-tinh-voi-nguoi-noi-tieng",
-      "name": "Gail Daughtry Và Tấm Vé Ngoại Tình Với Người Nổi Tiếng",
-      "originName": "Gail Daughtry And The Celebrity Sex Pass",
-      "posterUrl": "https://phimimg.com/uploads/movies/20260815/gail-daughtry-va-tam-ve-quan-he-voi-nguoi-noi-tieng-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20260815/gail-daughtry-va-tam-ve-quan-he-voi-nguoi-noi-tieng-thumb.webp",
-      "year": 2026,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
       "id": "sixth-sense-b-side-2026-58b9a33c",
       "source": "phimapi",
       "slug": "giac-quan-thu-sau-mat-trai",
@@ -121,8 +191,8 @@
       "thumbUrl": "https://phimimg.com/uploads/movies/20260917/giac-quan-thu-sau-mat-trai-thumb.webp",
       "year": 2026,
       "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 9",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (10/10)",
       "categories": [
         {
           "name": "Hài Hước",
@@ -215,43 +285,6 @@
       ]
     },
     {
-      "id": "the-long-watch-2026-bcd3d2db",
-      "source": "phimapi",
-      "slug": "giao-phong",
-      "name": "Giao Phong",
-      "originName": "The Long Watch",
-      "posterUrl": "https://phimimg.com/uploads/movies/20260908/giao-phong-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20260908/giao-phong-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (40/40)",
-      "categories": [
-        {
-          "name": "Bí Ẩn",
-          "slug": "bi-an"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        },
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
-        }
-      ]
-    },
-    {
       "id": "lovex3-2026-d895f8a4",
       "source": "phimapi",
       "slug": "giao-trinh-tinh-yeu-bat-buoc",
@@ -261,8 +294,8 @@
       "thumbUrl": "https://phimimg.com/uploads/movies/20260818/giao-trinh-tinh-yeu-bat-buoc-thumb.webp",
       "year": 2026,
       "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 14",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (15/15)",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -314,6 +347,35 @@
         {
           "name": "AR",
           "slug": "ar"
+        }
+      ]
+    },
+    {
+      "id": "black-realm-2026-48b78b18",
+      "source": "phimapi",
+      "slug": "hac-canh",
+      "name": "Hắc Cảnh",
+      "originName": "Black Realm",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261129/hac-canh-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261129/hac-canh-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 6",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Trung Quốc",
+          "slug": "trung-quoc"
         }
       ]
     },
@@ -555,7 +617,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 18",
+      "episodeCurrent": "Tập 20",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -592,7 +654,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 7",
+      "episodeCurrent": "Tập 8",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -648,51 +710,6 @@
       ]
     },
     {
-      "id": "forgotten-island-2026-70c93ae1",
-      "source": "phimapi",
-      "slug": "hon-dao-quen-lang",
-      "name": "Hòn Đảo Quên Lãng",
-      "originName": "Forgotten Island",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261030/hon-dao-quen-lang-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261030/hon-dao-quen-lang-thumb.webp",
-      "year": 2026,
-      "type": "anime",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Hoạt Hình",
-          "slug": "hoat-hinh"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Gia Đình",
-          "slug": "gia-dinh"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
       "id": "horror-collector-2026-0a348b99",
       "source": "phimapi",
       "slug": "horror-collector-kyoufu-collector",
@@ -740,7 +757,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 17",
+      "episodeCurrent": "Tập 21",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -759,39 +776,6 @@
       ]
     },
     {
-      "id": "legend-of-the-white-drag-2026-02d2d4f4",
-      "source": "phimapi",
-      "slug": "huyen-thoai-bach-long",
-      "name": "Huyền Thoại Bạch Long",
-      "originName": "Legend Of The White Dragon",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261027/huyen-thoai-bach-long-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261027/huyen-thoai-bach-long-thumb.webp",
-      "year": 2026,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
       "id": "tougen-anki-season-2-2026-dfd6334d",
       "source": "phimapi",
       "slug": "huyet-quy-hon-chien-phan-2",
@@ -802,7 +786,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 8",
+      "episodeCurrent": "Tập 9",
       "categories": [
         {
           "name": "Hoạt Hình",

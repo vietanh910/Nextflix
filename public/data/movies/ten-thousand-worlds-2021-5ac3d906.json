@@ -9,7 +9,7 @@
   "year": 2021,
   "type": "anime",
   "status": "ongoing",
-  "episodeCurrent": "Tập 502",
+  "episodeCurrent": "Tập 504",
   "categories": [
     {
       "name": "Chính Kịch",
@@ -4033,13 +4033,29 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/MgyyPlKI/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261122/MgyyPlKI/index.m3u8"
+    },
+    {
+      "name": "Tập 503",
+      "slug": "tap-503",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261124/5OLQIdee/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261124/5OLQIdee/index.m3u8"
+    },
+    {
+      "name": "Tập 504",
+      "slug": "tap-504",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/8TMFNu6O/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261128/8TMFNu6O/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "van-gioi-doc-ton",
-      "episodeCount": 499,
+      "episodeCount": 501,
       "priority": 1
     }
   ],

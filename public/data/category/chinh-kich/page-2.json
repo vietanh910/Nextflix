@@ -2,8 +2,103 @@
   "slug": "chinh-kich",
   "name": "Chính Kịch",
   "page": 2,
-  "totalPages": 14,
+  "totalPages": 15,
   "items": [
+    {
+      "id": "the-story-untold-2026-915acfa3",
+      "source": "phimapi",
+      "slug": "cau-chuyen-khong-ai-biet",
+      "name": "Câu Chuyện Không Ai Biết",
+      "originName": "The Story Untold",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261126/cau-chuyen-khong-ai-biet-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261126/cau-chuyen-khong-ai-biet-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 7",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Trung Quốc",
+          "slug": "trung-quoc"
+        }
+      ]
+    },
+    {
+      "id": "a-story-of-derry-2026-af90da88",
+      "source": "phimapi",
+      "slug": "cau-chuyen-ve-derry",
+      "name": "Câu Chuyện Về Derry",
+      "originName": "A Story of Derry",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261109/cau-chuyen-ve-derry-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261109/cau-chuyen-ve-derry-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
+        },
+        {
+          "name": "Bí Ẩn",
+          "slug": "bi-an"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
+        }
+      ]
+    },
+    {
+      "id": "teach-me-touch-me-2026-59b466ea",
+      "source": "phimapi",
+      "slug": "cham-vao-anh-day-toi-cach-yeu",
+      "name": "Chạm Vào Anh / Dạy Tôi Cách Yêu",
+      "originName": "Teach Me, Touch Me",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261023/cham-vao-anh-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261023/cham-vao-anh-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 6",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Thái Lan",
+          "slug": "thai-lan"
+        }
+      ]
+    },
     {
       "id": "chiaroscuro-2026-fcada638",
       "source": "phimapi",
@@ -51,7 +146,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 14",
+      "episodeCurrent": "Tập 16",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -70,35 +165,6 @@
       ]
     },
     {
-      "id": "street-world-fighter-dir-2026-e566d9d9",
-      "source": "phimapi",
-      "slug": "chien-binh-duong-pho-dai-chien-bien-dao",
-      "name": "Chiến Binh Đường Phố: Đại Chiến Biên Đạo",
-      "originName": "Street World Fighter: Directors' War",
-      "posterUrl": "https://phimimg.com/uploads/movies/20260905/chien-binh-duong-pho-dai-chien-bien-dao-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20260905/chien-binh-duong-pho-dai-chien-bien-dao-thumb.webp",
-      "year": 2026,
-      "type": "tvshow",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (9/9)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Hàn Quốc",
-          "slug": "han-quoc"
-        }
-      ]
-    },
-    {
       "id": "fx-fighter-kurumi-chan-2026-fcd32bab",
       "source": "phimapi",
       "slug": "chien-binh-ngoai-hoi-kurumi-chan",
@@ -109,7 +175,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 8",
+      "episodeCurrent": "Tập 9",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -132,35 +198,6 @@
         {
           "name": "Nhật Bản",
           "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "street-restaurant-fighte-2026-5b5511a0",
-      "source": "phimapi",
-      "slug": "chien-than-quan-an-duong-pho",
-      "name": "Chiến Thần Quán Ăn Đường Phố",
-      "originName": "Street Restaurant Fighter",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261027/chien-than-quan-an-duong-pho-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261027/chien-than-quan-an-duong-pho-thumb.webp",
-      "year": 2026,
-      "type": "tvshow",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (12/12)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Hàn Quốc",
-          "slug": "han-quoc"
         }
       ]
     },
@@ -206,47 +243,6 @@
       ]
     },
     {
-      "id": "the-dog-stars-2026-7d643578",
-      "source": "phimapi",
-      "slug": "chom-sao-bat-diet",
-      "name": "Chòm Sao Bất Diệt",
-      "originName": "The Dog Stars",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261027/chom-sao-bat-diet-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261027/chom-sao-bat-diet-thumb.webp",
-      "year": 2026,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
       "id": "a-good-day-to-ascend-2026-ea311ea6",
       "source": "phimapi",
       "slug": "chon-ngay-phi-thang",
@@ -257,7 +253,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 21",
+      "episodeCurrent": "Tập 22",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -397,7 +393,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 8",
+      "episodeCurrent": "Tập 9",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -461,6 +457,35 @@
       ]
     },
     {
+      "id": "she-can-see-2026-7adabbd5",
+      "source": "phimapi",
+      "slug": "co-ay-nhin-thay-duoc",
+      "name": "Cô Ấy Nhìn Thấy Được",
+      "originName": "She Can See",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261123/co-ay-nhin-thay-duoc-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261123/co-ay-nhin-thay-duoc-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (12/12)",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Trung Quốc",
+          "slug": "trung-quoc"
+        }
+      ]
+    },
+    {
       "id": "kong-tao-2026-f5f8e3e7",
       "source": "phimapi",
       "slug": "co-thuat-hac-ngai",
@@ -498,6 +523,35 @@
         {
           "name": "Malaysia",
           "slug": "malaysia"
+        }
+      ]
+    },
+    {
+      "id": "the-silent-storm-2026-62a03391",
+      "source": "phimapi",
+      "slug": "coc-vu",
+      "name": "Cốc Vũ",
+      "originName": "The Silent Storm",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261126/coc-vu-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261126/coc-vu-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (30/30)",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Trung Quốc",
+          "slug": "trung-quoc"
         }
       ]
     },
@@ -545,7 +599,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 1",
+      "episodeCurrent": "Tập 4",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -636,7 +690,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 17",
+      "episodeCurrent": "Tập 22",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -702,7 +756,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 11",
+      "episodeCurrent": "Tập 12",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -743,7 +797,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 7",
+      "episodeCurrent": "Tập 8",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -762,72 +816,6 @@
         {
           "name": "Nhật Bản",
           "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "political-lupin-2026-bb492247",
-      "source": "phimapi",
-      "slug": "dao-chich-chinh-truong",
-      "name": "Đạo Chích Chính Trường",
-      "originName": "Political Lupin",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261024/dao-chich-chinh-truong-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261024/dao-chich-chinh-truong-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 5",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "love-bound-2026-09fa0b7d",
-      "source": "phimapi",
-      "slug": "dau-an-tinh-yeu",
-      "name": "Dấu Ấn Tình Yêu",
-      "originName": "Love Bound",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261117/dau-an-tinh-yeu-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261117/dau-an-tinh-yeu-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 2",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        },
-        {
-          "name": "Tình Cảm",
-          "slug": "tinh-cam"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Thái Lan",
-          "slug": "thai-lan"
         }
       ]
     }

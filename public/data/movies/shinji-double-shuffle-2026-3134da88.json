@@ -1,0 +1,67 @@
+{
+  "id": "shinji-double-shuffle-2026-3134da88",
+  "source": "phimapi",
+  "slug": "tam-co",
+  "name": "Tâm Cơ",
+  "originName": "Shinji: Double Shuffle",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261126/tam-co-poster.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261126/tam-co-thumb.webp",
+  "year": 2026,
+  "type": "series",
+  "status": "ongoing",
+  "episodeCurrent": "Tập 2",
+  "categories": [
+    {
+      "name": "Chính Kịch",
+      "slug": "chinh-kich"
+    },
+    {
+      "name": "Khoa Học",
+      "slug": "khoa-hoc"
+    },
+    {
+      "name": "Viễn Tưởng",
+      "slug": "vien-tuong"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Đài Loan",
+      "slug": "dai-loan"
+    },
+    {
+      "name": "Nhật Bản",
+      "slug": "nhat-ban"
+    }
+  ],
+  "description": "<p>Là người thừa kế của một gia tộc quyền thế, Phạm Khương Duệ Thần từ nhỏ đã bị cuốn vào vòng xoáy tranh giành quyền lực, sớm biết dùng mưu kế để tự bảo vệ mình. Thế nhưng, tình yêu cố chấp dành cho chú bảy Phạm Duy Hạ, nhỏ hơn mình một tuổi, lại là nước cờ sai lầm duy nhất của anh.</p>",
+  "quality": "FHD",
+  "lang": "Vietsub",
+  "episodes": [
+    {
+      "name": "Tập 01",
+      "slug": "tap-01",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261126/24Qut8E6/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261126/24Qut8E6/index.m3u8"
+    },
+    {
+      "name": "Tập 02",
+      "slug": "tap-02",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261126/DKkzn3gn/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261126/DKkzn3gn/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "tam-co",
+      "episodeCount": 2,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}

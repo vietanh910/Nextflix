@@ -9,7 +9,7 @@
   "year": 2010,
   "type": "tvshow",
   "status": "ongoing",
-  "episodeCurrent": "Tập 827",
+  "episodeCurrent": "Tập 828",
   "categories": [
     {
       "name": "Chính Kịch",
@@ -5341,13 +5341,21 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261117/plVZCGqm/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261117/plVZCGqm/index.m3u8"
+    },
+    {
+      "name": "Tập 828",
+      "slug": "tap-828",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261126/xZZH8qpc/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261126/xZZH8qpc/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "thu-thach-than-tuong",
-      "episodeCount": 664,
+      "episodeCount": 665,
       "priority": 1
     }
   ],

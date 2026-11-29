@@ -15,7 +15,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 3",
+      "episodeCurrent": "Tập 4",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -79,25 +79,29 @@
       ]
     },
     {
-      "id": "the-cycle-2026-4eb4c2ad",
+      "id": "the-trials-of-karen-read-2026-8431431b",
       "source": "phimapi",
-      "slug": "vong-toi-loi-vong-lap-dinh-menh",
-      "name": "Vòng Tội Lỗi / Vòng Lặp Định Mệnh",
-      "originName": "The Cycle",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261028/vong-toi-loi-vong-lap-dinh-menh-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261028/vong-toi-loi-vong-lap-dinh-menh-thumb.webp",
+      "slug": "vu-an-karen-read",
+      "name": "Vụ Án Karen Read",
+      "originName": "The Trials Of Karen Read",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261125/vu-an-karen-read-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261125/vu-an-karen-read-thumb.webp",
       "year": 2026,
-      "type": "single",
+      "type": "series",
       "status": "completed",
-      "episodeCurrent": "Full",
+      "episodeCurrent": "Hoàn Tất (3/3)",
       "categories": [
         {
           "name": "Hình Sự",
           "slug": "hinh-su"
         },
         {
-          "name": "Kinh Dị",
-          "slug": "kinh-di"
+          "name": "Tài Liệu",
+          "slug": "tai-lieu"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
         },
         {
           "name": "Tâm Lý",
@@ -106,12 +110,41 @@
       ],
       "countries": [
         {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
+          "name": "Mỹ",
+          "slug": "my"
+        }
+      ]
+    },
+    {
+      "id": "under-siege-2026-893d9315",
+      "source": "phimapi",
+      "slug": "vu-tan-cong-cung-tu-phap",
+      "name": "Vụ Tấn Công Cung Tư Pháp",
+      "originName": "Under Siege",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261126/vu-tan-cong-cung-tu-phap-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261126/vu-tan-cong-cung-tu-phap-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (8/8)",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
         },
         {
-          "name": "Anh",
-          "slug": "anh"
+          "name": "Hình Sự",
+          "slug": "hinh-su"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Colombia",
+          "slug": "colombia"
         }
       ]
     },
@@ -200,7 +233,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 20",
+      "episodeCurrent": "Tập 21",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -233,7 +266,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 21",
+      "episodeCurrent": "Tập 24",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -361,7 +394,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 13",
+      "episodeCurrent": "Tập 15",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -434,8 +467,8 @@
       "thumbUrl": "https://phimimg.com/uploads/movies/20260915/yeu-nham-canh-sat-thanh-tra-theer-yeu-dau-thumb.webp",
       "year": 2026,
       "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 11",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (12/12)",
       "categories": [
         {
           "name": "Hài Hước",
@@ -505,7 +538,7 @@
       "year": 2025,
       "type": "tvshow",
       "status": "ongoing",
-      "episodeCurrent": "Tập 65",
+      "episodeCurrent": "Tập 67",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -583,7 +616,7 @@
       "year": 2025,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 19",
+      "episodeCurrent": "Tập 20",
       "categories": [
         {
           "name": "Hài Hước",
@@ -606,43 +639,34 @@
       ]
     },
     {
-      "id": "secret-delivery-2025-4b3734f6",
+      "id": "the-bride-2025-e5c0adf5",
       "source": "phimapi",
-      "slug": "chuyen-giao-hang-bi-mat",
-      "name": "Chuyến Giao Hàng Bí Mật",
-      "originName": "Secret Delivery",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261029/chuyen-giao-hang-bi-mat-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261029/chuyen-giao-hang-bi-mat-thumb.webp",
+      "slug": "co-dau-ma",
+      "name": "Cô Dâu Ma",
+      "originName": "The Bride",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261128/co-dau-ma-poster.webp",
       "year": 2025,
       "type": "single",
       "status": "completed",
       "episodeCurrent": "Full",
       "categories": [
         {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
         },
         {
           "name": "Tâm Lý",
           "slug": "tam-ly"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
         }
       ],
       "countries": [
         {
-          "name": "Séc",
-          "slug": "sec"
-        },
-        {
-          "name": "Slovakia",
-          "slug": "slovakia"
-        },
-        {
-          "name": "Serbia",
-          "slug": "serbia"
+          "name": "Việt Nam",
+          "slug": "viet-nam"
         }
       ]
     },
@@ -684,29 +708,33 @@
       ]
     },
     {
-      "id": "the-lake-2025-b16967d4",
+      "id": "reclaim-2025-53d6fa5d",
       "source": "phimapi",
-      "slug": "duoi-day-ho",
-      "name": "Dưới Đáy Hồ",
-      "originName": "The Lake",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261030/duoi-day-ho-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261030/duoi-day-ho-thumb.webp",
+      "slug": "doat-lai",
+      "name": "Đoạt Lại",
+      "originName": "Reclaim",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261129/doat-lai-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261129/doat-lai-thumb.webp",
       "year": 2025,
-      "type": "single",
+      "type": "series",
       "status": "completed",
-      "episodeCurrent": "Full",
+      "episodeCurrent": "Hoàn Tất (16/16)",
       "categories": [
-        {
-          "name": "Kinh Dị",
-          "slug": "kinh-di"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
         {
           "name": "Chính Kịch",
           "slug": "chinh-kich"
+        },
+        {
+          "name": "Bí Ẩn",
+          "slug": "bi-an"
+        },
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Phiêu Lưu",
+          "slug": "phieu-luu"
         },
         {
           "name": "Tâm Lý",
@@ -715,37 +743,8 @@
       ],
       "countries": [
         {
-          "name": "Việt Nam",
-          "slug": "viet-nam"
-        }
-      ]
-    },
-    {
-      "id": "die-my-love-2025-f2f1e2e9",
-      "source": "phimapi",
-      "slug": "em-se-khu-anh",
-      "name": "Em Sẽ Khử Anh",
-      "originName": "Die My Love",
-      "posterUrl": "https://phimimg.com/upload/vod/20251209-1/de19f1954904beeef2e80e0c1231ea65.jpg",
-      "thumbUrl": "https://phimimg.com/upload/vod/20251209-1/ba3c483bc32c9dfb6e3ba2732bf4875a.jpg",
-      "year": 2025,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
+          "name": "Thái Lan",
+          "slug": "thai-lan"
         }
       ]
     },
@@ -779,16 +778,50 @@
       ]
     },
     {
-      "id": "so-close-so-far-2025-ce3c4f44",
+      "id": "final-destination-bloodl-2025-f66ad9e7",
       "source": "phimapi",
-      "slug": "khoang-cach-mong-manh",
-      "name": "Khoảng Cách Mong Manh",
-      "originName": "So Close, So Far",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261029/khoang-cach-mong-manh-poster.webp",
+      "slug": "luoi-hai-tu-than-huyet-thong",
+      "name": "Lưỡi Hái Tử Thần: Huyết thống",
+      "originName": "Final Destination Bloodlines",
+      "posterUrl": "https://phimimg.com/upload/vod/20250519-1/a2d2f2834b4b34f20b0c3bb7e26a9e73.jpg",
+      "thumbUrl": "https://phimimg.com/upload/vod/20250519-1/872f6d309a41198178ccfa786a09b23f.jpg",
       "year": 2025,
       "type": "single",
       "status": "completed",
       "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
+        },
+        {
+          "name": "Bí Ẩn",
+          "slug": "bi-an"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
+        }
+      ]
+    },
+    {
+      "id": "stranded-with-my-mother--2025-9898e39d",
+      "source": "phimapi",
+      "slug": "mac-ket-voi-me-thong-gia-phan-2",
+      "name": "Mắc Kẹt Với Mẹ Thông Gia (Phần 2)",
+      "originName": "Stranded With My Mother-in-Law (Season 2)",
+      "posterUrl": "https://phimimg.com/upload/vod/20251215-1/fd7f6d843f6445006b9f9baa068cdf57.jpg",
+      "thumbUrl": "https://phimimg.com/upload/vod/20251215-1/f20661e475e3f06eb00f7bb89a9d6eda.jpg",
+      "year": 2025,
+      "type": "tvshow",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (8/8)",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -801,45 +834,8 @@
       ],
       "countries": [
         {
-          "name": "Hồng Kông",
-          "slug": "hong-kong"
-        },
-        {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
-        }
-      ]
-    },
-    {
-      "id": "whoever-steals-this-book-2025-a86cdcdf",
-      "source": "phimapi",
-      "slug": "loi-nguyen-thu-vien-mikura",
-      "name": "Lời Nguyền Thư Viện Mikura",
-      "originName": "Whoever Steals This Book",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261030/loi-nguyen-thu-vien-mikura-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261030/loi-nguyen-thu-vien-mikura-thumb.webp",
-      "year": 2025,
-      "type": "anime",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Hoạt Hình",
-          "slug": "hoat-hinh"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
+          "name": "Brazil",
+          "slug": "brazil"
         }
       ]
     }

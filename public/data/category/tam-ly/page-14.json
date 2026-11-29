@@ -5,29 +5,54 @@
   "totalPages": 16,
   "items": [
     {
-      "id": "lupin-season-2-2021-25091380",
+      "id": "doom-at-your-service-2021-f6522020",
       "source": "phimapi",
-      "slug": "sieu-trom-lupin-phan-2",
-      "name": "Siêu Trộm Lupin (Phần 2)",
-      "originName": "Lupin (Season 2)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261024/lupin-phan-2-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261024/lupin-phan-2-thumb.webp",
+      "slug": "mot-ngay-no-ke-huy-diet-go-cua-nha-toi",
+      "name": "Một Ngày Nọ Kẻ Huỷ Diệt Gõ Cửa Nhà Tôi",
+      "originName": "Doom At Your Service",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261031/mot-ngay-no-ke-huy-diet-go-cua-nha-toi-poster.webp",
+      "thumbUrl": "https://phimimg.com/upload/vod/20241015-1/ab7837d2df24cba3c0a8cd23476e4206.jpg",
       "year": 2021,
       "type": "series",
       "status": "completed",
-      "episodeCurrent": "Hoàn Tất (5/5)",
+      "episodeCurrent": "Hoàn Tất (16/16)",
       "categories": [
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
-        },
         {
           "name": "Chính Kịch",
           "slug": "chinh-kich"
         },
         {
-          "name": "Bí Ẩn",
-          "slug": "bi-an"
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Hàn Quốc",
+          "slug": "han-quoc"
+        }
+      ]
+    },
+    {
+      "id": "governance-2021-191f5459",
+      "source": "phimapi",
+      "slug": "quan-tri",
+      "name": "Quản Trị",
+      "originName": "Governance",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261107/quan-tri-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261107/quan-tri-thumb.webp",
+      "year": 2021,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
         },
         {
           "name": "Tâm Lý",
@@ -38,6 +63,76 @@
         {
           "name": "Pháp",
           "slug": "phap"
+        },
+        {
+          "name": "Ý",
+          "slug": "y"
+        }
+      ]
+    },
+    {
+      "id": "power-book-ii-ghost-seas-2021-da993ddf",
+      "source": "phimapi",
+      "slug": "quyen-luc-quyen-ii-bong-ma-phan-2",
+      "name": "Quyền Lực Quyển II: Bóng Ma (Phần 2)",
+      "originName": "Power Book II: Ghost (Season 2)",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-quyen-ii-bong-ma-phan-2-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-quyen-ii-bong-ma-phan-2-thumb.webp",
+      "year": 2021,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (10/10)",
+      "categories": [
+        {
+          "name": "Hình Sự",
+          "slug": "hinh-su"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
+        }
+      ]
+    },
+    {
+      "id": "power-book-iii-raising-k-2021-0efdbc73",
+      "source": "phimapi",
+      "slug": "quyen-luc-quyen-iii-nuoi-day-kanan-phan-1",
+      "name": "Quyền Lực Quyển III: Nuôi Dạy Kanan (Phần 1)",
+      "originName": "Power Book III: Raising Kanan (Season 1)",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-quyen-iii-nuoi-day-kanan-phan-1-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-quyen-iii-nuoi-day-kanan-phan-1-thumb.webp",
+      "year": 2021,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (10/10)",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Hình Sự",
+          "slug": "hinh-su"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
         }
       ]
     },
@@ -108,43 +203,6 @@
       ]
     },
     {
-      "id": "ainu-mosir-2020-2d615194",
-      "source": "phimapi",
-      "slug": "ainu-mosir",
-      "name": "Ainu Mosir",
-      "originName": "Ainu Mosir",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261029/ainu-mosir-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261029/ainu-mosir-thumb.webp",
-      "year": 2020,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
-        },
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
-        },
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
       "id": "the-2nd-2020-b32af370",
       "source": "phimapi",
       "slug": "la-phieu-giai-cuu",
@@ -211,21 +269,21 @@
       ]
     },
     {
-      "id": "perfect-and-casual-2020-fa594eb6",
+      "id": "moonlight-romance-2020-f6ff322d",
       "source": "phimapi",
-      "slug": "quy-ong-hoan-hao-va-co-nang-tam-duoc",
-      "name": "Quý Ông Hoàn Hảo Và Cô Nàng Tạm Được",
-      "originName": "Perfect And Casual",
-      "posterUrl": "https://phimimg.com/upload/vod/20240116-1/9df6b55da47fc43179bfc9466e78c573.jpg",
-      "thumbUrl": "https://phimimg.com/upload/vod/20240116-1/275557ede4ac51b15f0d63cb514c063a.jpg",
+      "slug": "moi-tinh-troi-ban",
+      "name": "Mối Tình Trời Ban",
+      "originName": "Moonlight Romance",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261125/moi-tinh-troi-ban-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261125/moi-tinh-troi-ban-thumb.webp",
       "year": 2020,
       "type": "series",
       "status": "completed",
       "episodeCurrent": "Hoàn Tất (24/24)",
       "categories": [
         {
-          "name": "Tình Cảm",
-          "slug": "tinh-cam"
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
         },
         {
           "name": "Tâm Lý",
@@ -234,8 +292,8 @@
       ],
       "countries": [
         {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
+          "name": "Đài Loan",
+          "slug": "dai-loan"
         }
       ]
     },
@@ -269,39 +327,6 @@
         {
           "name": "Âu Mỹ",
           "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "the-soul-of-a-warrior-2020-cc4e2710",
-      "source": "phimapi",
-      "slug": "tuyet-the-chien-hon-2020",
-      "name": "Tuyệt Thế Chiến Hồn",
-      "originName": "The Soul Of A Warrior",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261030/tuyet-the-chien-hon-2020-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261030/tuyet-the-chien-hon-2020-thumb.webp",
-      "year": 2020,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
         }
       ]
     },
@@ -362,6 +387,39 @@
         {
           "name": "Chính Kịch",
           "slug": "chinh-kich"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
+        }
+      ]
+    },
+    {
+      "id": "danny-go-season-1-2019-c6e8d0a5",
+      "source": "phimapi",
+      "slug": "danny-go-phan-1",
+      "name": "Danny Go! (Phần 1)",
+      "originName": "Danny Go! (Season 1)",
+      "posterUrl": "https://phimimg.com/uploads/movies/20260831/danny-go-phan-1-poster.webp",
+      "thumbUrl": "https://phimimg.com/upload/vod/20260406-1/9ec2a74b05058fb3980e7f0419585bae.jpg",
+      "year": 2019,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (5/5)",
+      "categories": [
+        {
+          "name": "Trẻ Em",
+          "slug": "tre-em"
         },
         {
           "name": "Hài Hước",
@@ -487,39 +545,6 @@
       ]
     },
     {
-      "id": "yummy-2019-dda135b6",
-      "source": "phimapi",
-      "slug": "tham-my-vien-chet-choc",
-      "name": "Thẩm Mỹ Viện Chết Chóc",
-      "originName": "Yummy",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261030/tham-my-vien-chet-choc-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261030/tham-my-vien-chet-choc-thumb.webp",
-      "year": 2019,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Kinh Dị",
-          "slug": "kinh-di"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Bỉ",
-          "slug": "bi"
-        }
-      ]
-    },
-    {
       "id": "my-strange-hero-2018-36f2e659",
       "source": "phimapi",
       "slug": "bok-soo-tro-ve",
@@ -582,43 +607,6 @@
         {
           "name": "Âu Mỹ",
           "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "rafael-2018-8faf6f80",
-      "source": "phimapi",
-      "slug": "rafael",
-      "name": "Rafael",
-      "originName": "Rafaël",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261029/rafael-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261029/rafael-thumb.webp",
-      "year": 2018,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Bỉ",
-          "slug": "bi"
-        },
-        {
-          "name": "Croatia",
-          "slug": "croatia"
-        },
-        {
-          "name": "Hà Lan",
-          "slug": "ha-lan"
         }
       ]
     },

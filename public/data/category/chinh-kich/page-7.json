@@ -2,7 +2,7 @@
   "slug": "chinh-kich",
   "name": "Chính Kịch",
   "page": 7,
-  "totalPages": 14,
+  "totalPages": 15,
   "items": [
     {
       "id": "ha-chan-shake-your-booty-2026-88d0eb76",
@@ -54,8 +54,8 @@
       "posterUrl": "https://phimimg.com/uploads/movies/20261105/sat-nhan-tham-lang-poster.webp",
       "year": 2026,
       "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 6",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (8/8)",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -150,7 +150,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 7",
+      "episodeCurrent": "Tập 8",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -173,43 +173,6 @@
         {
           "name": "Nhật Bản",
           "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "lupin-season-4-2026-9811ded2",
-      "source": "phimapi",
-      "slug": "sieu-trom-lupin-phan-4",
-      "name": "Siêu Trộm Lupin (Phần 4)",
-      "originName": "Lupin (Season 4)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261024/lupin-phan-4-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261024/lupin-phan-4-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (8/8)",
-      "categories": [
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Bí Ẩn",
-          "slug": "bi-an"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Pháp",
-          "slug": "phap"
         }
       ]
     },
@@ -395,6 +358,43 @@
       ]
     },
     {
+      "id": "shinji-double-shuffle-2026-3134da88",
+      "source": "phimapi",
+      "slug": "tam-co",
+      "name": "Tâm Cơ",
+      "originName": "Shinji: Double Shuffle",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261126/tam-co-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261126/tam-co-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 2",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Đài Loan",
+          "slug": "dai-loan"
+        },
+        {
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
       "id": "brawlers-2026-ea1b4bb0",
       "source": "phimapi",
       "slug": "tay-dam-thue",
@@ -471,7 +471,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 7",
+      "episodeCurrent": "Tập 8",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -490,6 +490,35 @@
         {
           "name": "Nhật Bản",
           "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-i-crowned-2026-ece8a2a6",
+      "source": "phimapi",
+      "slug": "than-nguyen-vi-be-ha",
+      "name": "Thần Nguyện Vì Bệ Hạ",
+      "originName": "The Prince I Crowned",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261123/than-nguyen-vi-be-ha-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261123/than-nguyen-vi-be-ha-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 2",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Việt Nam",
+          "slug": "viet-nam"
         }
       ]
     },
@@ -531,6 +560,35 @@
         {
           "name": "Trung Quốc",
           "slug": "trung-quoc"
+        }
+      ]
+    },
+    {
+      "id": "the-hunchback-soul-of-pa-2026-91765ecf",
+      "source": "phimapi",
+      "slug": "thang-gu-linh-hon-cua-paris",
+      "name": "Thằng Gù, Linh Hồn Của Paris",
+      "originName": "The Hunchback, Soul of Paris",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261128/thang-gu-linh-hon-cua-paris-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261128/thang-gu-linh-hon-cua-paris-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Pháp",
+          "slug": "phap"
         }
       ]
     },
@@ -578,7 +636,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 18",
+      "episodeCurrent": "Tập 24",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -669,7 +727,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 16",
+      "episodeCurrent": "Tập 17",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -721,17 +779,17 @@
       ]
     },
     {
-      "id": "tigers-sniff-the-rose-2026-b6c93897",
+      "id": "daughter-of-a-concubine-2026-0fd87acd",
       "source": "phimapi",
-      "slug": "thuong-cong-chua",
-      "name": "Thượng Công Chúa",
-      "originName": "Tigers Sniff the Rose",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261024/thuong-cong-chua-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261024/thuong-cong-chua-thumb.webp",
+      "slug": "thu-nu",
+      "name": "Thứ Nữ",
+      "originName": "Daughter Of A Concubine",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261125/thu-nu-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261125/thu-nu-thumb.webp",
       "year": 2026,
       "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (40/40)",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 12",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -740,64 +798,6 @@
         {
           "name": "Cổ Trang",
           "slug": "co-trang"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
-        }
-      ]
-    },
-    {
-      "id": "rise-of-the-underdog-2026-82bf0635",
-      "source": "phimapi",
-      "slug": "tien-phong-dan-dau",
-      "name": "Tiên Phong Dẫn Đầu",
-      "originName": "Rise Of The Underdog",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261115/tien-phong-dan-dau-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261115/tien-phong-dan-dau-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 19",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
-        }
-      ]
-    },
-    {
-      "id": "small-town-remedy-2026-5d9ce172",
-      "source": "phimapi",
-      "slug": "tieu-thanh-luong-phuong",
-      "name": "Tiểu Thành Lương Phương",
-      "originName": "Small Town Remedy",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261022/tieu-thanh-luong-phuong-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261022/tieu-thanh-luong-phuong-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (29/29)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
         },
         {
           "name": "Tâm Lý",

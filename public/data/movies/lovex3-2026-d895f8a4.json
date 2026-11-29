@@ -8,8 +8,8 @@
   "thumbUrl": "https://phimimg.com/uploads/movies/20260818/giao-trinh-tinh-yeu-bat-buoc-thumb.webp",
   "year": 2026,
   "type": "series",
-  "status": "ongoing",
-  "episodeCurrent": "Tập 14",
+  "status": "completed",
+  "episodeCurrent": "Hoàn Tất (15/15)",
   "categories": [
     {
       "name": "Chính Kịch",
@@ -145,13 +145,21 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261116/YkABcSx8/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261116/YkABcSx8/index.m3u8"
+    },
+    {
+      "name": "Tập 15",
+      "slug": "tap-15",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261123/MVN5YouS/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261123/MVN5YouS/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "giao-trinh-tinh-yeu-bat-buoc",
-      "episodeCount": 14,
+      "episodeCount": 15,
       "priority": 1
     }
   ],

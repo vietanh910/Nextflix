@@ -7,8 +7,8 @@
   "posterUrl": "https://phimimg.com/uploads/movies/20261105/sat-nhan-tham-lang-poster.webp",
   "year": 2026,
   "type": "series",
-  "status": "ongoing",
-  "episodeCurrent": "Tập 6",
+  "status": "completed",
+  "episodeCurrent": "Hoàn Tất (8/8)",
   "categories": [
     {
       "name": "Chính Kịch",
@@ -76,13 +76,29 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261121/qXe9ex94/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261121/qXe9ex94/index.m3u8"
+    },
+    {
+      "name": "Tập 07",
+      "slug": "tap-07",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261126/d9TcbvSW/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261126/d9TcbvSW/index.m3u8"
+    },
+    {
+      "name": "Tập 08",
+      "slug": "tap-08",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261127/3v41rvLM/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261127/3v41rvLM/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "sat-nhan-tham-lang",
-      "episodeCount": 6,
+      "episodeCount": 8,
       "priority": 1
     }
   ],

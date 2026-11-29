@@ -9,7 +9,7 @@
   "year": 2026,
   "type": "anime",
   "status": "ongoing",
-  "episodeCurrent": "Tập 7",
+  "episodeCurrent": "Tập 8",
   "categories": [
     {
       "name": "Hoạt Hình",
@@ -93,13 +93,21 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261117/dhL4q7YO/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261117/dhL4q7YO/index.m3u8"
+    },
+    {
+      "name": "Tập 08",
+      "slug": "tap-08",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261123/9KFpS7Xw/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261123/9KFpS7Xw/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "vay-thi-viec-duoc-tai-sinh-thanh-yeu-tinh-co-gi-sai-sao-nao-tai-sinh-thanh-goblins-thi-co-gi-sai",
-      "episodeCount": 7,
+      "episodeCount": 8,
       "priority": 1
     }
   ],

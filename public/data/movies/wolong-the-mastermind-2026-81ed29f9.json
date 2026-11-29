@@ -8,8 +8,8 @@
   "thumbUrl": "https://phimimg.com/uploads/movies/20260912/ngoa-long-thumb.webp",
   "year": 2026,
   "type": "series",
-  "status": "completed",
-  "episodeCurrent": "Hoàn Tất (10/10)",
+  "status": "ongoing",
+  "episodeCurrent": "Tập 12",
   "categories": [
     {
       "name": "Chính Kịch",
@@ -113,13 +113,29 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261115/jlOYLwu7/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261115/jlOYLwu7/index.m3u8"
+    },
+    {
+      "name": "Tập 11",
+      "slug": "tap-11",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/QSdidUmm/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261122/QSdidUmm/index.m3u8"
+    },
+    {
+      "name": "Tập 12",
+      "slug": "tap-12",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261129/l8yfM60Q/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261129/l8yfM60Q/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "ngoa-long-thien-tai-quan-su",
-      "episodeCount": 10,
+      "episodeCount": 12,
       "priority": 1
     }
   ],

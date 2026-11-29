@@ -9,7 +9,7 @@
   "year": 2026,
   "type": "series",
   "status": "ongoing",
-  "episodeCurrent": "Tập 18",
+  "episodeCurrent": "Tập 24",
   "categories": [
     {
       "name": "Chính Kịch",
@@ -175,8 +175,56 @@
       "slug": "tap-18",
       "serverName": "Vietsub",
       "source": "phimapi",
-      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/drY5KD4V/index.m3u8",
-      "m3u8Url": "https://a.kvp726.com/20261122/drY5KD4V/index.m3u8"
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261123/wlg647gb/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261123/wlg647gb/index.m3u8"
+    },
+    {
+      "name": "Tập 19",
+      "slug": "tap-19",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261124/7601gsH5/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261124/7601gsH5/index.m3u8"
+    },
+    {
+      "name": "Tập 20",
+      "slug": "tap-20",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261125/mGkMuNsK/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261125/mGkMuNsK/index.m3u8"
+    },
+    {
+      "name": "Tập 21",
+      "slug": "tap-21",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261126/Y9cDH3yO/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261126/Y9cDH3yO/index.m3u8"
+    },
+    {
+      "name": "Tập 22",
+      "slug": "tap-22",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261127/6Qmal2mL/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261127/6Qmal2mL/index.m3u8"
+    },
+    {
+      "name": "Tập 23",
+      "slug": "tap-23",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/yLIbTrFc/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261128/yLIbTrFc/index.m3u8"
+    },
+    {
+      "name": "Tập 24",
+      "slug": "tap-24",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/TtkvSNgq/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261128/TtkvSNgq/index.m3u8"
     },
     {
       "name": "Tập 01",
@@ -313,13 +361,61 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/lt3CuzIQ/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261122/lt3CuzIQ/index.m3u8"
+    },
+    {
+      "name": "Tập 18",
+      "slug": "tap-18",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261123/XRmsaGGq/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261123/XRmsaGGq/index.m3u8"
+    },
+    {
+      "name": "Tập 19",
+      "slug": "tap-19",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261124/U17EDLlB/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261124/U17EDLlB/index.m3u8"
+    },
+    {
+      "name": "Tập 20",
+      "slug": "tap-20",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261125/535dU8Ih/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261125/535dU8Ih/index.m3u8"
+    },
+    {
+      "name": "Tập 21",
+      "slug": "tap-21",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261126/xWh0CMm0/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261126/xWh0CMm0/index.m3u8"
+    },
+    {
+      "name": "Tập 22",
+      "slug": "tap-22",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261127/K4535BrL/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261127/K4535BrL/index.m3u8"
+    },
+    {
+      "name": "Tập 23",
+      "slug": "tap-23",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/DkcTbCUi/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261128/DkcTbCUi/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "thap-van-cuong-hoa-nhap-mong-lai",
-      "episodeCount": 35,
+      "episodeCount": 47,
       "priority": 1
     }
   ],

@@ -9,7 +9,7 @@
   "year": 2021,
   "type": "anime",
   "status": "ongoing",
-  "episodeCurrent": "Tập 567",
+  "episodeCurrent": "Tập 569",
   "categories": [
     {
       "name": "Cổ Trang",
@@ -4529,13 +4529,29 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261117/aTxdc4j9/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261117/aTxdc4j9/index.m3u8"
+    },
+    {
+      "name": "Tập 568",
+      "slug": "tap-568",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261123/Cas3glVu/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261123/Cas3glVu/index.m3u8"
+    },
+    {
+      "name": "Tập 569",
+      "slug": "tap-569",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261123/Ksl5AuXC/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261123/Ksl5AuXC/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "nghich-thien-chi-ton",
-      "episodeCount": 562,
+      "episodeCount": 564,
       "priority": 1
     }
   ],

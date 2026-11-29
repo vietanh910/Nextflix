@@ -9,7 +9,7 @@
   "year": 2023,
   "type": "anime",
   "status": "ongoing",
-  "episodeCurrent": "Tập 190",
+  "episodeCurrent": "Tập 191",
   "categories": [
     {
       "name": "Cổ Trang",
@@ -1557,13 +1557,21 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261117/gTxo3r3x/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261117/gTxo3r3x/index.m3u8"
+    },
+    {
+      "name": "Tập 191",
+      "slug": "tap-191",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261124/DVS0clD0/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261124/DVS0clD0/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "gia-thien",
-      "episodeCount": 190,
+      "episodeCount": 191,
       "priority": 1
     }
   ],

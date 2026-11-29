@@ -9,7 +9,7 @@
   "year": 2023,
   "type": "anime",
   "status": "ongoing",
-  "episodeCurrent": "Tập 396",
+  "episodeCurrent": "Tập 398",
   "categories": [
     {
       "name": "Hành Động",
@@ -3205,13 +3205,29 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261121/ZB6IN9Xq/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261121/ZB6IN9Xq/index.m3u8"
+    },
+    {
+      "name": "Tập 397",
+      "slug": "tap-397",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261124/PtVgnmJY/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261124/PtVgnmJY/index.m3u8"
+    },
+    {
+      "name": "Tập 398",
+      "slug": "tap-398",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/9BrdABsZ/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261128/9BrdABsZ/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "luyen-khi-muoi-van-nam",
-      "episodeCount": 396,
+      "episodeCount": 398,
       "priority": 1
     }
   ],

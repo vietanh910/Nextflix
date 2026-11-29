@@ -2,7 +2,7 @@
   "slug": "chinh-kich",
   "name": "Chính Kịch",
   "page": 1,
-  "totalPages": 14,
+  "totalPages": 15,
   "items": [
     {
       "id": "100-days-of-deception-2026-e3d008e3",
@@ -15,7 +15,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 13",
+      "episodeCurrent": "Tập 15",
       "categories": [
         {
           "name": "Hành Động",
@@ -51,8 +51,8 @@
       "thumbUrl": "https://phimimg.com/uploads/movies/20261113/36-ke-doat-mang-thumb.webp",
       "year": 2026,
       "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 30",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (31/31)",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -254,7 +254,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 9",
+      "episodeCurrent": "Tập 11",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -295,7 +295,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 7",
+      "episodeCurrent": "Tập 8",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -347,6 +347,39 @@
         {
           "name": "Âu Mỹ",
           "slug": "au-my"
+        }
+      ]
+    },
+    {
+      "id": "win-the-mall-2026-77158a11",
+      "source": "phimapi",
+      "slug": "ba-chu-khu-thuong-mai",
+      "name": "Bá Chủ Khu Thương Mại",
+      "originName": "Win The Mall",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261123/ba-chu-khu-thuong-mai-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261123/ba-chu-khu-thuong-mai-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (8/8)",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
+        },
+        {
+          "name": "Canada",
+          "slug": "canada"
         }
       ]
     },
@@ -501,7 +534,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 9",
+      "episodeCurrent": "Tập 11",
       "categories": [
         {
           "name": "Hành Động",
@@ -538,7 +571,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 7",
+      "episodeCurrent": "Tập 8",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -587,7 +620,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 12",
+      "episodeCurrent": "Tập 20",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -620,7 +653,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 6",
+      "episodeCurrent": "Tập 7",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -639,6 +672,47 @@
         {
           "name": "Nhật Bản",
           "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "id": "the-ghost-and-the-gun-2026-e988874c",
+      "source": "phimapi",
+      "slug": "bong-ma-va-khau-sung",
+      "name": "Bóng Ma Và Khẩu Súng",
+      "originName": "The Ghost And The Gun",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261128/bong-ma-va-khau-sung-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261128/bong-ma-va-khau-sung-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Lịch Sử",
+          "slug": "lich-su"
+        },
+        {
+          "name": "Chiến Tranh",
+          "slug": "chien-tranh"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Indonesia",
+          "slug": "indonesia"
+        },
+        {
+          "name": "Bangladesh",
+          "slug": "bangladesh"
         }
       ]
     },
@@ -682,7 +756,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 8",
+      "episodeCurrent": "Tập 9",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -748,7 +822,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 18",
+      "episodeCurrent": "Tập 20",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -767,72 +841,6 @@
         {
           "name": "Việt Nam",
           "slug": "viet-nam"
-        }
-      ]
-    },
-    {
-      "id": "a-story-of-derry-2026-af90da88",
-      "source": "phimapi",
-      "slug": "cau-chuyen-ve-derry",
-      "name": "Câu Chuyện Về Derry",
-      "originName": "A Story of Derry",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261109/cau-chuyen-ve-derry-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261109/cau-chuyen-ve-derry-thumb.webp",
-      "year": 2026,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Kinh Dị",
-          "slug": "kinh-di"
-        },
-        {
-          "name": "Bí Ẩn",
-          "slug": "bi-an"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "teach-me-touch-me-2026-59b466ea",
-      "source": "phimapi",
-      "slug": "cham-vao-anh-day-toi-cach-yeu",
-      "name": "Chạm Vào Anh / Dạy Tôi Cách Yêu",
-      "originName": "Teach Me, Touch Me",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261023/cham-vao-anh-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261023/cham-vao-anh-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 6",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Thái Lan",
-          "slug": "thai-lan"
         }
       ]
     }

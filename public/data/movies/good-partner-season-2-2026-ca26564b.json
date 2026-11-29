@@ -9,7 +9,7 @@
   "year": 2026,
   "type": "series",
   "status": "ongoing",
-  "episodeCurrent": "Tập 1",
+  "episodeCurrent": "Tập 4",
   "categories": [
     {
       "name": "Chính Kịch",
@@ -43,19 +43,67 @@
       "m3u8Url": "https://a.kvp726.com/20261121/wMjjdNNn/index.m3u8"
     },
     {
+      "name": "Tập 02",
+      "slug": "tap-02",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/06F8uxfX/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261122/06F8uxfX/index.m3u8"
+    },
+    {
+      "name": "Tập 03",
+      "slug": "tap-03",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/5Zr5Kv6l/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261128/5Zr5Kv6l/index.m3u8"
+    },
+    {
+      "name": "Tập 04",
+      "slug": "tap-04",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261129/4YR3Ls2O/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261129/4YR3Ls2O/index.m3u8"
+    },
+    {
       "name": "Tập 01",
       "slug": "tap-01",
       "serverName": "Thuyết Minh",
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261121/qCy6TfsT/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261121/qCy6TfsT/index.m3u8"
+    },
+    {
+      "name": "Tập 02",
+      "slug": "tap-02",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/z3fKEWwf/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261122/z3fKEWwf/index.m3u8"
+    },
+    {
+      "name": "Tập 03",
+      "slug": "tap-03",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/ItBtOC1V/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261128/ItBtOC1V/index.m3u8"
+    },
+    {
+      "name": "Tập 04",
+      "slug": "tap-04",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261129/BucNVsQE/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261129/BucNVsQE/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "cong-su-hoan-hao-phan-2",
-      "episodeCount": 2,
+      "episodeCount": 8,
       "priority": 1
     }
   ],

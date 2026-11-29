@@ -9,7 +9,7 @@
   "year": 2026,
   "type": "anime",
   "status": "ongoing",
-  "episodeCurrent": "Tập 13",
+  "episodeCurrent": "Tập 14",
   "categories": [
     {
       "name": "Hoạt Hình",
@@ -137,13 +137,21 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261119/Syl6MzWR/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261119/Syl6MzWR/index.m3u8"
+    },
+    {
+      "name": "Tập 14",
+      "slug": "tap-14",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261126/JxiYhIvf/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261126/JxiYhIvf/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "linh-canh-hanh-gia",
-      "episodeCount": 13,
+      "episodeCount": 14,
       "priority": 1
     }
   ],

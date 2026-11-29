@@ -5,6 +5,39 @@
   "totalPages": 16,
   "items": [
     {
+      "id": "cunk-on-cinema-2026-3b8d807a",
+      "source": "phimapi",
+      "slug": "cunk-noi-ve-dien-anh",
+      "name": "Cunk Nói Về Điện Ảnh",
+      "originName": "Cunk On Cinema",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261116/cunk-noi-ve-dien-anh-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261116/cunk-noi-ve-dien-anh-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (6/6)",
+      "categories": [
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        },
+        {
+          "name": "Tài Liệu",
+          "slug": "tai-lieu"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Anh",
+          "slug": "anh"
+        }
+      ]
+    },
+    {
       "id": "war-of-thorns-2026-2d974f70",
       "source": "phimapi",
       "slug": "cuoc-chien-hoa-hong-2026",
@@ -15,7 +48,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 17",
+      "episodeCurrent": "Tập 22",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -48,7 +81,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 10",
+      "episodeCurrent": "Tập 11",
       "categories": [
         {
           "name": "Hành Động",
@@ -122,7 +155,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 35",
+      "episodeCurrent": "Tập 37",
       "categories": [
         {
           "name": "Phiêu Lưu",
@@ -200,7 +233,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 7",
+      "episodeCurrent": "Tập 8",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -223,6 +256,43 @@
       ]
     },
     {
+      "id": "danny-go-season-2-2026-2cb69c07",
+      "source": "phimapi",
+      "slug": "danny-go-phan-2",
+      "name": "Danny Go! (Phần 2)",
+      "originName": "Danny Go! (Season 2)",
+      "posterUrl": "https://phimimg.com/uploads/movies/20260831/danny-go-phan-2-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20260831/danny-go-phan-2-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (6/6)",
+      "categories": [
+        {
+          "name": "Trẻ Em",
+          "slug": "tre-em"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
+        }
+      ]
+    },
+    {
       "id": "political-lupin-2026-bb492247",
       "source": "phimapi",
       "slug": "dao-chich-chinh-truong",
@@ -233,7 +303,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 5",
+      "episodeCurrent": "Tập 6",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -266,7 +336,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 2",
+      "episodeCurrent": "Tập 3",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -363,6 +433,35 @@
       ]
     },
     {
+      "id": "love-on-a-leash-2026-c340e829",
+      "source": "phimapi",
+      "slug": "day-cuong-duc-vong-troi-buoc-duc-vong",
+      "name": "Dây Cương Dục Vọng / Trói Buộc Dục Vọng",
+      "originName": "Love On A Leash",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261123/day-cuong-duc-vong-troi-buoc-duc-vong-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261123/day-cuong-duc-vong-troi-buoc-duc-vong-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 2",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Trung Quốc",
+          "slug": "trung-quoc"
+        }
+      ]
+    },
+    {
       "id": "akka-2026-f1cdc1b0",
       "source": "phimapi",
       "slug": "de-che-pernuru",
@@ -388,6 +487,51 @@
         {
           "name": "Ấn Độ",
           "slug": "an-do"
+        }
+      ]
+    },
+    {
+      "id": "fool-night-2026-709b80d7",
+      "source": "phimapi",
+      "slug": "dem-ngay-tho",
+      "name": "Đêm Ngây Thơ",
+      "originName": "Fool Night",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261127/dem-ngay-tho-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261127/dem-ngay-tho-thumb.webp",
+      "year": 2026,
+      "type": "anime",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (12/12)",
+      "categories": [
+        {
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "name": "Bí Ẩn",
+          "slug": "bi-an"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
         }
       ]
     },
@@ -549,7 +693,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 6",
+      "episodeCurrent": "Tập 7",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -611,7 +755,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 23",
+      "episodeCurrent": "Tập 25",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -677,142 +821,6 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 7",
-      "categories": [
-        {
-          "name": "Hoạt Hình",
-          "slug": "hoat-hinh"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "my-loong-2026-6bb9cc80",
-      "source": "phimapi",
-      "slug": "du-thuong-long",
-      "name": "Dữ Thương Long",
-      "originName": "My Loong",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261022/du-thuong-long-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261022/du-thuong-long-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (24/24)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Cổ Trang",
-          "slug": "co-trang"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
-        }
-      ]
-    },
-    {
-      "id": "even-though-i-m-a-super--2026-7ffdd0df",
-      "source": "phimapi",
-      "slug": "du-toi-la-mot-co-gai-quy-toc-cuc-ky-nhut-nhat-toi-da-chap-nhan-loi-ca-cuoc-tu-vi-hon-phu-xao-quyet-cua-minh",
-      "name": "Dù Tôi Là Một Cô Gái Quý Tộc Cực Kỳ Nhút Nhát, Tôi Đã Chấp Nhận Lời Cá Cược Từ Vị Hôn Phu Xảo Quyệt Của Mình",
-      "originName": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261005/du-toi-la-mot-co-gai-quy-toc-cuc-ky-nhut-nhat-toi-da-chap-nhan-loi-ca-cuoc-tu-vi-hon-phu-xao-quyet-cua-minh-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261005/du-toi-la-mot-co-gai-quy-toc-cuc-ky-nhut-nhat-toi-da-chap-nhan-loi-ca-cuoc-tu-vi-hon-phu-xao-quyet-cua-minh-thumb.webp",
-      "year": 2026,
-      "type": "anime",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 7",
-      "categories": [
-        {
-          "name": "Hoạt Hình",
-          "slug": "hoat-hinh"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "quite-the-girl-2026-ac3ae717",
-      "source": "phimapi",
-      "slug": "dung-la-mot-co-gai-ngoan-ngoan",
-      "name": "Đúng Là Một Cô Gái Ngoan Ngoãn",
-      "originName": "Quite The Girl",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261012/dung-la-mot-co-gai-ngoan-ngoan-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261012/dung-la-mot-co-gai-ngoan-ngoan-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (29/29)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
-        }
-      ]
-    },
-    {
-      "id": "the-apothecary-diaries-s-2026-dc35c423",
-      "source": "phimapi",
-      "slug": "duoc-su-tu-su-phan-3",
-      "name": "Dược Sư Tự Sự (Phần 3)",
-      "originName": "The Apothecary Diaries (Season 3)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261004/duoc-su-tu-su-phan-3-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261004/duoc-su-tu-su-phan-3-thumb.webp",
-      "year": 2026,
-      "type": "anime",
-      "status": "ongoing",
       "episodeCurrent": "Tập 8",
       "categories": [
         {
@@ -822,10 +830,6 @@
         {
           "name": "Chính Kịch",
           "slug": "chinh-kich"
-        },
-        {
-          "name": "Bí Ẩn",
-          "slug": "bi-an"
         },
         {
           "name": "Tâm Lý",

@@ -15,7 +15,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 7",
+      "episodeCurrent": "Tập 8",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -46,6 +46,43 @@
         {
           "name": "Nhật Bản",
           "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "id": "danny-go-season-2-2026-2cb69c07",
+      "source": "phimapi",
+      "slug": "danny-go-phan-2",
+      "name": "Danny Go! (Phần 2)",
+      "originName": "Danny Go! (Season 2)",
+      "posterUrl": "https://phimimg.com/uploads/movies/20260831/danny-go-phan-2-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20260831/danny-go-phan-2-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (6/6)",
+      "categories": [
+        {
+          "name": "Trẻ Em",
+          "slug": "tre-em"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
         }
       ]
     },
@@ -77,51 +114,6 @@
         {
           "name": "Tâm Lý",
           "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "star-detective-precure-2026-99cb3f38",
-      "source": "phimapi",
-      "slug": "meitantei-precure",
-      "name": "Meitantei Precure!",
-      "originName": "Star Detective Precure!",
-      "posterUrl": "https://phimimg.com/upload/vod/20260607-1/0d46f3ca0500b986fda2df9d94ab9efa.jpg",
-      "thumbUrl": "https://phimimg.com/upload/vod/20260607-1/9369fb0b1a0db1c015470c105d065ba0.jpg",
-      "year": 2026,
-      "type": "anime",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 39",
-      "categories": [
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Trẻ Em",
-          "slug": "tre-em"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
         }
       ],
       "countries": [
@@ -256,6 +248,64 @@
         {
           "name": "Trung Quốc",
           "slug": "trung-quoc"
+        }
+      ]
+    },
+    {
+      "id": "danny-go-season-1-2019-c6e8d0a5",
+      "source": "phimapi",
+      "slug": "danny-go-phan-1",
+      "name": "Danny Go! (Phần 1)",
+      "originName": "Danny Go! (Season 1)",
+      "posterUrl": "https://phimimg.com/uploads/movies/20260831/danny-go-phan-1-poster.webp",
+      "thumbUrl": "https://phimimg.com/upload/vod/20260406-1/9ec2a74b05058fb3980e7f0419585bae.jpg",
+      "year": 2019,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (5/5)",
+      "categories": [
+        {
+          "name": "Trẻ Em",
+          "slug": "tre-em"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
+        }
+      ]
+    },
+    {
+      "id": "danny-go-season-3-2019-0b75fa5a",
+      "source": "phimapi",
+      "slug": "danny-go-phan-3",
+      "name": "Danny Go! (Phần 3)",
+      "originName": "Danny Go! (Season 3)",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261129/danny-go-phan-3-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261129/danny-go-phan-3-thumb.webp",
+      "year": 2019,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (3/3)",
+      "categories": [
+        {
+          "name": "Trẻ Em",
+          "slug": "tre-em"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
         }
       ]
     }

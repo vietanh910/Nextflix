@@ -9,7 +9,7 @@
   "year": 2026,
   "type": "anime",
   "status": "ongoing",
-  "episodeCurrent": "Tập 18",
+  "episodeCurrent": "Tập 20",
   "categories": [
     {
       "name": "Hoạt Hình",
@@ -189,13 +189,29 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261116/aRdncDNw/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261116/aRdncDNw/index.m3u8"
+    },
+    {
+      "name": "Tập 19",
+      "slug": "tap-19",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261127/cRRBhafy/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261127/cRRBhafy/index.m3u8"
+    },
+    {
+      "name": "Tập 20",
+      "slug": "tap-20",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261127/3NLjgb8v/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261127/3NLjgb8v/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "hoc-vien-cao-vo-dong-dai",
-      "episodeCount": 19,
+      "episodeCount": 21,
       "priority": 1
     }
   ],

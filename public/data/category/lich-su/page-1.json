@@ -5,6 +5,47 @@
   "totalPages": 1,
   "items": [
     {
+      "id": "the-ghost-and-the-gun-2026-e988874c",
+      "source": "phimapi",
+      "slug": "bong-ma-va-khau-sung",
+      "name": "Bóng Ma Và Khẩu Súng",
+      "originName": "The Ghost And The Gun",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261128/bong-ma-va-khau-sung-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261128/bong-ma-va-khau-sung-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Lịch Sử",
+          "slug": "lich-su"
+        },
+        {
+          "name": "Chiến Tranh",
+          "slug": "chien-tranh"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Indonesia",
+          "slug": "indonesia"
+        },
+        {
+          "name": "Bangladesh",
+          "slug": "bangladesh"
+        }
+      ]
+    },
+    {
       "id": "sense-and-sensibility-2026-cde15e93",
       "source": "phimapi",
       "slug": "ly-tri-va-tinh-cam-2026",
@@ -38,6 +79,43 @@
         {
           "name": "Âu Mỹ",
           "slug": "au-my"
+        }
+      ]
+    },
+    {
+      "id": "the-mosquito-bowl-2026-bfef974b",
+      "source": "phimapi",
+      "slug": "tran-bong-cuoi-cung",
+      "name": "Trận Bóng Cuối Cùng",
+      "originName": "The Mosquito Bowl",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261126/tran-bong-cuoi-cung-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261126/tran-bong-cuoi-cung-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Chiến Tranh",
+          "slug": "chien-tranh"
+        },
+        {
+          "name": "Lịch Sử",
+          "slug": "lich-su"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
         }
       ]
     },

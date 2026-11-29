@@ -9,7 +9,7 @@
   "year": 2026,
   "type": "series",
   "status": "ongoing",
-  "episodeCurrent": "Tập 9",
+  "episodeCurrent": "Tập 11",
   "categories": [
     {
       "name": "Chính Kịch",
@@ -115,6 +115,22 @@
       "m3u8Url": "https://a.kvp726.com/20261122/u3U4tj85/index.m3u8"
     },
     {
+      "name": "Tập 10",
+      "slug": "tap-10",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261123/MFtuVYcc/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261123/MFtuVYcc/index.m3u8"
+    },
+    {
+      "name": "Tập 11",
+      "slug": "tap-11",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261129/7wASlq6X/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261129/7wASlq6X/index.m3u8"
+    },
+    {
       "name": "Tập 01",
       "slug": "tap-01",
       "serverName": "Thuyết Minh",
@@ -185,13 +201,29 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/V5ZTufn0/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261122/V5ZTufn0/index.m3u8"
+    },
+    {
+      "name": "Tập 10",
+      "slug": "tap-10",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261123/CQbG6IFj/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261123/CQbG6IFj/index.m3u8"
+    },
+    {
+      "name": "Tập 11",
+      "slug": "tap-11",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261129/k0DFljtl/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261129/k0DFljtl/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "anh-la-nam-chinh-doi-em",
-      "episodeCount": 18,
+      "episodeCount": 22,
       "priority": 1
     }
   ],

@@ -1,0 +1,51 @@
+{
+  "id": "one-last-order-2026-8bfa6f57",
+  "source": "phimapi",
+  "slug": "don-cuoi-cung",
+  "name": "Đơn Cuối Cùng",
+  "originName": "One Last Order",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261125/don-cuoi-cung-poster.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261125/don-cuoi-cung-thumb.webp",
+  "year": 2026,
+  "type": "single",
+  "status": "completed",
+  "episodeCurrent": "Full",
+  "categories": [
+    {
+      "name": "Tài Liệu",
+      "slug": "tai-lieu"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Mỹ",
+      "slug": "my"
+    },
+    {
+      "name": "Kenya",
+      "slug": "kenya"
+    }
+  ],
+  "description": "<p>Trong bộ phim tài liệu này, một biểu tượng ở Gainesville, Florida với 37 năm lan tỏa niềm vui từ quầy bánh kẹp nhận ra ý nghĩa to lớn của mình đối với cộng đồng.</p>",
+  "quality": "FHD",
+  "lang": "Vietsub",
+  "episodes": [
+    {
+      "name": "Full",
+      "slug": "full",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261125/Bxxvd6KG/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261125/Bxxvd6KG/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "don-cuoi-cung",
+      "episodeCount": 1,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}

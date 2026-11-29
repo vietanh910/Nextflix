@@ -9,7 +9,7 @@
   "year": 2026,
   "type": "anime",
   "status": "ongoing",
-  "episodeCurrent": "Tập 35",
+  "episodeCurrent": "Tập 37",
   "categories": [
     {
       "name": "Phiêu Lưu",
@@ -309,13 +309,29 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261121/DTVzJ8wK/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261121/DTVzJ8wK/index.m3u8"
+    },
+    {
+      "name": "Tập 36",
+      "slug": "tap-36",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/7LY1IJKU/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261128/7LY1IJKU/index.m3u8"
+    },
+    {
+      "name": "Tập 37",
+      "slug": "tap-37",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/WIWOghuQ/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261128/WIWOghuQ/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "dai-thien-tieu-tran",
-      "episodeCount": 35,
+      "episodeCount": 37,
       "priority": 1
     }
   ],

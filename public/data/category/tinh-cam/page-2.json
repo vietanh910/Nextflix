@@ -5,39 +5,6 @@
   "totalPages": 3,
   "items": [
     {
-      "id": "north-of-north-season-2-2026-de656133",
-      "source": "phimapi",
-      "slug": "tit-xa-phuong-bac-phan-2",
-      "name": "Tít Xa Phương Bắc (Phần 2)",
-      "originName": "North Of North (Season 2)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261106/tit-xa-phuong-bac-phan-2-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261106/tit-xa-phuong-bac-phan-2-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (8/8)",
-      "categories": [
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        },
-        {
-          "name": "Tình Cảm",
-          "slug": "tinh-cam"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Canada",
-          "slug": "canada"
-        }
-      ]
-    },
-    {
       "id": "built-in-love-uncut-ver-2026-bfc5db57",
       "source": "phimapi",
       "slug": "to-am-tinh-yeu-kien-tao-trai-tim",
@@ -48,7 +15,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 5",
+      "episodeCurrent": "Tập 6",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -184,7 +151,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 3",
+      "episodeCurrent": "Tập 4",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -254,7 +221,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 21",
+      "episodeCurrent": "Tập 24",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -382,7 +349,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 13",
+      "episodeCurrent": "Tập 15",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -455,8 +422,8 @@
       "thumbUrl": "https://phimimg.com/uploads/movies/20260915/yeu-nham-canh-sat-thanh-tra-theer-yeu-dau-thumb.webp",
       "year": 2026,
       "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 11",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (12/12)",
       "categories": [
         {
           "name": "Hài Hước",
@@ -796,18 +763,55 @@
       ]
     },
     {
-      "id": "perfect-and-casual-2020-fa594eb6",
+      "id": "my-strange-hero-2018-36f2e659",
       "source": "phimapi",
-      "slug": "quy-ong-hoan-hao-va-co-nang-tam-duoc",
-      "name": "Quý Ông Hoàn Hảo Và Cô Nàng Tạm Được",
-      "originName": "Perfect And Casual",
-      "posterUrl": "https://phimimg.com/upload/vod/20240116-1/9df6b55da47fc43179bfc9466e78c573.jpg",
-      "thumbUrl": "https://phimimg.com/upload/vod/20240116-1/275557ede4ac51b15f0d63cb514c063a.jpg",
-      "year": 2020,
+      "slug": "bok-soo-tro-ve",
+      "name": "Bok Soo Trở Về",
+      "originName": "My Strange Hero",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261122/bok-soo-tro-ve-poster.webp",
+      "thumbUrl": "https://phimimg.com/upload/vod/20231207-1/dcca89ceb930d565a6e6f7e3aabd1733.jpg",
+      "year": 2018,
       "type": "series",
       "status": "completed",
-      "episodeCurrent": "Hoàn Tất (24/24)",
+      "episodeCurrent": "Hoàn Tất (16/16)",
       "categories": [
+        {
+          "name": "Tình Cảm",
+          "slug": "tinh-cam"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Hàn Quốc",
+          "slug": "han-quoc"
+        }
+      ]
+    },
+    {
+      "id": "me-before-you-2016-476c6141",
+      "source": "phimapi",
+      "slug": "truoc-ngay-em-den",
+      "name": "Trước Ngày Em Đến",
+      "originName": "Me Before You",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261106/truoc-ngay-em-den-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261106/truoc-ngay-em-den-thumb.webp",
+      "year": 2016,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
         {
           "name": "Tình Cảm",
           "slug": "tinh-cam"
@@ -819,8 +823,8 @@
       ],
       "countries": [
         {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
+          "name": "Âu Mỹ",
+          "slug": "au-my"
         }
       ]
     }

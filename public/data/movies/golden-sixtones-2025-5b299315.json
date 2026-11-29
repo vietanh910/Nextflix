@@ -9,7 +9,7 @@
   "year": 2025,
   "type": "tvshow",
   "status": "ongoing",
-  "episodeCurrent": "Tập 65",
+  "episodeCurrent": "Tập 67",
   "categories": [
     {
       "name": "Chính Kịch",
@@ -553,13 +553,29 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261116/zXnYiN2X/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261116/zXnYiN2X/index.m3u8"
+    },
+    {
+      "name": "Tập 66",
+      "slug": "tap-66",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/U54Qy4a5/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261122/U54Qy4a5/index.m3u8"
+    },
+    {
+      "name": "Tập 67",
+      "slug": "tap-67",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261129/c3FH5l7Y/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261129/c3FH5l7Y/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "6-vien-da-vang",
-      "episodeCount": 65,
+      "episodeCount": 67,
       "priority": 1
     }
   ],

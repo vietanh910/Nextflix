@@ -1,0 +1,51 @@
+{
+  "id": "tyson-fury-2026-965d9914",
+  "source": "phimapi",
+  "slug": "tyson-fury",
+  "name": "Tyson Fury",
+  "originName": "Tyson Fury",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261128/tyson-fury-poster.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261128/tyson-fury-thumb.webp",
+  "year": 2026,
+  "type": "single",
+  "status": "completed",
+  "episodeCurrent": "Full",
+  "categories": [
+    {
+      "name": "Tài Liệu",
+      "slug": "tai-lieu"
+    },
+    {
+      "name": "Chính Kịch",
+      "slug": "chinh-kich"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Anh",
+      "slug": "anh"
+    }
+  ],
+  "description": "<p>Từng là nhà vô địch hạng nặng, Tyson Fury suýt gục ngã trước biến cố cuộc đời. Trong phim tài liệu này, huyền thoại quyền Anh Tyson Fury kể lại hành trình thăng trầm và vực dậy.</p>",
+  "quality": "FHD",
+  "lang": "Vietsub",
+  "episodes": [
+    {
+      "name": "Full",
+      "slug": "full",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/G9IVj93O/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261128/G9IVj93O/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "tyson-fury",
+      "episodeCount": 1,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}

@@ -9,7 +9,7 @@
   "year": 2026,
   "type": "series",
   "status": "ongoing",
-  "episodeCurrent": "Tập 2",
+  "episodeCurrent": "Tập 6",
   "categories": [
     {
       "name": "Chính Kịch",
@@ -51,6 +51,22 @@
       "m3u8Url": "https://a.kvp726.com/20261114/s9T9GK85/index.m3u8"
     },
     {
+      "name": "Tập 03",
+      "slug": "tap-03",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261124/XTk0DcWK/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261124/XTk0DcWK/index.m3u8"
+    },
+    {
+      "name": "Tập 04",
+      "slug": "tap-04",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261124/rr6PU8y5/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261124/rr6PU8y5/index.m3u8"
+    },
+    {
       "name": "Tập 01",
       "slug": "tap-01",
       "serverName": "Thuyết Minh",
@@ -65,13 +81,45 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261114/1BRjVU9W/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261114/1BRjVU9W/index.m3u8"
+    },
+    {
+      "name": "Tập 03",
+      "slug": "tap-03",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261124/raeUrZLt/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261124/raeUrZLt/index.m3u8"
+    },
+    {
+      "name": "Tập 04",
+      "slug": "tap-04",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261124/ALAGQKAq/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261124/ALAGQKAq/index.m3u8"
+    },
+    {
+      "name": "Tập 05",
+      "slug": "tap-05",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/EHjOxugD/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261128/EHjOxugD/index.m3u8"
+    },
+    {
+      "name": "Tập 06",
+      "slug": "tap-06",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/45zD9gs8/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261128/45zD9gs8/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "uoc-mo-chua-ha-man",
-      "episodeCount": 4,
+      "episodeCount": 10,
       "priority": 1
     }
   ],

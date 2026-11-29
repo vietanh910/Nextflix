@@ -9,7 +9,7 @@
   "year": 2026,
   "type": "series",
   "status": "ongoing",
-  "episodeCurrent": "Tập 9",
+  "episodeCurrent": "Tập 11",
   "categories": [
     {
       "name": "Hành Động",
@@ -109,13 +109,29 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261121/5qUcDKwC/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261121/5qUcDKwC/index.m3u8"
+    },
+    {
+      "name": "Tập 10",
+      "slug": "tap-10",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261126/uweFALRa/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261126/uweFALRa/index.m3u8"
+    },
+    {
+      "name": "Tập 11",
+      "slug": "tap-11",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261127/RfnueTj2/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261127/RfnueTj2/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "bao-ve-dat-me",
-      "episodeCount": 9,
+      "episodeCount": 11,
       "priority": 1
     }
   ],

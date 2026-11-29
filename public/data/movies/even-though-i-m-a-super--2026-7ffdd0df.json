@@ -9,7 +9,7 @@
   "year": 2026,
   "type": "anime",
   "status": "ongoing",
-  "episodeCurrent": "Tập 7",
+  "episodeCurrent": "Tập 8",
   "categories": [
     {
       "name": "Hoạt Hình",
@@ -97,13 +97,21 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261116/RD53FrFB/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261116/RD53FrFB/index.m3u8"
+    },
+    {
+      "name": "Tập 08",
+      "slug": "tap-08",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261123/CeDG2Y37/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261123/CeDG2Y37/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "du-toi-la-mot-co-gai-quy-toc-cuc-ky-nhut-nhat-toi-da-chap-nhan-loi-ca-cuoc-tu-vi-hon-phu-xao-quyet-cua-minh",
-      "episodeCount": 7,
+      "episodeCount": 8,
       "priority": 1
     }
   ],

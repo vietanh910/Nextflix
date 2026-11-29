@@ -9,7 +9,7 @@
   "year": 2026,
   "type": "series",
   "status": "ongoing",
-  "episodeCurrent": "Tập 16",
+  "episodeCurrent": "Tập 17",
   "categories": [
     {
       "name": "Chính Kịch",
@@ -163,6 +163,14 @@
       "m3u8Url": "https://a.kvp726.com/20261116/LjxJxTkZ/index.m3u8"
     },
     {
+      "name": "Tập 17",
+      "slug": "tap-17",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/Oxzk5Ykk/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261122/Oxzk5Ykk/index.m3u8"
+    },
+    {
       "name": "Tập 01",
       "slug": "tap-01",
       "serverName": "Lồng Tiếng",
@@ -289,13 +297,21 @@
       "source": "phimapi",
       "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261116/TXLAj19W/index.m3u8",
       "m3u8Url": "https://a.kvp726.com/20261116/TXLAj19W/index.m3u8"
+    },
+    {
+      "name": "Tập 17",
+      "slug": "tap-17",
+      "serverName": "Lồng Tiếng",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261122/W9sth6dd/index.m3u8",
+      "m3u8Url": "https://a.kvp726.com/20261122/W9sth6dd/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "tho-san-giac-thu-omegahorn",
-      "episodeCount": 32,
+      "episodeCount": 34,
       "priority": 1
     }
   ],
