@@ -2,41 +2,8 @@
   "slug": "tam-ly",
   "name": "Tâm Lý",
   "page": 6,
-  "totalPages": 16,
+  "totalPages": 15,
   "items": [
-    {
-      "id": "hell-home-2026-41a6a5ff",
-      "source": "phimapi",
-      "slug": "mai-am-dia-nguc",
-      "name": "Mái Ấm Địa Ngục",
-      "originName": "Hell Home",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261015/mai-am-dia-nguc-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261015/mai-am-dia-nguc-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (10/10)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tình Cảm",
-          "slug": "tinh-cam"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Thái Lan",
-          "slug": "thai-lan"
-        }
-      ]
-    },
     {
       "id": "the-vermilion-mask-2026-a611002d",
       "source": "phimapi",
@@ -94,76 +61,6 @@
       "type": "series",
       "status": "completed",
       "episodeCurrent": "Hoàn Tất (8/8)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Brazil",
-          "slug": "brazil"
-        }
-      ]
-    },
-    {
-      "id": "mum-i-m-alien-pregnant-2026-eef3c21a",
-      "source": "phimapi",
-      "slug": "me-oi-con-dang-mang-thai-ngoai-hanh-tinh",
-      "name": "Mẹ Ơi, Con Đang Mang Thai Ngoài Hành Tinh",
-      "originName": "Mum, I'm Alien Pregnant",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261103/me-oi-con-dang-mang-thai-ngoai-hanh-tinh-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261103/me-oi-con-dang-mang-thai-ngoai-hanh-tinh-thumb.webp",
-      "year": 2026,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Kinh Dị",
-          "slug": "kinh-di"
-        },
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "New Zealand",
-          "slug": "new-zealand"
-        }
-      ]
-    },
-    {
-      "id": "the-gift-of-deceit-2026-86f9abbc",
-      "source": "phimapi",
-      "slug": "mon-qua-cua-su-lua-doi",
-      "name": "Món Quà Của Sự Lừa Dối",
-      "originName": "The Gift Of Deceit",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261031/mon-qua-cua-su-lua-doi-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261031/mon-qua-cua-su-lua-doi-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (10/10)",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -260,25 +157,21 @@
       ]
     },
     {
-      "id": "besties-coming-fortune-2026-25174d90",
+      "id": "my-boss-i-love-you-2026-a8856b56",
       "source": "phimapi",
-      "slug": "ngay-ban-than-giau-co-chang-con-xa",
-      "name": "Ngày Bạn Thân Giàu Có Chẳng Còn Xa",
-      "originName": "Besties' Coming Fortune",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261017/ngay-ban-than-giau-co-chang-con-xa-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261017/ngay-ban-than-giau-co-chang-con-xa-thumb.webp",
+      "slug": "my-boss-i-love-you",
+      "name": "My Boss, I Love You",
+      "originName": "My Boss I Love You",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261130/my-boss-i-love-you-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261130/my-boss-i-love-you-thumb.webp",
       "year": 2026,
       "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (24/24)",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 1",
       "categories": [
         {
           "name": "Chính Kịch",
           "slug": "chinh-kich"
-        },
-        {
-          "name": "Cổ Trang",
-          "slug": "co-trang"
         },
         {
           "name": "Tâm Lý",
@@ -287,41 +180,45 @@
       ],
       "countries": [
         {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
+          "name": "Thái Lan",
+          "slug": "thai-lan"
         }
       ]
     },
     {
-      "id": "wolong-the-mastermind-2026-81ed29f9",
+      "id": "new-group-2026-6e71e608",
       "source": "phimapi",
-      "slug": "ngoa-long-thien-tai-quan-su",
-      "name": "Ngọa Long: Thiên Tài Quân Sư",
-      "originName": "Wolong: The Mastermind",
-      "posterUrl": "https://phimimg.com/uploads/movies/20260912/ngoa-long-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20260912/ngoa-long-thumb.webp",
+      "slug": "new-group",
+      "name": "NEW GROUP",
+      "originName": "New Group",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261205/new-group-poster-2.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261205/new-group-thumb-2.webp",
       "year": 2026,
-      "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 12",
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (1/1)",
       "categories": [
         {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
         },
         {
           "name": "Tâm Lý",
           "slug": "tam-ly"
         },
         {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
         }
       ],
       "countries": [
         {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
         }
       ]
     },
@@ -351,72 +248,6 @@
         {
           "name": "Trung Quốc",
           "slug": "trung-quoc"
-        }
-      ]
-    },
-    {
-      "id": "slumbering-with-wolves-2026-ff5425e3",
-      "source": "phimapi",
-      "slug": "ngu-cung-soi",
-      "name": "Ngủ Cùng Sói",
-      "originName": "Slumbering With Wolves",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261024/ngu-cung-soi-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261024/ngu-cung-soi-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 20",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
-        }
-      ]
-    },
-    {
-      "id": "dark-matter-season-2-2026-6f44ea66",
-      "source": "phimapi",
-      "slug": "nguoi-chay-xuyen-khong-gian-phan-2",
-      "name": "Người Chạy Xuyên Không Gian (Phần 2)",
-      "originName": "Dark Matter (Season 2)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20260829/nguoi-chay-xuyen-khong-gian-phan-2-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20260829/nguoi-chay-xuyen-khong-gian-phan-2-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (10/10)",
-      "categories": [
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
         }
       ]
     },
@@ -631,6 +462,72 @@
       ]
     },
     {
+      "id": "iron-girls-season-3-2026-9a820a2d",
+      "source": "phimapi",
+      "slug": "nhung-co-gai-thep-mua-3",
+      "name": "Những Cô Gái Thép (Mùa 3)",
+      "originName": "Iron Girls (Season 3)",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261130/nhung-co-gai-thep-mua-3-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261130/nhung-co-gai-thep-mua-3-thumb.webp",
+      "year": 2026,
+      "type": "tvshow",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 1",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Hàn Quốc",
+          "slug": "han-quoc"
+        }
+      ]
+    },
+    {
+      "id": "perfect-liars-2026-0d85511b",
+      "source": "phimapi",
+      "slug": "perfect-liars",
+      "name": "Những Kẻ Nói Dối Hoàn Hảo",
+      "originName": "Perfect Liars",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261205/perfect-liars-poster-2.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261205/perfect-liars-thumb-2.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (1/1)",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tình Cảm",
+          "slug": "tinh-cam"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Tây Ban Nha",
+          "slug": "tay-ban-nha"
+        },
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        }
+      ]
+    },
+    {
       "id": "the-altruists-2026-e9cb1799",
       "source": "phimapi",
       "slug": "nhung-ke-vi-tha",
@@ -769,7 +666,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 8",
+      "episodeCurrent": "Tập 9",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -806,7 +703,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 7",
+      "episodeCurrent": "Tập 8",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -841,6 +738,113 @@
         {
           "name": "Nhật Bản",
           "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "id": "the-chemistry-uncut-ver-2026-df1fcc9a",
+      "source": "phimapi",
+      "slug": "phan-ung-tinh-yeu",
+      "name": "Phản Ứng Tình Yêu",
+      "originName": "The Chemistry (Uncut Ver.)",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261101/phan-ung-tinh-yeu-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261101/phan-ung-tinh-yeu-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 5",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Thái Lan",
+          "slug": "thai-lan"
+        }
+      ]
+    },
+    {
+      "id": "the-laid-off-cheat-grant-2026-fd132ee3",
+      "source": "phimapi",
+      "slug": "phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai",
+      "name": "Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai",
+      "originName": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-thumb.webp",
+      "year": 2026,
+      "type": "anime",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 8",
+      "categories": [
+        {
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        },
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Phiêu Lưu",
+          "slug": "phieu-luu"
+        },
+        {
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "id": "beneath-the-lies-2026-96c52730",
+      "source": "phimapi",
+      "slug": "phia-sau-doi-tra",
+      "name": "Phía Sau Dối Trá",
+      "originName": "Beneath The Lies",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261009/phia-sau-doi-tra-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261009/phia-sau-doi-tra-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 15",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Thái Lan",
+          "slug": "thai-lan"
         }
       ]
     }

@@ -1,0 +1,55 @@
+{
+  "id": "vitoria-2025-df0b7138",
+  "source": "phimapi",
+  "slug": "vitoria",
+  "name": "Vitória",
+  "originName": "Vitória",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261201/vitoria-poster.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261201/vitoria-thumb.webp",
+  "year": 2025,
+  "type": "single",
+  "status": "completed",
+  "episodeCurrent": "Full",
+  "categories": [
+    {
+      "name": "Chính Kịch",
+      "slug": "chinh-kich"
+    },
+    {
+      "name": "Hình Sự",
+      "slug": "hinh-su"
+    },
+    {
+      "name": "Tâm Lý",
+      "slug": "tam-ly"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Brazil",
+      "slug": "brazil"
+    }
+  ],
+  "description": "<p>Dựa trên câu chuyện có thật, phim chính kịch này kể về một cụ bà 80 tuổi bất chấp an nguy của bản thân để vạch trần tội phạm và tham nhũng ở khu phố nơi bà sống.</p>",
+  "quality": "FHD",
+  "lang": "Vietsub",
+  "episodes": [
+    {
+      "name": "Full",
+      "slug": "full",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261201/T0j1HvB3/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261201/T0j1HvB3/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "vitoria",
+      "episodeCount": 1,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}

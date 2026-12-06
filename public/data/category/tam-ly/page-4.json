@@ -2,8 +2,41 @@
   "slug": "tam-ly",
   "name": "Tâm Lý",
   "page": 4,
-  "totalPages": 16,
+  "totalPages": 15,
   "items": [
+    {
+      "id": "magical-girl-raising-pro-2026-4027636b",
+      "source": "phimapi",
+      "slug": "du-an-nuoi-duong-co-gai-phep-thuat-khoi-dong-lai",
+      "name": "Dự Án Nuôi Dưỡng Cô Gái Phép Thuật: Khởi Động Lại",
+      "originName": "Magical Girl Raising Project: Restart",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261008/du-an-nuoi-duong-co-gai-phep-thuat-khoi-dong-lai-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261008/du-an-nuoi-duong-co-gai-phep-thuat-khoi-dong-lai-thumb.webp",
+      "year": 2026,
+      "type": "anime",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 8",
+      "categories": [
+        {
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
+        }
+      ]
+    },
     {
       "id": "my-loong-2026-6bb9cc80",
       "source": "phimapi",
@@ -48,7 +81,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 8",
+      "episodeCurrent": "Tập 9",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -215,22 +248,18 @@
       ]
     },
     {
-      "id": "a-dog-s-perfect-christma-2026-584b8a5f",
+      "id": "a-filipino-christmas-2026-42fecd53",
       "source": "phimapi",
-      "slug": "giang-sinh-hoan-hao-cua-mot-chu-cho",
-      "name": "Giáng Sinh Hoàn Hảo Của Một Chú Chó",
-      "originName": "A Dog's Perfect Christmas",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261105/giang-sinh-hoan-hao-cua-mot-chu-cho-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261105/giang-sinh-hoan-hao-cua-mot-chu-cho-thumb.webp",
+      "slug": "giang-sinh-kieu-philippines",
+      "name": "Giáng Sinh Kiểu Philippines",
+      "originName": "A Filipino Christmas",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261201/giang-sinh-kieu-philippines-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261201/giang-sinh-kieu-philippines-thumb.webp",
       "year": 2026,
-      "type": "single",
+      "type": "series",
       "status": "completed",
-      "episodeCurrent": "Full",
+      "episodeCurrent": "Hoàn Tất (4/4)",
       "categories": [
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
         {
           "name": "Chính Kịch",
           "slug": "chinh-kich"
@@ -242,45 +271,8 @@
       ],
       "countries": [
         {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "collision-course-2026-ba76db8c",
-      "source": "phimapi",
-      "slug": "giao-diem-xung-dot",
-      "name": "Giao Điểm Xung Đột",
-      "originName": "Collision Course",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261031/giao-diem-xung-dot-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261031/giao-diem-xung-dot-thumb.webp",
-      "year": 2026,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Tây Ban Nha",
-          "slug": "tay-ban-nha"
+          "name": "Philippines",
+          "slug": "philippines"
         }
       ]
     },
@@ -314,6 +306,55 @@
         {
           "name": "Thái Lan",
           "slug": "thai-lan"
+        }
+      ]
+    },
+    {
+      "id": "gintama-the-movie-2026-y-2026-d72241f5",
+      "source": "phimapi",
+      "slug": "gintama-the-movie-2026-yoshiwara-trong-bien-lua",
+      "name": "Gintama The Movie 2026: Yoshiwara Trong Biển Lửa",
+      "originName": "Gintama The Movie 2026: Yoshiwara In Flames",
+      "posterUrl": "https://phimimg.com/uploads/movies/20260913/gintama-the-movie-2026-yoshiwara-trong-bien-lua-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20260913/gintama-the-movie-2026-yoshiwara-trong-bien-lua-thumb.webp",
+      "year": 2026,
+      "type": "anime",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
+        },
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
         }
       ]
     },
@@ -361,7 +402,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 6",
+      "episodeCurrent": "Tập 8",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -376,39 +417,6 @@
         {
           "name": "Trung Quốc",
           "slug": "trung-quoc"
-        }
-      ]
-    },
-    {
-      "id": "a-couple-of-lies-2026-4c0619f8",
-      "source": "phimapi",
-      "slug": "hai-cap-doi-va-loi-noi-doi",
-      "name": "Hai Cặp Đôi Và Lời Nói Dối",
-      "originName": "A Couple Of Lies",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261103/hai-cap-doi-va-loi-noi-doi-poster-2.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261103/hai-cap-doi-va-loi-noi-doi-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (4/4)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Bí Ẩn",
-          "slug": "bi-an"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "SE",
-          "slug": "se"
         }
       ]
     },
@@ -757,7 +765,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 21",
+      "episodeCurrent": "Tập 22",
       "categories": [
         {
           "name": "Chính Kịch",

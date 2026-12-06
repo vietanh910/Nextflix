@@ -9,7 +9,7 @@
   "year": 2026,
   "type": "series",
   "status": "ongoing",
-  "episodeCurrent": "Tập 6",
+  "episodeCurrent": "Tập 8",
   "categories": [
     {
       "name": "Chính Kịch",
@@ -35,55 +35,71 @@
       "slug": "tap-01",
       "serverName": "Vietsub",
       "source": "phimapi",
-      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/dgqIp19L/index.m3u8",
-      "m3u8Url": "https://a.kvp726.com/20261128/dgqIp19L/index.m3u8"
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261128/dgqIp19L/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261128/dgqIp19L/index.m3u8"
     },
     {
       "name": "Tập 02",
       "slug": "tap-02",
       "serverName": "Vietsub",
       "source": "phimapi",
-      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/3ZZlJGYo/index.m3u8",
-      "m3u8Url": "https://a.kvp726.com/20261128/3ZZlJGYo/index.m3u8"
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261128/3ZZlJGYo/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261128/3ZZlJGYo/index.m3u8"
     },
     {
       "name": "Tập 03",
       "slug": "tap-03",
       "serverName": "Vietsub",
       "source": "phimapi",
-      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/Rqm5HEK0/index.m3u8",
-      "m3u8Url": "https://a.kvp726.com/20261128/Rqm5HEK0/index.m3u8"
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261128/Rqm5HEK0/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261128/Rqm5HEK0/index.m3u8"
     },
     {
       "name": "Tập 04",
       "slug": "tap-04",
       "serverName": "Vietsub",
       "source": "phimapi",
-      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/mSSIkVaC/index.m3u8",
-      "m3u8Url": "https://a.kvp726.com/20261128/mSSIkVaC/index.m3u8"
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261128/mSSIkVaC/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261128/mSSIkVaC/index.m3u8"
     },
     {
       "name": "Tập 05",
       "slug": "tap-05",
       "serverName": "Vietsub",
       "source": "phimapi",
-      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/j0rjLIvr/index.m3u8",
-      "m3u8Url": "https://a.kvp726.com/20261128/j0rjLIvr/index.m3u8"
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261128/j0rjLIvr/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261128/j0rjLIvr/index.m3u8"
     },
     {
       "name": "Tập 06",
       "slug": "tap-06",
       "serverName": "Vietsub",
       "source": "phimapi",
-      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp726.com/20261128/LsGfSxlu/index.m3u8",
-      "m3u8Url": "https://a.kvp726.com/20261128/LsGfSxlu/index.m3u8"
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261128/LsGfSxlu/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261128/LsGfSxlu/index.m3u8"
+    },
+    {
+      "name": "Tập 07",
+      "slug": "tap-07",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261129/sZjfKYDt/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261129/sZjfKYDt/index.m3u8"
+    },
+    {
+      "name": "Tập 08",
+      "slug": "tap-08",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261129/GJwsRD0m/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261129/GJwsRD0m/index.m3u8"
     }
   ],
   "sources": [
     {
       "source": "phimapi",
       "slug": "hac-canh",
-      "episodeCount": 6,
+      "episodeCount": 8,
       "priority": 1
     }
   ],

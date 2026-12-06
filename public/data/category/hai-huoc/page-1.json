@@ -5,6 +5,39 @@
   "totalPages": 5,
   "items": [
     {
+      "id": "7-dogs-2026-c1350ecc",
+      "source": "phimapi",
+      "slug": "7-dogs",
+      "name": "7 كلاب",
+      "originName": "7 Dogs",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261205/7-dogs-poster-2.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261205/7-dogs-thumb-2.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (1/1)",
+      "categories": [
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Ả Rập Xê Út",
+          "slug": "a-rap-xe-ut"
+        },
+        {
+          "name": "Ai Cập",
+          "slug": "ai-cap"
+        }
+      ]
+    },
+    {
       "id": "alan-s-universe-2026-a9732fd8",
       "source": "phimapi",
       "slug": "alan-s-universe",
@@ -130,7 +163,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 11",
+      "episodeCurrent": "Tập 12",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -161,31 +194,31 @@
       ]
     },
     {
-      "id": "my-best-friend-2026-b198d143",
+      "id": "my-crazy-feminist-girlfr-2026-3012a4ce",
       "source": "phimapi",
-      "slug": "ban-chi-cot-cua-toi",
-      "name": "Bạn Chí Cốt Của Tôi",
-      "originName": "My Best Friend",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261103/ban-chi-cot-cua-toi-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261103/ban-chi-cot-cua-toi-thumb.webp",
+      "slug": "my-crazy-feminist-girlfriend",
+      "name": "Bạn Gái Cuồng Nữ Quyền Của Tôi",
+      "originName": "My Crazy Feminist Girlfriend",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261205/my-crazy-feminist-girlfriend-poster-2.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261205/my-crazy-feminist-girlfriend-thumb-2.webp",
       "year": 2026,
       "type": "single",
       "status": "completed",
-      "episodeCurrent": "Full",
+      "episodeCurrent": "Hoàn Tất (1/1)",
       "categories": [
+        {
+          "name": "Tình Cảm",
+          "slug": "tinh-cam"
+        },
         {
           "name": "Hài Hước",
           "slug": "hai-huoc"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
         }
       ],
       "countries": [
         {
-          "name": "Brazil",
-          "slug": "brazil"
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
         }
       ]
     },
@@ -325,18 +358,22 @@
       ]
     },
     {
-      "id": "how-to-ruin-diwali-meet--2026-e8102f73",
+      "id": "blossom-through-the-clou-2026-84a1e06d",
       "source": "phimapi",
-      "slug": "cach-huy-hoai-diwali-gap-go-phu-huynh",
-      "name": "Cách Hủy Hoại Diwali: Gặp Gỡ Phụ Huynh",
-      "originName": "How To Ruin Diwali: Meet The Parents",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261031/cach-huy-hoai-diwali-gap-go-phu-huynh-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261031/cach-huy-hoai-diwali-gap-go-phu-huynh-thumb.webp",
+      "slug": "bay-vao-trai-tim-anh-bay-vao-tim-anh",
+      "name": "Bay Vào Trái Tim Anh / Bay Vào Tim Anh",
+      "originName": "Blossom Through The Cloud",
+      "posterUrl": "https://phimimg.com/uploads/movies/20260831/bay-vao-trai-tim-anh-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20260831/bay-vao-trai-tim-anh-thumb.webp",
       "year": 2026,
       "type": "series",
       "status": "completed",
-      "episodeCurrent": "Hoàn Tất (3/3)",
+      "episodeCurrent": "Hoàn Tất (24/24)",
       "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
         {
           "name": "Hài Hước",
           "slug": "hai-huoc"
@@ -346,14 +383,47 @@
           "slug": "tam-ly"
         },
         {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
+          "name": "Tình Cảm",
+          "slug": "tinh-cam"
         }
       ],
       "countries": [
         {
-          "name": "ZA",
-          "slug": "za"
+          "name": "Trung Quốc",
+          "slug": "trung-quoc"
+        }
+      ]
+    },
+    {
+      "id": "practical-magic-2-2026-6a607aed",
+      "source": "phimapi",
+      "slug": "practical-magic-2",
+      "name": "Bùa Yêu: Bí Mật Gia Tộc",
+      "originName": "Practical Magic 2",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261205/practical-magic-2-poster-2.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261205/practical-magic-2-thumb-2.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (1/1)",
+      "categories": [
+        {
+          "name": "Tình Cảm",
+          "slug": "tinh-cam"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
         }
       ]
     },
@@ -481,43 +551,39 @@
       ]
     },
     {
-      "id": "dive-into-you-season-1-2026-3e394197",
+      "id": "wicker-2026-dcb257f8",
       "source": "phimapi",
-      "slug": "chim-vao-mat-em-phan-1",
-      "name": "Chìm Vào Mắt Em (Phần 1)",
-      "originName": "Dive into You (Season 1)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20260927/chim-vao-mat-em-phan-1-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20260927/chim-vao-mat-em-phan-1-thumb.webp",
+      "slug": "wicker",
+      "name": "Chồng Mây Tre",
+      "originName": "Wicker",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261205/wicker-poster-2.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261205/wicker-thumb-2.webp",
       "year": 2026,
-      "type": "series",
+      "type": "single",
       "status": "completed",
-      "episodeCurrent": "Hoàn Tất (12/12)",
+      "episodeCurrent": "Hoàn Tất (1/1)",
       "categories": [
         {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
+          "name": "Tình Cảm",
+          "slug": "tinh-cam"
         },
         {
           "name": "Viễn Tưởng",
           "slug": "vien-tuong"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
         }
       ],
       "countries": [
         {
-          "name": "Hàn Quốc",
-          "slug": "han-quoc"
+          "name": "Anh",
+          "slug": "anh"
         },
         {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
+          "name": "Mỹ",
+          "slug": "my"
         }
       ]
     },
@@ -559,35 +625,31 @@
       ]
     },
     {
-      "id": "make-me-tingle-2026-ea0344ee",
+      "id": "clashing-through-the-sno-2026-784a1843",
       "source": "phimapi",
-      "slug": "chuyen-tinh-rung-cam",
-      "name": "Chuyện Tình Rung Cảm",
-      "originName": "Make Me Tingle",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261016/chuyen-tinh-rung-cam-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261016/chuyen-tinh-rung-cam-thumb.webp",
+      "slug": "clashing-through-the-snow",
+      "name": "Clashing Through the Snow",
+      "originName": "Clashing Through the Snow",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261205/clashing-through-the-snow-poster-2.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261205/clashing-through-the-snow-thumb-2.webp",
       "year": 2026,
-      "type": "series",
+      "type": "single",
       "status": "completed",
-      "episodeCurrent": "Hoàn Tất (10/10)",
+      "episodeCurrent": "Hoàn Tất (1/1)",
       "categories": [
         {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
+          "name": "Tình Cảm",
+          "slug": "tinh-cam"
         },
         {
           "name": "Hài Hước",
           "slug": "hai-huoc"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
         }
       ],
       "countries": [
         {
-          "name": "Hàn Quốc",
-          "slug": "han-quoc"
+          "name": "Mỹ",
+          "slug": "my"
         }
       ]
     },
@@ -668,7 +730,7 @@
       "year": 2026,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 10",
+      "episodeCurrent": "Tập 11",
       "categories": [
         {
           "name": "Hoạt Hình",
@@ -847,68 +909,6 @@
         {
           "name": "Ấn Độ",
           "slug": "an-do"
-        }
-      ]
-    },
-    {
-      "id": "ace-of-diamond-act-ii-se-2026-4ba755b7",
-      "source": "phimapi",
-      "slug": "diamond-no-ace-act-ii-second-season",
-      "name": "Diamond no Ace: Act II Second Season",
-      "originName": "Ace of Diamond Act II Season 2",
-      "posterUrl": "https://phimimg.com/upload/vod/20260607-1/604371171975f9a66cd31c831b352816.jpg",
-      "thumbUrl": "https://phimimg.com/upload/vod/20260607-1/778307513fbf25ae8a78de3442f789d4.jpg",
-      "year": 2026,
-      "type": "anime",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 20",
-      "categories": [
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "overacting-2026-d3ae7805",
-      "source": "phimapi",
-      "slug": "doi-dien-qua-da",
-      "name": "Đội Diễn Quá Đà",
-      "originName": "Overacting",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261106/doi-dien-qua-da-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261106/doi-dien-qua-da-thumb.webp",
-      "year": 2026,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Thái Lan",
-          "slug": "thai-lan"
         }
       ]
     }

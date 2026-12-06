@@ -1,39 +1,39 @@
 {
-  "updatedAt": "2026-11-29T11:22:00.617Z",
+  "updatedAt": "2026-12-06T11:16:20.521Z",
   "totalMovies": 480,
   "bySource": {
     "phimapi": 480
   },
   "byType": {
-    "series": 238,
-    "single": 105,
-    "anime": 125,
-    "tvshow": 12
+    "series": 226,
+    "single": 108,
+    "anime": 129,
+    "tvshow": 17
   },
   "byStatus": {
-    "ongoing": 175,
-    "completed": 305
+    "completed": 299,
+    "ongoing": 181
   },
   "byCategory": [
     {
       "slug": "tam-ly",
       "name": "Tâm Lý",
-      "count": 369
+      "count": 352
     },
     {
       "slug": "chinh-kich",
       "name": "Chính Kịch",
-      "count": 338
+      "count": 321
     },
     {
       "slug": "hai-huoc",
       "name": "Hài Hước",
-      "count": 118
+      "count": 120
     },
     {
       "slug": "vien-tuong",
       "name": "Viễn Tưởng",
-      "count": 108
+      "count": 102
     },
     {
       "slug": "hanh-dong",
@@ -43,47 +43,47 @@
     {
       "slug": "phieu-luu",
       "name": "Phiêu Lưu",
-      "count": 97
-    },
-    {
-      "slug": "khoa-hoc",
-      "name": "Khoa Học",
-      "count": 90
+      "count": 96
     },
     {
       "slug": "hoat-hinh",
       "name": "Hoạt Hình",
-      "count": 87
+      "count": 91
+    },
+    {
+      "slug": "khoa-hoc",
+      "name": "Khoa Học",
+      "count": 88
     },
     {
       "slug": "hinh-su",
       "name": "Hình Sự",
-      "count": 70
+      "count": 72
     },
     {
       "slug": "bi-an",
       "name": "Bí Ẩn",
-      "count": 64
+      "count": 59
     },
     {
       "slug": "tinh-cam",
       "name": "Tình Cảm",
-      "count": 54
+      "count": 55
+    },
+    {
+      "slug": "gia-dinh",
+      "name": "Gia Đình",
+      "count": 21
     },
     {
       "slug": "tai-lieu",
       "name": "Tài Liệu",
-      "count": 19
+      "count": 21
     },
     {
       "slug": "kinh-di",
       "name": "Kinh Dị",
       "count": 18
-    },
-    {
-      "slug": "gia-dinh",
-      "name": "Gia Đình",
-      "count": 14
     },
     {
       "slug": "co-trang",
@@ -93,26 +93,16 @@
     {
       "slug": "tre-em",
       "name": "Trẻ Em",
-      "count": 9
+      "count": 12
     },
     {
       "slug": "am-nhac",
       "name": "Âm Nhạc",
-      "count": 5
-    },
-    {
-      "slug": "lich-su",
-      "name": "Lịch Sử",
-      "count": 4
+      "count": 6
     },
     {
       "slug": "chien-tranh",
       "name": "Chiến Tranh",
-      "count": 4
-    },
-    {
-      "slug": "than-thoai",
-      "name": "Thần Thoại",
       "count": 4
     },
     {
@@ -121,8 +111,13 @@
       "count": 3
     },
     {
-      "slug": "mien-tay",
-      "name": "Miền Tây",
+      "slug": "than-thoai",
+      "name": "Thần Thoại",
+      "count": 3
+    },
+    {
+      "slug": "lich-su",
+      "name": "Lịch Sử",
       "count": 2
     },
     {
@@ -141,8 +136,23 @@
       "count": 1
     },
     {
+      "slug": "gia-tuong",
+      "name": "Giả Tượng",
+      "count": 1
+    },
+    {
+      "slug": "khac",
+      "name": "Khac",
+      "count": 1
+    },
+    {
       "slug": "tv-shows",
       "name": "TV Shows",
+      "count": 1
+    },
+    {
+      "slug": "mien-tay",
+      "name": "Miền Tây",
       "count": 1
     }
   ]

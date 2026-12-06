@@ -1,0 +1,55 @@
+{
+  "id": "ghost-soldier-2026-765cd18c",
+  "source": "phimapi",
+  "slug": "ghost-soldier",
+  "name": "Lính bóng ma",
+  "originName": "Ghost Soldier",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261205/ghost-soldier-poster-2.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261205/ghost-soldier-thumb-2.webp",
+  "year": 2026,
+  "type": "single",
+  "status": "completed",
+  "episodeCurrent": "Hoàn Tất (1/1)",
+  "categories": [
+    {
+      "name": "Hành Động",
+      "slug": "hanh-dong"
+    },
+    {
+      "name": "Tâm Lý",
+      "slug": "tam-ly"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Mỹ",
+      "slug": "my"
+    },
+    {
+      "name": "Hồng Kông",
+      "slug": "hong-kong"
+    }
+  ],
+  "description": "<p>Henry \"Fitz\" Fitzgerald (cựu lính đặc nhiệm và kỹ sư phát triển vũ khí) sống ẩn dật nhưng phải dùng công nghệ thử nghiệm cùng kỹ năng chiến đấu để chống lại một tập đoàn nước ngoài đang chiếm đất của hàng xóm tại quê nhà.</p>",
+  "quality": "FHD",
+  "lang": "Vietsub",
+  "episodes": [
+    {
+      "name": "Tập 01",
+      "slug": "tap-01",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261206/ljWznAMA/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261206/ljWznAMA/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "ghost-soldier",
+      "episodeCount": 1,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}

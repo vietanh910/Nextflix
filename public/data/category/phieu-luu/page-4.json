@@ -2,7 +2,7 @@
   "slug": "phieu-luu",
   "name": "Phiêu Lưu",
   "page": 4,
-  "totalPages": 5,
+  "totalPages": 4,
   "items": [
     {
       "id": "hitpig-2024-ae95bedf",
@@ -56,7 +56,7 @@
       "year": 2024,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 231",
+      "episodeCurrent": "Tập 233",
       "categories": [
         {
           "name": "Hành Động",
@@ -75,6 +75,43 @@
         {
           "name": "Trung Quốc",
           "slug": "trung-quoc"
+        }
+      ]
+    },
+    {
+      "id": "solo-leveling-2024-07c7cfa6",
+      "source": "phimapi",
+      "slug": "thang-cap-mot-minh",
+      "name": "Thăng cấp một mình",
+      "originName": "Solo Leveling",
+      "posterUrl": "https://phimimg.com/upload/vod/20251228-1/1ea9e68e59a1061cdadaa768314b7b49.jpg",
+      "thumbUrl": "https://phimimg.com/upload/vod/20251228-1/09c9117969b2202d630d035456b6f6b0.jpg",
+      "year": 2024,
+      "type": "anime",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (26/26)",
+      "categories": [
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Phiêu Lưu",
+          "slug": "phieu-luu"
+        },
+        {
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
         }
       ]
     },
@@ -282,7 +319,7 @@
       "year": 2023,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 168",
+      "episodeCurrent": "Tập 169",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -338,6 +375,55 @@
       ]
     },
     {
+      "id": "kung-fu-panda-the-dragon-2022-7cb30409",
+      "source": "phimapi",
+      "slug": "kung-fu-panda-hiep-si-rong",
+      "name": "Kung Fu Panda: Hiệp Sĩ Rồng",
+      "originName": "Kung Fu Panda: The Dragon Knight",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-poster-3.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261205/kung-fu-panda-hiep-si-rong-thumb-3.webp",
+      "year": 2022,
+      "type": "anime",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (42/42)",
+      "categories": [
+        {
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
+        },
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Phiêu Lưu",
+          "slug": "phieu-luu"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        },
+        {
+          "name": "Trẻ Em",
+          "slug": "tre-em"
+        },
+        {
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        }
+      ]
+    },
+    {
       "id": "goodbye-don-glees-2022-2b174fd2",
       "source": "phimapi",
       "slug": "tam-biet-don-glees",
@@ -367,6 +453,51 @@
         {
           "name": "Nhật Bản",
           "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "id": "miraculous-tales-of-lady-2022-b9caa6ff",
+      "source": "phimapi",
+      "slug": "vien-ngoc-than-chuyen-ve-bo-rua-va-meo-mun-phan-5",
+      "name": "Viên Ngọc Thần Chuyện Về Bọ Rùa Và Mèo Mun (Phần 5)",
+      "originName": "Miraculous Tales Of Ladybug & Cat Noir (Season 5)",
+      "posterUrl": "https://phimimg.com/uploads/movies/20260812/vien-ngoc-than-chuyen-ve-bo-rua-va-meo-mun-phan-5-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20260812/vien-ngoc-than-chuyen-ve-bo-rua-va-meo-mun-phan-5-thumb.webp",
+      "year": 2022,
+      "type": "anime",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (13/13)",
+      "categories": [
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Phiêu Lưu",
+          "slug": "phieu-luu"
+        },
+        {
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
+        },
+        {
+          "name": "Trẻ Em",
+          "slug": "tre-em"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Pháp",
+          "slug": "phap"
+        },
+        {
+          "name": "Hàn Quốc",
+          "slug": "han-quoc"
         }
       ]
     },
@@ -422,7 +553,7 @@
       "year": 2021,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 569",
+      "episodeCurrent": "Tập 570",
       "categories": [
         {
           "name": "Cổ Trang",
@@ -496,7 +627,7 @@
       "year": 2020,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 202",
+      "episodeCurrent": "Tập 286",
       "categories": [
         {
           "name": "Hành Động",
@@ -533,7 +664,7 @@
       "year": 2020,
       "type": "anime",
       "status": "ongoing",
-      "episodeCurrent": "Tập 251",
+      "episodeCurrent": "Tập 252",
       "categories": [
         {
           "name": "Hành Động",
@@ -556,47 +687,6 @@
         {
           "name": "Trung Quốc",
           "slug": "trung-quoc"
-        }
-      ]
-    },
-    {
-      "id": "wonder-woman-1984-2020-91f16ffd",
-      "source": "phimapi",
-      "slug": "wonder-woman-1984-nu-than-chien-binh",
-      "name": "Wonder Woman 1984: Nữ Thần Chiến Binh",
-      "originName": "Wonder Woman 1984",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261104/wonder-woman-1984-nu-than-chien-binh-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261104/wonder-woman-1984-nu-than-chien-binh-thumb.webp",
-      "year": 2020,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
         }
       ]
     },
@@ -683,75 +773,59 @@
       ]
     },
     {
-      "id": "stargate-atlantis-season-2008-84db4a9b",
+      "id": "fullmetal-alchemist-the--2011-edb25c24",
       "source": "phimapi",
-      "slug": "tran-chien-xuyen-vu-tru-phan-5",
-      "name": "Trận Chiến Xuyên Vũ Trụ (Phần 5)",
-      "originName": "Stargate Atlantis (Season 5)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261031/tran-chien-xuyen-vu-tru-phan-5-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261031/tran-chien-xuyen-vu-tru-phan-5-thumb.webp",
-      "year": 2008,
-      "type": "series",
+      "slug": "fullmetal-alchemist-thanh-dia-cua-milos",
+      "name": "Fullmetal Alchemist: Thánh Địa Của Milos",
+      "originName": "Fullmetal Alchemist: The Sacred Star of Milos",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261201/fullmetal-alchemist-thanh-dia-cua-milos-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261201/fullmetal-alchemist-thanh-dia-cua-milos-thumb.webp",
+      "year": 2011,
+      "type": "anime",
       "status": "completed",
-      "episodeCurrent": "Hoàn Tất (20/20)",
+      "episodeCurrent": "Full",
       "categories": [
         {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
+          "name": "Phiêu Lưu",
+          "slug": "phieu-luu"
         },
         {
           "name": "Viễn Tưởng",
           "slug": "vien-tuong"
         },
         {
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
+        },
+        {
           "name": "Hành Động",
           "slug": "hanh-dong"
         },
         {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
         }
       ],
       "countries": [
         {
-          "name": "Canada",
-          "slug": "canada"
-        },
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
         }
       ]
     },
     {
-      "id": "stargate-atlantis-season-2007-5eed65be",
+      "id": "national-treasure-book-o-2007-5289cbea",
       "source": "phimapi",
-      "slug": "tran-chien-xuyen-vu-tru-phan-4",
-      "name": "Trận Chiến Xuyên Vũ Trụ (Phần 4)",
-      "originName": "Stargate Atlantis (Season 4)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261031/tran-chien-xuyen-vu-tru-phan-4-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261031/tran-chien-xuyen-vu-tru-phan-4-thumb.webp",
+      "slug": "kho-bau-quoc-gia-2-quyen-sach-bi-mat",
+      "name": "Kho Báu Quốc Gia 2: Quyển Sách Bí Mật",
+      "originName": "National Treasure: Book of Secrets",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261205/kho-bau-quoc-gia-2-quyen-sach-bi-mat-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261205/kho-bau-quoc-gia-2-quyen-sach-bi-mat-thumb.webp",
       "year": 2007,
-      "type": "series",
+      "type": "single",
       "status": "completed",
-      "episodeCurrent": "Hoàn Tất (20/20)",
+      "episodeCurrent": "Hoàn Tất (1/1)",
       "categories": [
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
         {
           "name": "Hành Động",
           "slug": "hanh-dong"
@@ -761,169 +835,14 @@
           "slug": "phieu-luu"
         },
         {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
+          "name": "Bí Ẩn",
+          "slug": "bi-an"
         }
       ],
       "countries": [
         {
-          "name": "Canada",
-          "slug": "canada"
-        },
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "stargate-atlantis-season-2006-0485e770",
-      "source": "phimapi",
-      "slug": "tran-chien-xuyen-vu-tru-phan-3",
-      "name": "Trận Chiến Xuyên Vũ Trụ (Phần 3)",
-      "originName": "Stargate Atlantis (Season 3)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261031/tran-chien-xuyen-vu-tru-phan-3-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261031/tran-chien-xuyen-vu-tru-phan-3-thumb.webp",
-      "year": 2006,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (20/20)",
-      "categories": [
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Canada",
-          "slug": "canada"
-        },
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "stargate-atlantis-season-2005-680a8158",
-      "source": "phimapi",
-      "slug": "tran-chien-xuyen-vu-tru-phan-2",
-      "name": "Trận Chiến Xuyên Vũ Trụ (Phần 2)",
-      "originName": "Stargate Atlantis (Season 2)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261031/tran-chien-xuyen-vu-tru-phan-2-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261031/tran-chien-xuyen-vu-tru-phan-2-thumb.webp",
-      "year": 2005,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (20/20)",
-      "categories": [
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Canada",
-          "slug": "canada"
-        },
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "stargate-atlantis-season-2004-f0890875",
-      "source": "phimapi",
-      "slug": "tran-chien-xuyen-vu-tru-phan-1",
-      "name": "Trận Chiến Xuyên Vũ Trụ (Phần 1)",
-      "originName": "Stargate Atlantis (Season 1)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261031/tran-chien-xuyen-vu-tru-phan-1-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261031/tran-chien-xuyen-vu-tru-phan-1-thumb.webp",
-      "year": 2004,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (20/20)",
-      "categories": [
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Canada",
-          "slug": "canada"
-        },
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
+          "name": "Mỹ",
+          "slug": "my"
         }
       ]
     },
@@ -938,7 +857,7 @@
       "year": 1996,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 23",
+      "episodeCurrent": "Tập 24",
       "categories": [
         {
           "name": "Khoa Học",
@@ -969,6 +888,47 @@
         {
           "name": "Nhật Bản",
           "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "id": "force-10-from-navarone-1978-21dd4f70",
+      "source": "phimapi",
+      "slug": "biet-doi-10-thanh-navarone",
+      "name": "Biệt Đội 10 Thành Navarone",
+      "originName": "Force 10 From Navarone",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261119/biet-doi-10-thanh-navarone-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261119/biet-doi-10-thanh-navarone-thumb.webp",
+      "year": 1978,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Phiêu Lưu",
+          "slug": "phieu-luu"
+        },
+        {
+          "name": "Chiến Tranh",
+          "slug": "chien-tranh"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Anh",
+          "slug": "anh"
+        },
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
         }
       ]
     }

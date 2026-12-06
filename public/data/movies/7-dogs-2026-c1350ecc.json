@@ -1,0 +1,55 @@
+{
+  "id": "7-dogs-2026-c1350ecc",
+  "source": "phimapi",
+  "slug": "7-dogs",
+  "name": "7 كلاب",
+  "originName": "7 Dogs",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261205/7-dogs-poster-2.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261205/7-dogs-thumb-2.webp",
+  "year": 2026,
+  "type": "single",
+  "status": "completed",
+  "episodeCurrent": "Hoàn Tất (1/1)",
+  "categories": [
+    {
+      "name": "Hành Động",
+      "slug": "hanh-dong"
+    },
+    {
+      "name": "Hài Hước",
+      "slug": "hai-huoc"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Ả Rập Xê Út",
+      "slug": "a-rap-xe-ut"
+    },
+    {
+      "name": "Ai Cập",
+      "slug": "ai-cap"
+    }
+  ],
+  "description": "<p>Interpol agent Khalid Al-Azzazi joins forces with Ghali Abu Dawood from the 7 Dogs crime syndicate to fight drug trafficking.</p>",
+  "quality": "FHD",
+  "lang": "Vietsub",
+  "episodes": [
+    {
+      "name": "Tập 01",
+      "slug": "tap-01",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261205/BUBNg0zC/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261205/BUBNg0zC/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "7-dogs",
+      "episodeCount": 1,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}

@@ -153,6 +153,39 @@
       ]
     },
     {
+      "id": "m-i-a-2026-182810b6",
+      "source": "phimapi",
+      "slug": "bong-ma-bao-thu",
+      "name": "Bóng Ma Báo Thù",
+      "originName": "M.I.A.",
+      "posterUrl": "https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "ongoing",
+      "episodeCurrent": "Hoàn Tất (9/9)",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Hình Sự",
+          "slug": "hinh-su"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
+        }
+      ]
+    },
+    {
       "id": "chiaroscuro-2026-fcada638",
       "source": "phimapi",
       "slug": "chiaroscuro",
@@ -252,43 +285,6 @@
         {
           "name": "Nhật Bản",
           "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "collision-course-2026-ba76db8c",
-      "source": "phimapi",
-      "slug": "giao-diem-xung-dot",
-      "name": "Giao Điểm Xung Đột",
-      "originName": "Collision Course",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261031/giao-diem-xung-dot-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261031/giao-diem-xung-dot-thumb.webp",
-      "year": 2026,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Tây Ban Nha",
-          "slug": "tay-ban-nha"
         }
       ]
     },
@@ -439,7 +435,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 6",
+      "episodeCurrent": "Tập 07",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -542,7 +538,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 6",
+      "episodeCurrent": "Tập 7",
       "categories": [
         {
           "name": "Chính Kịch",
@@ -828,18 +824,22 @@
       ]
     },
     {
-      "id": "dream-2026-513fbd61",
+      "id": "neagley-2026-eee46699",
       "source": "phimapi",
-      "slug": "tuy-mong",
-      "name": "Tuý Mộng",
-      "originName": "Dream",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261017/tuy-mong-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261017/tuy-mong-thumb.webp",
+      "slug": "truy-tim-cong-ly-tham-tu-neagley",
+      "name": "Truy Tìm Công Lý / Thám Tử Neagley",
+      "originName": "Neagley",
+      "posterUrl": "https://phimimg.com/uploads/movies/20260920/truy-tim-cong-ly-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20260920/truy-tim-cong-ly-thumb.webp",
       "year": 2026,
       "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 18",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (13/13)",
       "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
         {
           "name": "Bí Ẩn",
           "slug": "bi-an"
@@ -847,16 +847,12 @@
         {
           "name": "Hình Sự",
           "slug": "hinh-su"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
         }
       ],
       "countries": [
         {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
+          "name": "Âu Mỹ",
+          "slug": "au-my"
         }
       ]
     }

@@ -1,0 +1,55 @@
+{
+  "id": "breeder-2026-26bcb08c",
+  "source": "phimapi",
+  "slug": "breeder",
+  "name": "Breeder",
+  "originName": "Breeder",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261205/breeder-poster-2.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261205/breeder-thumb-2.webp",
+  "year": 2026,
+  "type": "single",
+  "status": "completed",
+  "episodeCurrent": "Hoàn Tất (1/1)",
+  "categories": [
+    {
+      "name": "Kinh Dị",
+      "slug": "kinh-di"
+    },
+    {
+      "name": "Tâm Lý",
+      "slug": "tam-ly"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Mỹ",
+      "slug": "my"
+    },
+    {
+      "name": "Canada",
+      "slug": "canada"
+    }
+  ],
+  "description": "<p>An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.</p>",
+  "quality": "FHD",
+  "lang": "Vietsub",
+  "episodes": [
+    {
+      "name": "Tập 01",
+      "slug": "tap-01",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261205/x8W4iLpY/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261205/x8W4iLpY/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "breeder",
+      "episodeCount": 1,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}
