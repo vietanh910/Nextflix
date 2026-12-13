@@ -1,0 +1,59 @@
+{
+  "id": "outcome-2026-35fd2245",
+  "source": "phimapi",
+  "slug": "nhan-qua",
+  "name": "Nhân Quả - Outcome",
+  "originName": "Outcome",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261213/nhan-qua-poster.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261213/nhan-qua-thumb.webp",
+  "year": 2026,
+  "type": "single",
+  "status": "completed",
+  "episodeCurrent": "Full",
+  "categories": [
+    {
+      "name": "Hài Hước",
+      "slug": "hai-huoc"
+    },
+    {
+      "name": "Chính Kịch",
+      "slug": "chinh-kich"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Mỹ",
+      "slug": "my"
+    }
+  ],
+  "description": "<p>Reef Hawk, \"đứa con cưng\" trên các tấm áp phích của Hollywood từ năm sáu tuổi, đang không ổn chút nào. Khi biết mình bị tống tiền liên quan đến một đoạn video bí ẩn, Reef chủ động thực hiện hành trình chuộc lỗi để sửa chữa sai lầm, đối mặt với bóng ma tâm lý và tránh bị tẩy chay.</p>",
+  "quality": "FHD",
+  "lang": "Vietsub + Thuyết Minh",
+  "episodes": [
+    {
+      "name": "Full",
+      "slug": "full",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261213/7U8Evivv/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261213/7U8Evivv/index.m3u8"
+    },
+    {
+      "name": "Full",
+      "slug": "full",
+      "serverName": "Thuyết Minh",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://s6.kkphimplayer6.com/20260414/usVDMKtL/index.m3u8",
+      "m3u8Url": "https://s6.kkphimplayer6.com/20260414/usVDMKtL/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "nhan-qua",
+      "episodeCount": 2,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}

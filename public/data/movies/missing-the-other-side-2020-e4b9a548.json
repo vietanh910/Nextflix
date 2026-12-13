@@ -9,7 +9,7 @@
   "year": 2020,
   "type": "series",
   "status": "completed",
-  "episodeCurrent": "Hoàn Tất (25/25)",
+  "episodeCurrent": "Hoàn Tất (26/26)",
   "categories": [
     {
       "name": "Bí Ẩn",
@@ -195,6 +195,14 @@
       "m3u8Url": "https://a.kvp1202.com/20261205/Bl4daTgC/index.m3u8"
     },
     {
+      "name": "Tập 21",
+      "slug": "tap-21",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261206/9KF5gT9A/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261206/9KF5gT9A/index.m3u8"
+    },
+    {
       "name": "Tập 22",
       "slug": "tap-22",
       "serverName": "Vietsub",
@@ -239,7 +247,7 @@
     {
       "source": "phimapi",
       "slug": "mat-trai-cua-mat-tich",
-      "episodeCount": 25,
+      "episodeCount": 26,
       "priority": 1
     }
   ],

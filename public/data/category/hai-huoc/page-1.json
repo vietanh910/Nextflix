@@ -5,39 +5,6 @@
   "totalPages": 5,
   "items": [
     {
-      "id": "7-dogs-2026-c1350ecc",
-      "source": "phimapi",
-      "slug": "7-dogs",
-      "name": "7 كلاب",
-      "originName": "7 Dogs",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261205/7-dogs-poster-2.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261205/7-dogs-thumb-2.webp",
-      "year": 2026,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (1/1)",
-      "categories": [
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Ả Rập Xê Út",
-          "slug": "a-rap-xe-ut"
-        },
-        {
-          "name": "Ai Cập",
-          "slug": "ai-cap"
-        }
-      ]
-    },
-    {
       "id": "alan-s-universe-2026-a9732fd8",
       "source": "phimapi",
       "slug": "alan-s-universe",
@@ -64,6 +31,35 @@
         }
       ],
       "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        }
+      ]
+    },
+    {
+      "id": "ali-g-who-iz-i-2026-564698af",
+      "source": "phimapi",
+      "slug": "ali-g-who-iz-i-2026",
+      "name": "Ali G: Tôi Là Ai",
+      "originName": "Ali G: Who Iz I?",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/ali-g-who-iz-i-2026-poster-2.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/ali-g-who-iz-i-2026-thumb-2.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Anh",
+          "slug": "anh"
+        },
         {
           "name": "Mỹ",
           "slug": "my"
@@ -395,6 +391,47 @@
       ]
     },
     {
+      "id": "the-wrecking-crew-2026-a111dab5",
+      "source": "phimapi",
+      "slug": "biet-doi-dap-pha",
+      "name": "Biệt Đội Đập Phá",
+      "originName": "The Wrecking Crew",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/biet-doi-dap-pha-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/biet-doi-dap-pha-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        },
+        {
+          "name": "Hình Sự",
+          "slug": "hinh-su"
+        },
+        {
+          "name": "Bí Ẩn",
+          "slug": "bi-an"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        },
+        {
+          "name": "Canada",
+          "slug": "canada"
+        }
+      ]
+    },
+    {
       "id": "practical-magic-2-2026-6a607aed",
       "source": "phimapi",
       "slug": "practical-magic-2",
@@ -428,51 +465,80 @@
       ]
     },
     {
-      "id": "steps-2026-4605b25d",
+      "id": "buddy-2026-cc7c2fe1",
       "source": "phimapi",
-      "slug": "chi-em-ke",
-      "name": "Chị Em Kế",
-      "originName": "Steps",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261120/chi-em-ke-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261120/chi-em-ke-thumb.webp",
+      "slug": "buddy",
+      "name": "Buddy: Sát Nhân Kỳ Lân",
+      "originName": "Buddy",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/buddy-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/buddy-thumb.webp",
       "year": 2026,
-      "type": "anime",
+      "type": "single",
       "status": "completed",
-      "episodeCurrent": "Hoàn Tất (1/1)",
+      "episodeCurrent": "Full",
       "categories": [
         {
-          "name": "Hoạt Hình",
-          "slug": "hoat-hinh"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
         },
         {
           "name": "Hài Hước",
           "slug": "hai-huoc"
         },
         {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        },
+        {
+          "name": "Israel",
+          "slug": "israel"
+        }
+      ]
+    },
+    {
+      "id": "steps-2026-0f371ff9",
+      "source": "phimapi",
+      "slug": "steps-2026",
+      "name": "Chị em kế",
+      "originName": "Steps",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/steps-2026-poster-2.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/steps-2026-thumb-2.webp",
+      "year": 2026,
+      "type": "anime",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
+        },
+        {
           "name": "Gia Đình",
           "slug": "gia-dinh"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
         },
         {
           "name": "Phiêu Lưu",
           "slug": "phieu-luu"
         },
         {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
         }
       ],
       "countries": [
         {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        },
-        {
-          "name": "Úc",
-          "slug": "uc"
+          "name": "Mỹ",
+          "slug": "my"
         }
       ]
     },
@@ -556,12 +622,12 @@
       "slug": "wicker",
       "name": "Chồng Mây Tre",
       "originName": "Wicker",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261205/wicker-poster-2.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261205/wicker-thumb-2.webp",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/wicker-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/wicker-thumb.webp",
       "year": 2026,
       "type": "single",
       "status": "completed",
-      "episodeCurrent": "Hoàn Tất (1/1)",
+      "episodeCurrent": "Full",
       "categories": [
         {
           "name": "Tình Cảm",
@@ -839,76 +905,6 @@
         {
           "name": "Thái Lan",
           "slug": "thai-lan"
-        }
-      ]
-    },
-    {
-      "id": "merry-berry-love-2026-e9c3a9d3",
-      "source": "phimapi",
-      "slug": "dau-tay-ngot-ngao",
-      "name": "Dâu Tây Ngọt Ngào",
-      "originName": "Merry Berry Love",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261008/dau-tay-ngot-ngao-phan-1-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261008/dau-tay-ngot-ngao-phan-1-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 6",
-      "categories": [
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tình Cảm",
-          "slug": "tinh-cam"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
-        },
-        {
-          "name": "Hàn Quốc",
-          "slug": "han-quoc"
-        }
-      ]
-    },
-    {
-      "id": "dhindora-season-2-2026-21fd9ccc",
-      "source": "phimapi",
-      "slug": "dhindora-phan-2",
-      "name": "Dhindora (Phần 2)",
-      "originName": "Dhindora (Season 2)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261121/dhindora-phan-2-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261121/dhindora-phan-2-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (8/8)",
-      "categories": [
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Ấn Độ",
-          "slug": "an-do"
         }
       ]
     }

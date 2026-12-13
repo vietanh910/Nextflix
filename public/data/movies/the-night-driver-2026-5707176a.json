@@ -1,0 +1,55 @@
+{
+  "id": "the-night-driver-2026-5707176a",
+  "source": "phimapi",
+  "slug": "the-night-driver",
+  "name": "Tài Xế Đêm",
+  "originName": "The Night Driver",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261212/the-night-driver-poster-3.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261212/the-night-driver-thumb-3.webp",
+  "year": 2026,
+  "type": "single",
+  "status": "completed",
+  "episodeCurrent": "Full",
+  "categories": [
+    {
+      "name": "Hành Động",
+      "slug": "hanh-dong"
+    },
+    {
+      "name": "Tâm Lý",
+      "slug": "tam-ly"
+    },
+    {
+      "name": "Kinh Dị",
+      "slug": "kinh-di"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Mỹ",
+      "slug": "my"
+    }
+  ],
+  "description": "<p>Hurdis Matheson, một nhân viên bán dược phẩm lưu động, đang tuyệt vọng trở về nhà với vợ Cheryl và gia đình sau khi thoát chết trong cuộc chạm trán với một kẻ giết người tâm thần, nhưng lại bị hắn ta truy đuổi không ngừng nghỉ khắp đất nước.</p>",
+  "quality": "FHD",
+  "lang": "Vietsub",
+  "episodes": [
+    {
+      "name": "Full",
+      "slug": "full",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261212/ertNDU8K/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261212/ertNDU8K/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "the-night-driver",
+      "episodeCount": 1,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}

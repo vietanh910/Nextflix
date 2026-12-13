@@ -2,54 +2,25 @@
   "slug": "tam-ly",
   "name": "Tâm Lý",
   "page": 2,
-  "totalPages": 15,
+  "totalPages": 14,
   "items": [
     {
-      "id": "breeder-2026-26bcb08c",
+      "id": "blue-box-season-2-2026-5fffa961",
       "source": "phimapi",
-      "slug": "breeder",
-      "name": "Breeder",
-      "originName": "Breeder",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261205/breeder-poster-2.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261205/breeder-thumb-2.webp",
+      "slug": "blue-box-phan-2",
+      "name": "Blue Box (Phần 2)",
+      "originName": "Blue Box (Season 2)",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261005/blue-box-phan-2-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261005/blue-box-phan-2-thumb.webp",
       "year": 2026,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (1/1)",
+      "type": "anime",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 8",
       "categories": [
         {
-          "name": "Kinh Dị",
-          "slug": "kinh-di"
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
         },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Mỹ",
-          "slug": "my"
-        },
-        {
-          "name": "Canada",
-          "slug": "canada"
-        }
-      ]
-    },
-    {
-      "id": "khom-khlang-uncut-ver-2026-2cf47a70",
-      "source": "phimapi",
-      "slug": "bua-ngai-troi-buoc-tran-yem",
-      "name": "Bùa Ngải Trói Buộc / Trấn Yểm",
-      "originName": "Khom Khlang (Uncut Ver.)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20260907/khom-khlang-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20260907/khom-khlang-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (10/10)",
-      "categories": [
         {
           "name": "Chính Kịch",
           "slug": "chinh-kich"
@@ -61,8 +32,8 @@
       ],
       "countries": [
         {
-          "name": "Thái Lan",
-          "slug": "thai-lan"
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
         }
       ]
     },
@@ -96,6 +67,39 @@
         {
           "name": "Nhật Bản",
           "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "id": "whalefall-2026-5a25e044",
+      "source": "phimapi",
+      "slug": "ca-voi-nuot-chung",
+      "name": "Cá Voi Nuốt Chửng",
+      "originName": "Whalefall",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261018/ca-voi-nuot-chung-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261018/ca-voi-nuot-chung-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
         }
       ]
     },
@@ -199,43 +203,6 @@
       ]
     },
     {
-      "id": "a-story-of-derry-2026-af90da88",
-      "source": "phimapi",
-      "slug": "cau-chuyen-ve-derry",
-      "name": "Câu Chuyện Về Derry",
-      "originName": "A Story of Derry",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261109/cau-chuyen-ve-derry-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261109/cau-chuyen-ve-derry-thumb.webp",
-      "year": 2026,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Kinh Dị",
-          "slug": "kinh-di"
-        },
-        {
-          "name": "Bí Ẩn",
-          "slug": "bi-an"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
       "id": "teach-me-touch-me-2026-59b466ea",
       "source": "phimapi",
       "slug": "cham-vao-anh-day-toi-cach-yeu",
@@ -298,55 +265,6 @@
         {
           "name": "Nhật Bản",
           "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "steps-2026-4605b25d",
-      "source": "phimapi",
-      "slug": "chi-em-ke",
-      "name": "Chị Em Kế",
-      "originName": "Steps",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261120/chi-em-ke-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261120/chi-em-ke-thumb.webp",
-      "year": 2026,
-      "type": "anime",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (1/1)",
-      "categories": [
-        {
-          "name": "Hoạt Hình",
-          "slug": "hoat-hinh"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Gia Đình",
-          "slug": "gia-dinh"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        },
-        {
-          "name": "Úc",
-          "slug": "uc"
         }
       ]
     },
@@ -490,39 +408,6 @@
         {
           "name": "Nhật Bản",
           "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "you-alone-know-me-2026-2b7644ee",
-      "source": "phimapi",
-      "slug": "chu-han-tri-hoa-y",
-      "name": "Chu Hàn Tri Hoạ Ý",
-      "originName": "You Alone Know Me",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261028/chu-han-tri-hoa-y-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261028/chu-han-tri-hoa-y-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (29/29)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        },
-        {
-          "name": "Tình Cảm",
-          "slug": "tinh-cam"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
         }
       ]
     },
@@ -700,39 +585,6 @@
       ]
     },
     {
-      "id": "the-melody-of-love-2026-dbb85154",
-      "source": "phimapi",
-      "slug": "co-nhac-phong-hoa-luc",
-      "name": "Cổ Nhạc Phong Hoa Lục",
-      "originName": "The Melody Of Love",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261129/co-nhac-phong-hoa-luc-thumb.webp",
-      "year": 2026,
-      "type": "series",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 7",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Cổ Trang",
-          "slug": "co-trang"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
-        }
-      ]
-    },
-    {
       "id": "kong-tao-2026-f5f8e3e7",
       "source": "phimapi",
       "slug": "co-thuat-hac-ngai",
@@ -803,25 +655,25 @@
       ]
     },
     {
-      "id": "the-blue-road-2026-4487c255",
+      "id": "good-partner-season-2-2026-ca26564b",
       "source": "phimapi",
-      "slug": "con-duong-buon-dau",
-      "name": "Con Đường Buồn Đau",
-      "originName": "The Blue Road",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261120/con-duong-buon-dau-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261120/con-duong-buon-dau-thumb.webp",
+      "slug": "cong-su-hoan-hao-phan-2",
+      "name": "Cộng Sự Hoàn Hảo (Phần 2)",
+      "originName": "Good Partner (Season 2)",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261121/cong-su-hoan-hao-phan-2-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261121/cong-su-hoan-hao-phan-2-thumb.webp",
       "year": 2026,
       "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (8/8)",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 4",
       "categories": [
         {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
         },
         {
-          "name": "Bí Ẩn",
-          "slug": "bi-an"
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
         },
         {
           "name": "Tâm Lý",
@@ -832,6 +684,146 @@
         {
           "name": "Hàn Quốc",
           "slug": "han-quoc"
+        }
+      ]
+    },
+    {
+      "id": "kijsada-paradise-2026-4d09f352",
+      "source": "phimapi",
+      "slug": "cong-vien-giai-thoat",
+      "name": "Công Viên Giải Thoát",
+      "originName": "Kijsada Paradise",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261112/cong-vien-giai-thoat-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261112/cong-vien-giai-thoat-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Thái Lan",
+          "slug": "thai-lan"
+        }
+      ]
+    },
+    {
+      "id": "cunk-on-cinema-2026-3b8d807a",
+      "source": "phimapi",
+      "slug": "cunk-noi-ve-dien-anh",
+      "name": "Cunk Nói Về Điện Ảnh",
+      "originName": "Cunk On Cinema",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261116/cunk-noi-ve-dien-anh-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261116/cunk-noi-ve-dien-anh-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (6/6)",
+      "categories": [
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        },
+        {
+          "name": "Tài Liệu",
+          "slug": "tai-lieu"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Anh",
+          "slug": "anh"
+        }
+      ]
+    },
+    {
+      "id": "war-of-thorns-2026-2d974f70",
+      "source": "phimapi",
+      "slug": "cuoc-chien-hoa-hong-2026",
+      "name": "Cuộc Chiến Hoa Hồng",
+      "originName": "War Of Thorns",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261111/cuoc-chien-hoa-hong-2026-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261111/cuoc-chien-hoa-hong-2026-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 22",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Trung Quốc",
+          "slug": "trung-quoc"
+        },
+        {
+          "name": "Hồng Kông",
+          "slug": "hong-kong"
+        }
+      ]
+    },
+    {
+      "id": "jojo-s-bizarre-adventure-2026-b197aad7",
+      "source": "phimapi",
+      "slug": "cuoc-phieu-luu-ki-la-cua-jojo-phan-6",
+      "name": "Cuộc Phiêu Lưu Kì Lạ Của JoJo (Phần 6)",
+      "originName": "JoJo's Bizarre Adventure (Season 6) (Steel Ball Run)",
+      "posterUrl": "https://phimimg.com/upload/vod/20260222-1/a258273d30b04ac810a90432688e7239.jpg",
+      "thumbUrl": "https://phimimg.com/upload/vod/20260222-1/33ecf61aa14ce8f06816ae5dd2cdb163.jpg",
+      "year": 2026,
+      "type": "anime",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 11",
+      "categories": [
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Phiêu Lưu",
+          "slug": "phieu-luu"
+        },
+        {
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
         }
       ]
     }

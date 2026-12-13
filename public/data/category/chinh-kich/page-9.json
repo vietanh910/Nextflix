@@ -2,8 +2,103 @@
   "slug": "chinh-kich",
   "name": "Chính Kịch",
   "page": 9,
-  "totalPages": 14,
+  "totalPages": 13,
   "items": [
+    {
+      "id": "hamlet-2026-3144dc78",
+      "source": "phimapi",
+      "slug": "xom-nho",
+      "name": "Xóm Nhỏ",
+      "originName": "Hamlet",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261022/xom-nho-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261022/xom-nho-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "ongoing",
+      "episodeCurrent": "Tập 26",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Gia Đình",
+          "slug": "gia-dinh"
+        },
+        {
+          "name": "Tình Cảm",
+          "slug": "tinh-cam"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Việt Nam",
+          "slug": "viet-nam"
+        }
+      ]
+    },
+    {
+      "id": "mr-fanboy-2026-9d966f80",
+      "source": "phimapi",
+      "slug": "yeu-het-long-chang-fanboy",
+      "name": "Yêu Hết Lòng Chàng Fanboy",
+      "originName": "Mr. Fanboy",
+      "posterUrl": "https://phimimg.com/uploads/movies/20260830/yeu-het-long-chang-fanboy-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20260830/yeu-het-long-chang-fanboy-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (12/12)",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tình Cảm",
+          "slug": "tinh-cam"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Thái Lan",
+          "slug": "thai-lan"
+        }
+      ]
+    },
+    {
+      "id": "love-is-blind-season-11-2026-1b3aab16",
+      "source": "phimapi",
+      "slug": "yeu-la-mu-quang-phan-11",
+      "name": "Yêu Là Mù Quáng (Phần 11)",
+      "originName": "Love Is Blind (Season 11)",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261117/yeu-la-mu-quang-phan-11-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261117/yeu-la-mu-quang-phan-11-thumb.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Hoàn Tất (13/13)",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
+        }
+      ]
+    },
     {
       "id": "love-is-blind-habibi-sea-2026-1c8b9050",
       "source": "phimapi",
@@ -207,51 +302,6 @@
       ]
     },
     {
-      "id": "the-choral-2025-6297ed6f",
-      "source": "phimapi",
-      "slug": "ban-hop-xuong",
-      "name": "Bản Hợp Xướng",
-      "originName": "The Choral",
-      "posterUrl": "https://phimimg.com/upload/vod/20260105-1/61f1728beca8cd4573496fef568c0da5.jpg",
-      "thumbUrl": "https://phimimg.com/upload/vod/20260105-1/c102a5b185ced8c4332d6ea604782de0.jpg",
-      "year": 2025,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Âm Nhạc",
-          "slug": "am-nhac"
-        },
-        {
-          "name": "Chiến Tranh",
-          "slug": "chien-tranh"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Anh",
-          "slug": "anh"
-        },
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
       "id": "the-supreme-dantian-star-2025-5a8d114d",
       "source": "phimapi",
       "slug": "bat-dau-voi-chi-ton-dan-dien",
@@ -346,43 +396,6 @@
         {
           "name": "Việt Nam",
           "slug": "viet-nam"
-        }
-      ]
-    },
-    {
-      "id": "9-1-1-season-9-2025-45b50ee6",
-      "source": "phimapi",
-      "slug": "cuoc-goi-khan-cap-9-1-1-phan-9",
-      "name": "Cuộc Gọi Khẩn Cấp 9-1-1 (Phần 9)",
-      "originName": "9-1-1 (Season 9)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20260815/cuoc-goi-khan-cap-9-1-1-phan-9-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20260815/cuoc-goi-khan-cap-9-1-1-phan-9-thumb.webp",
-      "year": 2025,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (18/18)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
-        },
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
         }
       ]
     },
@@ -560,6 +573,39 @@
       ]
     },
     {
+      "id": "the-rainmaker-2025-aaa9412f",
+      "source": "phimapi",
+      "slug": "ke-tao-mua",
+      "name": "Kẻ Tạo Mưa",
+      "originName": "The Rainmaker",
+      "posterUrl": "https://phimimg.com/upload/vod/20250817-1/f7ee0ea91cc73cbdeb8de822128fe048.jpg",
+      "thumbUrl": "https://phimimg.com/upload/vod/20250817-1/a733015464129847b78b3e33bee338d5.jpg",
+      "year": 2025,
+      "type": "series",
+      "status": "completed",
+      "episodeCurrent": "Tập 18",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Bí Ẩn",
+          "slug": "bi-an"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
+        }
+      ]
+    },
+    {
       "id": "how-to-suffer-101-2025-c16ac866",
       "source": "phimapi",
       "slug": "khoa-hoc-hanh-phuc",
@@ -709,106 +755,28 @@
       ]
     },
     {
-      "id": "the-hunting-wives-season-2025-f091f555",
+      "id": "audrey-s-children-2025-9f689506",
       "source": "phimapi",
-      "slug": "nhung-quy-ba-tho-san-phan-1",
-      "name": "Những Quý Bà Thợ Săn (Phần 1)",
-      "originName": "The Hunting Wives (Season 1)",
-      "posterUrl": "https://phimimg.com/upload/vod/20250727-1/be683343836da100d2fcc4f41b703590.jpg",
-      "thumbUrl": "https://phimimg.com/upload/vod/20250727-1/aabacccc9e6f0b70a41171eb9fe4b712.jpg",
+      "slug": "audrey-s-children",
+      "name": "Những Đứa Trẻ của Audrey",
+      "originName": "Audrey's Children",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261211/audrey-s-children-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261211/audrey-s-children-thumb.webp",
       "year": 2025,
-      "type": "series",
+      "type": "single",
       "status": "completed",
-      "episodeCurrent": "Hoàn Tất (8/8)",
+      "episodeCurrent": "Full",
       "categories": [
         {
           "name": "Chính Kịch",
           "slug": "chinh-kich"
-        },
-        {
-          "name": "Bí Ẩn",
-          "slug": "bi-an"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
         }
       ],
       "countries": [
         {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "tulsa-king-season-3-2025-5d4872a0",
-      "source": "phimapi",
-      "slug": "ong-trum-giang-ho-phan-3",
-      "name": "Ông Trùm Giang Hồ (Phần 3)",
-      "originName": "Tulsa King (Season 3)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261103/ong-trum-giang-ho-phan-3-poster.webp",
-      "thumbUrl": "https://phimimg.com/upload/vod/20250923-1/7e29ec545c8e4f582bbc33913a312b0b.jpg",
-      "year": 2025,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (10/10)",
-      "categories": [
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
+          "name": "Mỹ",
+          "slug": "my"
         },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        },
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "power-book-iii-raising-k-2025-af3e0c60",
-      "source": "phimapi",
-      "slug": "quyen-luc-quyen-iii-nuoi-day-kanan-phan-4",
-      "name": "Quyền Lực Quyển III: Nuôi Dạy Kanan (Phần 4)",
-      "originName": "Power Book III: Raising Kanan (Season 4)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-quyen-iii-nuoi-day-kanan-phan-4-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-quyen-iii-nuoi-day-kanan-phan-4-thumb.webp",
-      "year": 2025,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (10/10)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
         {
           "name": "Âu Mỹ",
           "slug": "au-my"

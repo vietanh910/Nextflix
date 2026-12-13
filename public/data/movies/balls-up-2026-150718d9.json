@@ -1,0 +1,55 @@
+{
+  "id": "balls-up-2026-150718d9",
+  "source": "phimapi",
+  "slug": "balls-up",
+  "name": "Phi Vụ Hỏng Bét",
+  "originName": "Balls Up",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261213/balls-up-poster.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261213/balls-up-thumb.webp",
+  "year": 2026,
+  "type": "single",
+  "status": "completed",
+  "episodeCurrent": "Full",
+  "categories": [
+    {
+      "name": "Hài Hước",
+      "slug": "hai-huoc"
+    },
+    {
+      "name": "Hành Động",
+      "slug": "hanh-dong"
+    },
+    {
+      "name": "Phiêu Lưu",
+      "slug": "phieu-luu"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Mỹ",
+      "slug": "my"
+    }
+  ],
+  "description": "<p>Hai nhân viên tiếp thị Brad và Elijah đến Brazil để thực hiện một chiến dịch tài trợ bao cao su cho World Cup. Tuy nhiên, một buổi ăn mừng quá chén bất ngờ gây ra vụ bê bối chấn động quốc tế. Bị truy đuổi bởi những cổ động viên cuồng nhiệt, các băng nhóm tội phạm và quan chức đầy tham vọng, cả hai phải tìm cách cứu vãn sự nghiệp và trở về nhà an toàn.</p>",
+  "quality": "FHD",
+  "lang": "Vietsub",
+  "episodes": [
+    {
+      "name": "Full",
+      "slug": "full",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261213/LUnHBgeR/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261213/LUnHBgeR/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "balls-up",
+      "episodeCount": 1,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}

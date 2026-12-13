@@ -1,0 +1,55 @@
+{
+  "id": "apex-2026-1907fbc5",
+  "source": "phimapi",
+  "slug": "san-mang-dinh-cao-sinh-ton",
+  "name": "Săn Mạng",
+  "originName": "Apex",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261213/san-mang-dinh-cao-sinh-ton-poster-2.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261213/san-mang-dinh-cao-sinh-ton-thumb-2.webp",
+  "year": 2026,
+  "type": "single",
+  "status": "completed",
+  "episodeCurrent": "Full",
+  "categories": [
+    {
+      "name": "Hành Động",
+      "slug": "hanh-dong"
+    },
+    {
+      "name": "Tâm Lý",
+      "slug": "tam-ly"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Mỹ",
+      "slug": "my"
+    },
+    {
+      "name": "Iceland",
+      "slug": "iceland"
+    }
+  ],
+  "description": "<p>Đang đau buồn, người phụ nữ nọ thử thách giới hạn trong chuyến phiêu lưu đơn độc giữa vùng hoang dã Úc, nhưng lại bị cuốn vào trò chơi méo mó của một kẻ sát nhân coi cô là con mồi.</p>",
+  "quality": "FHD",
+  "lang": "Vietsub",
+  "episodes": [
+    {
+      "name": "Full",
+      "slug": "full",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261213/PIeJq8Kx/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261213/PIeJq8Kx/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "san-mang-dinh-cao-sinh-ton",
+      "episodeCount": 1,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}

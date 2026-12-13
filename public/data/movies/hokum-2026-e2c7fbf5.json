@@ -1,0 +1,63 @@
+{
+  "id": "hokum-2026-e2c7fbf5",
+  "source": "phimapi",
+  "slug": "ba-tron",
+  "name": "Ba Trợn",
+  "originName": "Hokum",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261213/ba-tron-poster-2.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261213/ba-tron-thumb-2.webp",
+  "year": 2026,
+  "type": "single",
+  "status": "completed",
+  "episodeCurrent": "Full",
+  "categories": [
+    {
+      "name": "Kinh Dị",
+      "slug": "kinh-di"
+    },
+    {
+      "name": "Tâm Lý",
+      "slug": "tam-ly"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Ireland",
+      "slug": "ireland"
+    },
+    {
+      "name": "Ả rập Thống nhất",
+      "slug": "a-rap-thong-nhat"
+    },
+    {
+      "name": "Mỹ",
+      "slug": "my"
+    },
+    {
+      "name": "Hồng Kông",
+      "slug": "hong-kong"
+    }
+  ],
+  "description": "<p>Một nhà văn chuyên viết tiểu thuyết kinh dị đến một quán trọ hẻo lánh ở Ireland để rải tro cốt của cha mẹ mình. Không hay biết rằng nơi đây bị đồn đại là bị ám bởi một mụ phù thủy, anh dần nhận ra chuyến đi tưởng như riêng tư và yên lặng này đang kéo anh vào một nỗi kinh hoàng cổ xưa.</p>",
+  "quality": "FHD",
+  "lang": "Vietsub",
+  "episodes": [
+    {
+      "name": "Full",
+      "slug": "full",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261213/HfEcw8RX/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261213/HfEcw8RX/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "ba-tron",
+      "episodeCount": 1,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}

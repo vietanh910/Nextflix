@@ -1,0 +1,51 @@
+{
+  "id": "the-slightest-touch-2026-9901b032",
+  "source": "phimapi",
+  "slug": "the-slightest-touch",
+  "name": "The Slightest Touch",
+  "originName": "The Slightest Touch",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261212/the-slightest-touch-poster.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261212/the-slightest-touch-thumb.webp",
+  "year": 2026,
+  "type": "single",
+  "status": "completed",
+  "episodeCurrent": "Full",
+  "categories": [
+    {
+      "name": "Tài Liệu",
+      "slug": "tai-lieu"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Anh",
+      "slug": "anh"
+    },
+    {
+      "name": "Mỹ",
+      "slug": "my"
+    }
+  ],
+  "description": "",
+  "quality": "FHD",
+  "lang": "Vietsub",
+  "episodes": [
+    {
+      "name": "Full",
+      "slug": "full",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261212/qXCvKWmc/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261212/qXCvKWmc/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "the-slightest-touch",
+      "episodeCount": 1,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}

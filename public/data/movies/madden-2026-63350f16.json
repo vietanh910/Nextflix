@@ -1,0 +1,51 @@
+{
+  "id": "madden-2026-63350f16",
+  "source": "phimapi",
+  "slug": "madden-2026",
+  "name": "Madden",
+  "originName": "Madden",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261213/madden-2026-poster-2.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261213/madden-2026-thumb-2.webp",
+  "year": 2026,
+  "type": "single",
+  "status": "completed",
+  "episodeCurrent": "Full",
+  "categories": [
+    {
+      "name": "Chính Kịch",
+      "slug": "chinh-kich"
+    },
+    {
+      "name": "Hài Hước",
+      "slug": "hai-huoc"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Mỹ",
+      "slug": "my"
+    }
+  ],
+  "description": "<p>Dựa trên câu chuyện có thật về John Madden, bộ phim tái hiện hành trình từ một huấn luyện viên bóng bầu dục giành chức vô địch Super Bowl đến trở thành bình luận viên thể thao nổi tiếng. Cùng người bạn Al Davis, ông tạo nên những dấu ấn lịch sử trong làng thể thao Mỹ, trước khi góp phần phát triển thương hiệu trò chơi điện tử Madden NFL nổi tiếng toàn cầu.</p>",
+  "quality": "FHD",
+  "lang": "Vietsub",
+  "episodes": [
+    {
+      "name": "Full",
+      "slug": "full",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261213/7dmnKkEv/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261213/7dmnKkEv/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "madden-2026",
+      "episodeCount": 1,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}

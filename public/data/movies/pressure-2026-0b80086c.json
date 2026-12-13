@@ -1,0 +1,59 @@
+{
+  "id": "pressure-2026-0b80086c",
+  "source": "phimapi",
+  "slug": "ap-luc",
+  "name": "Áp Lực",
+  "originName": "Pressure",
+  "posterUrl": "https://phimimg.com/uploads/movies/20261213/ap-luc-poster.webp",
+  "thumbUrl": "https://phimimg.com/uploads/movies/20261213/ap-luc-thumb.webp",
+  "year": 2026,
+  "type": "single",
+  "status": "completed",
+  "episodeCurrent": "Full",
+  "categories": [
+    {
+      "name": "Tâm Lý",
+      "slug": "tam-ly"
+    },
+    {
+      "name": "Lịch Sử",
+      "slug": "lich-su"
+    },
+    {
+      "name": "Chiến Tranh",
+      "slug": "chien-tranh"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Anh",
+      "slug": "anh"
+    },
+    {
+      "name": "Pháp",
+      "slug": "phap"
+    }
+  ],
+  "description": "<p>Lấy bối cảnh 72 giờ trước cuộc đổ bộ Normandy năm 1944, nhà khí tượng học James Stagg phải thuyết phục tướng Dwight D. Eisenhower thay đổi kế hoạch tác chiến vì điều kiện thời tiết nguy hiểm. Giữa áp lực quân sự, những bất đồng và trách nhiệm đối với sinh mạng của hàng nghìn binh sĩ, ông phải đưa ra dự báo có thể thay đổi cục diện Chiến tranh thế giới thứ hai. Phim dựa trên câu chuyện có thật.</p>",
+  "quality": "FHD",
+  "lang": "Vietsub",
+  "episodes": [
+    {
+      "name": "Full",
+      "slug": "full",
+      "serverName": "Vietsub",
+      "source": "phimapi",
+      "embedUrl": "https://player.phimapi.com/player/?url=https://a.kvp1202.com/20261213/ErUu2kAe/index.m3u8",
+      "m3u8Url": "https://a.kvp1202.com/20261213/ErUu2kAe/index.m3u8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "phimapi",
+      "slug": "ap-luc",
+      "episodeCount": 1,
+      "priority": 1
+    }
+  ],
+  "_priority": 1
+}

@@ -42,6 +42,43 @@
       ]
     },
     {
+      "id": "hope-2026-e36ebe8b",
+      "source": "phimapi",
+      "slug": "vung-tu-dia",
+      "name": "Hope: Vùng Tử Địa",
+      "originName": "Hope",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/vung-tu-dia-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/vung-tu-dia-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "name": "Bí Ẩn",
+          "slug": "bi-an"
+        },
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Hàn Quốc",
+          "slug": "han-quoc"
+        }
+      ]
+    },
+    {
       "id": "tougen-anki-season-2-2026-dfd6334d",
       "source": "phimapi",
       "slug": "huyet-quy-hon-chien-phan-2",
@@ -128,13 +165,13 @@
       ]
     },
     {
-      "id": "reawakened-man-2026-ca1cb568",
+      "id": "shelter-2026-0f1f4c6d",
       "source": "phimapi",
-      "slug": "ke-hoi-sinh",
-      "name": "Kẻ Hồi Sinh",
-      "originName": "Reawakened Man",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261109/ke-hoi-sinh-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261109/ke-hoi-sinh-thumb.webp",
+      "slug": "ke-an-dat",
+      "name": "Kẻ Ẩn Dật",
+      "originName": "Shelter",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/ke-an-dat-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/ke-an-dat-thumb.webp",
       "year": 2026,
       "type": "single",
       "status": "completed",
@@ -145,12 +182,8 @@
           "slug": "hanh-dong"
         },
         {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
+          "name": "Hình Sự",
+          "slug": "hinh-su"
         },
         {
           "name": "Tâm Lý",
@@ -159,8 +192,12 @@
       ],
       "countries": [
         {
-          "name": "Hàn Quốc",
-          "slug": "han-quoc"
+          "name": "Mỹ",
+          "slug": "my"
+        },
+        {
+          "name": "Anh",
+          "slug": "anh"
         }
       ]
     },
@@ -202,6 +239,39 @@
         {
           "name": "Nhật Bản",
           "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "id": "apocalypse-z-new-world-2026-7fa1aec9",
+      "source": "phimapi",
+      "slug": "khai-huyen-z-the-gioi-moi",
+      "name": "Khải Huyền Z: Thế Giới Mới",
+      "originName": "Apocalypse Z: New World",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/khai-huyen-z-the-gioi-moi-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/khai-huyen-z-the-gioi-moi-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        },
+        {
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Tây Ban Nha",
+          "slug": "tay-ban-nha"
         }
       ]
     },
@@ -272,6 +342,51 @@
         {
           "name": "Indonesia",
           "slug": "indonesia"
+        }
+      ]
+    },
+    {
+      "id": "storm-rider-legend-of-ha-2026-6de49496",
+      "source": "phimapi",
+      "slug": "storm-rider-legend-of-hammerhead-2026",
+      "name": "Kỵ Sĩ Bão Tố: Huyền Thoại Cá Mập Đầu Búa",
+      "originName": "Storm Rider: Legend of Hammerhead",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/storm-rider-legend-of-hammerhead-2026-poster-2.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/storm-rider-legend-of-hammerhead-2026-thumb-2.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Phiêu Lưu",
+          "slug": "phieu-luu"
+        },
+        {
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Croatia",
+          "slug": "croatia"
+        },
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        },
+        {
+          "name": "Serbia",
+          "slug": "serbia"
         }
       ]
     },
@@ -538,6 +653,39 @@
       ]
     },
     {
+      "id": "best-pancakes-in-the-cou-2026-82d84879",
+      "source": "phimapi",
+      "slug": "best-pancakes-in-the-county",
+      "name": "Món Ngon Chết Người",
+      "originName": "Best Pancakes in the County",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261212/best-pancakes-in-the-county-poster-3.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261212/best-pancakes-in-the-county-thumb-3.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        },
+        {
+          "name": "Hình Sự",
+          "slug": "hinh-su"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        }
+      ]
+    },
+    {
       "id": "ranma1-2-season-3-2026-123a8fc2",
       "source": "phimapi",
       "slug": "mot-nua-ranma-phan-3",
@@ -589,7 +737,7 @@
       "year": 2026,
       "type": "series",
       "status": "ongoing",
-      "episodeCurrent": "Tập 12",
+      "episodeCurrent": "Tập 13",
       "categories": [
         {
           "name": "Hành Động",
@@ -608,6 +756,43 @@
         {
           "name": "Malaysia",
           "slug": "malaysia"
+        }
+      ]
+    },
+    {
+      "id": "the-man-with-the-bag-2026-25b3ab04",
+      "source": "phimapi",
+      "slug": "the-man-with-the-bag",
+      "name": "Người Đàn Ông Với Chiếc Túi",
+      "originName": "The Man with the Bag",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261212/the-man-with-the-bag-poster-3.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261212/the-man-with-the-bag-thumb-3.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Gia Đình",
+          "slug": "gia-dinh"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        },
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
         }
       ]
     },
@@ -723,264 +908,31 @@
       ]
     },
     {
-      "id": "full-clearing-another-wo-2026-66719a71",
+      "id": "omega-2026-f66e0474",
       "source": "phimapi",
-      "slug": "pha-dao-di-gioi-cung-nu-than-khong-tin-do",
-      "name": "Phá Đảo Dị Giới Cùng Nữ Thần Không Tín Đồ",
-      "originName": "Full Clearing Another World Under A Goddess With Zero Believers",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261012/pha-dao-di-gioi-cung-nu-than-khong-tin-do-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261012/pha-dao-di-gioi-cung-nu-than-khong-tin-do-thumb.webp",
+      "slug": "omega-2026",
+      "name": "Omega: Đảo Quái Vật",
+      "originName": "Omega",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/omega-2026-poster-4.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/omega-2026-thumb-4.webp",
       "year": 2026,
-      "type": "anime",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 8",
-      "categories": [
-        {
-          "name": "Hoạt Hình",
-          "slug": "hoat-hinh"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "the-iceblade-sorcerer-sh-2026-fb49005d",
-      "source": "phimapi",
-      "slug": "phap-su-bang-kiem-phap-su-bang-kiem-se-thong-tri-the-gioi-phan-2",
-      "name": "Pháp Sư Băng Kiếm / Pháp Sư Băng Kiếm Sẽ Thống Trị Thế Giới (Phần 2)",
-      "originName": "The Iceblade Sorcerer Shall Rule The World (Season 2)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261009/phap-su-bang-kiem-phap-su-bang-kiem-se-thong-tri-the-gioi-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261009/phap-su-bang-kiem-phap-su-bang-kiem-se-thong-tri-the-gioi-thumb.webp",
-      "year": 2026,
-      "type": "anime",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 8",
-      "categories": [
-        {
-          "name": "Hoạt Hình",
-          "slug": "hoat-hinh"
-        },
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "the-laid-off-cheat-grant-2026-fd132ee3",
-      "source": "phimapi",
-      "slug": "phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai",
-      "name": "Pháp Sư Gian Lận Bị Sa Thải Tận Hưởng Cuộc Sống Thứ Hai",
-      "originName": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261008/phap-su-gian-lan-bi-sa-thai-tan-huong-cuoc-song-thu-hai-thumb.webp",
-      "year": 2026,
-      "type": "anime",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 8",
-      "categories": [
-        {
-          "name": "Hoạt Hình",
-          "slug": "hoat-hinh"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "psyren-2026-d2d86c07",
-      "source": "phimapi",
-      "slug": "psyren",
-      "name": "Psyren",
-      "originName": "PSYREN",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261006/psyren-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261006/psyren-thumb.webp",
-      "year": 2026,
-      "type": "anime",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 7",
-      "categories": [
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Hoạt Hình",
-          "slug": "hoat-hinh"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "romelia-war-chronicle-2026-a80d5ad9",
-      "source": "phimapi",
-      "slug": "romelia-chien-ky",
-      "name": "Romelia Chiến Ký",
-      "originName": "Romelia War Chronicle",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261007/romelia-chien-ky-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261007/romelia-chien-ky-thumb.webp",
-      "year": 2026,
-      "type": "anime",
-      "status": "ongoing",
-      "episodeCurrent": "Tập 9",
-      "categories": [
-        {
-          "name": "Hoạt Hình",
-          "slug": "hoat-hinh"
-        },
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Phiêu Lưu",
-          "slug": "phieu-luu"
-        },
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "daemons-of-the-shadow-re-2026-1cf71066",
-      "source": "phimapi",
-      "slug": "song-menh-coi-hoang-tuyen",
-      "name": "Song Mệnh Cõi Hoàng Tuyền",
-      "originName": "Daemons Of The Shadow Realm",
-      "posterUrl": "https://phimimg.com/upload/vod/20260406-1/3c48ae9098dc344eb0dd90b9ed136bcd.jpg",
-      "thumbUrl": "https://phimimg.com/upload/vod/20260406-1/5b01bfa978886e99a559d3a0d9b8940e.jpg",
-      "year": 2026,
-      "type": "anime",
+      "type": "single",
       "status": "completed",
-      "episodeCurrent": "Hoàn Tất (24/24)",
+      "episodeCurrent": "Full",
       "categories": [
-        {
-          "name": "Hành Động",
-          "slug": "hanh-dong"
-        },
-        {
-          "name": "Khoa Học",
-          "slug": "khoa-hoc"
-        },
         {
           "name": "Phiêu Lưu",
           "slug": "phieu-luu"
         },
         {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
+          "name": "Hành Động",
+          "slug": "hanh-dong"
         }
       ],
       "countries": [
         {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
+          "name": "Mỹ",
+          "slug": "my"
         }
       ]
     }

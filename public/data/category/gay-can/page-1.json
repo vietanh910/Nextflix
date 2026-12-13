@@ -5,35 +5,39 @@
   "totalPages": 1,
   "items": [
     {
-      "id": "soulm8te-2026-6401bbf8",
-      "source": "ophim",
-      "slug": "soulm8te",
-      "name": "Soulm8te",
-      "originName": "Soulm8te",
-      "posterUrl": "soulm8te-poster.webp",
-      "thumbUrl": "soulm8te-thumb.webp",
-      "year": 2026,
+      "id": "victims-of-the-day-2025-23c7a42e",
+      "source": "phimapi",
+      "slug": "victims-of-the-day",
+      "name": "Những nạn nhân của ngày hôm đó",
+      "originName": "Victims of the Day",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261211/victims-of-the-day-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261211/victims-of-the-day-thumb.webp",
+      "year": 2025,
       "type": "single",
       "status": "completed",
       "episodeCurrent": "Full",
       "categories": [
         {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Hình Sự",
+          "slug": "hinh-su"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        },
+        {
           "name": "Gây Cấn",
           "slug": "gay-can"
-        },
-        {
-          "name": "Khoa Học Viễn Tưởng",
-          "slug": "khoa-hoc-vien-tuong"
-        },
-        {
-          "name": "Kinh Dị",
-          "slug": "kinh-di"
         }
       ],
       "countries": [
         {
-          "name": "Mỹ",
-          "slug": "my"
+          "name": "Brazil",
+          "slug": "brazil"
         }
       ]
     }

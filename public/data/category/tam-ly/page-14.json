@@ -2,20 +2,94 @@
   "slug": "tam-ly",
   "name": "Tâm Lý",
   "page": 14,
-  "totalPages": 15,
+  "totalPages": 14,
   "items": [
     {
-      "id": "power-book-ii-ghost-seas-2020-6a73eadc",
+      "id": "the-santa-clause-1994-8790f973",
       "source": "phimapi",
-      "slug": "quyen-luc-quyen-ii-bong-ma-phan-1",
-      "name": "Quyền Lực Quyển II: Bóng Ma (Phần 1)",
-      "originName": "Power Book II: Ghost (Season 1)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-quyen-ii-bong-ma-phan-1-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-quyen-ii-bong-ma-phan-1-thumb.webp",
-      "year": 2020,
-      "type": "series",
+      "slug": "ong-gia-tuyet",
+      "name": "Ông Già Tuyết",
+      "originName": "The Santa Clause",
+      "posterUrl": "https://phimimg.com/upload/vod/20251214-1/f903e5cd35e0ac274bba6869f6be4671.jpg",
+      "thumbUrl": "https://phimimg.com/upload/vod/20251214-1/53d066e41c9f6c989991a2d78183e00e.jpg",
+      "year": 1994,
+      "type": "single",
       "status": "completed",
-      "episodeCurrent": "Hoàn Tất (10/10)",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        },
+        {
+          "name": "Gia Đình",
+          "slug": "gia-dinh"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
+        }
+      ]
+    },
+    {
+      "id": "a-league-of-their-own-1992-8c36c2fa",
+      "source": "phimapi",
+      "slug": "giai-bong-chay-nu",
+      "name": "Giải Bóng Chày Nữ",
+      "originName": "A League Of Their Own",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261113/giai-bong-chay-nu-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261113/giai-bong-chay-nu-thumb.webp",
+      "year": 1992,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
+        }
+      ]
+    },
+    {
+      "id": "a-brighter-summer-day-1991-e0f207a8",
+      "source": "phimapi",
+      "slug": "mot-ngay-he-tuoi-sang-hon",
+      "name": "Một Ngày Hè Tươi Sáng Hơn",
+      "originName": "A Brighter Summer Day",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261112/mot-ngay-he-tuoi-sang-hon-poster-3.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261112/mot-ngay-he-tuoi-sang-hon-thumb-2.webp",
+      "year": 1991,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
       "categories": [
         {
           "name": "Hình Sự",
@@ -26,37 +100,8 @@
           "slug": "chinh-kich"
         },
         {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "eastsiders-season-4-2019-9ac0873d",
-      "source": "phimapi",
-      "slug": "chuyen-ngoai-tinh-phan-4",
-      "name": "Chuyện Ngoại Tình (Phần 4)",
-      "originName": "Eastsiders (Season 4)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261111/chuyen-ngoai-tinh-phan-4-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261111/chuyen-ngoai-tinh-phan-4-thumb.webp",
-      "year": 2019,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (6/6)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
+          "name": "Tình Cảm",
+          "slug": "tinh-cam"
         },
         {
           "name": "Tâm Lý",
@@ -65,53 +110,20 @@
       ],
       "countries": [
         {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
+          "name": "Đài Loan",
+          "slug": "dai-loan"
         }
       ]
     },
     {
-      "id": "danny-go-season-1-2019-c6e8d0a5",
+      "id": "force-10-from-navarone-1978-21dd4f70",
       "source": "phimapi",
-      "slug": "danny-go-phan-1",
-      "name": "Danny Go! (Phần 1)",
-      "originName": "Danny Go! (Season 1)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20260831/danny-go-phan-1-poster.webp",
-      "thumbUrl": "https://phimimg.com/upload/vod/20260406-1/9ec2a74b05058fb3980e7f0419585bae.jpg",
-      "year": 2019,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (5/5)",
-      "categories": [
-        {
-          "name": "Trẻ Em",
-          "slug": "tre-em"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "a-dog-s-way-home-2019-687132c5",
-      "source": "phimapi",
-      "slug": "duong-ve-nha-cua-cun-con",
-      "name": "Đường Về Nhà Của Cún Con",
-      "originName": "A Dog's Way Home",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261110/duong-ve-nha-cua-cun-con-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261110/duong-ve-nha-cua-cun-con-thumb.webp",
-      "year": 2019,
+      "slug": "biet-doi-10-thanh-navarone",
+      "name": "Biệt Đội 10 Thành Navarone",
+      "originName": "Force 10 From Navarone",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261119/biet-doi-10-thanh-navarone-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261119/biet-doi-10-thanh-navarone-thumb.webp",
+      "year": 1978,
       "type": "single",
       "status": "completed",
       "episodeCurrent": "Full",
@@ -125,8 +137,8 @@
           "slug": "phieu-luu"
         },
         {
-          "name": "Gia Đình",
-          "slug": "gia-dinh"
+          "name": "Chiến Tranh",
+          "slug": "chien-tranh"
         },
         {
           "name": "Tâm Lý",
@@ -135,684 +147,12 @@
       ],
       "countries": [
         {
-          "name": "Trung Quốc",
-          "slug": "trung-quoc"
+          "name": "Anh",
+          "slug": "anh"
         },
         {
           "name": "Âu Mỹ",
           "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "plai-chawak-2019-840d7576",
-      "source": "phimapi",
-      "slug": "gia-vi-tinh-yeu",
-      "name": "Gia Vị Tình Yêu",
-      "originName": "Plai Chawak",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261201/gia-vi-tinh-yeu-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261201/gia-vi-tinh-yeu-thumb.webp",
-      "year": 2019,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (24/24)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Thái Lan",
-          "slug": "thai-lan"
-        }
-      ]
-    },
-    {
-      "id": "power-season-6-2019-8f081542",
-      "source": "phimapi",
-      "slug": "quyen-luc-phan-6",
-      "name": "Quyền Lực (Phần 6)",
-      "originName": "Power (Season 6)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-phan-6-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-phan-6-thumb.webp",
-      "year": 2019,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (15/15)",
-      "categories": [
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "my-first-first-love-2019-d7238584",
-      "source": "phimapi",
-      "slug": "rung-dong-dau-doi",
-      "name": "Rung Động Đầu Đời",
-      "originName": "My First First Love",
-      "posterUrl": "https://phimimg.com/upload/vod/20250103-1/0a4725f77c1a0140d10aa3cb0f69ab39.jpg",
-      "thumbUrl": "https://phimimg.com/upload/vod/20250103-1/ab7712d2b5d0b427849b45635814c043.jpg",
-      "year": 2019,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (14/14)",
-      "categories": [
-        {
-          "name": "Tình Cảm",
-          "slug": "tinh-cam"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Hàn Quốc",
-          "slug": "han-quoc"
-        }
-      ]
-    },
-    {
-      "id": "coureur-2019-7dc9a52f",
-      "source": "phimapi",
-      "slug": "tay-dua-xe-dap",
-      "name": "Tay Đua Xe Đạp",
-      "originName": "Coureur",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261118/tay-dua-xe-dap-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261118/tay-dua-xe-dap-thumb.webp",
-      "year": 2019,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Bỉ",
-          "slug": "bi"
-        },
-        {
-          "name": "Ý",
-          "slug": "y"
-        }
-      ]
-    },
-    {
-      "id": "my-strange-hero-2018-36f2e659",
-      "source": "phimapi",
-      "slug": "bok-soo-tro-ve",
-      "name": "Bok Soo Trở Về",
-      "originName": "My Strange Hero",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261122/bok-soo-tro-ve-poster.webp",
-      "thumbUrl": "https://phimimg.com/upload/vod/20231207-1/dcca89ceb930d565a6e6f7e3aabd1733.jpg",
-      "year": 2018,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (16/16)",
-      "categories": [
-        {
-          "name": "Tình Cảm",
-          "slug": "tinh-cam"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Hàn Quốc",
-          "slug": "han-quoc"
-        }
-      ]
-    },
-    {
-      "id": "power-season-5-2018-5e416546",
-      "source": "phimapi",
-      "slug": "quyen-luc-phan-5",
-      "name": "Quyền Lực (Phần 5)",
-      "originName": "Power (Season 5)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-phan-5-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-phan-5-thumb.webp",
-      "year": 2018,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (10/10)",
-      "categories": [
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "another-world-2018-acb1d86f",
-      "source": "phimapi",
-      "slug": "the-gioi-khac",
-      "name": "Thế Giới Khác",
-      "originName": "Another World",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261107/the-gioi-khac-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261107/the-gioi-khac-thumb.webp",
-      "year": 2018,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "eastsiders-season-3-2017-60e140a6",
-      "source": "phimapi",
-      "slug": "chuyen-ngoai-tinh-phan-3",
-      "name": "Chuyện Ngoại Tình (Phần 3)",
-      "originName": "Eastsiders (Season 3)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261111/chuyen-ngoai-tinh-phan-3-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261111/chuyen-ngoai-tinh-phan-3-thumb.webp",
-      "year": 2017,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (6/6)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "colossal-2017-56645650",
-      "source": "phimapi",
-      "slug": "co-gai-va-ga-khong-lo",
-      "name": "Cô Gái Và Gã Khổng Lồ",
-      "originName": "Colossal",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261108/co-gai-va-ga-khong-lo-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261108/co-gai-va-ga-khong-lo-thumb.webp",
-      "year": 2017,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Viễn Tưởng",
-          "slug": "vien-tuong"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Canada",
-          "slug": "canada"
-        },
-        {
-          "name": "Hàn Quốc",
-          "slug": "han-quoc"
-        },
-        {
-          "name": "Tây Ban Nha",
-          "slug": "tay-ban-nha"
-        },
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "yowamushi-pedal-season-3-2017-606a8034",
-      "source": "phimapi",
-      "slug": "cua-ro-trung-hoc-phan-3",
-      "name": "Cua-rơ Trung Học (Phần 3)",
-      "originName": "Yowamushi Pedal (Season 3)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261113/cua-ro-trung-hoc-phan-3-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261113/cua-ro-trung-hoc-phan-3-thumb.webp",
-      "year": 2017,
-      "type": "anime",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (25/25)",
-      "categories": [
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Hoạt Hình",
-          "slug": "hoat-hinh"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
-        }
-      ]
-    },
-    {
-      "id": "kein-herz-fur-inder-keep-2017-66dee997",
-      "source": "phimapi",
-      "slug": "hay-binh-tinh-va-nau-ca-ri",
-      "name": "Hãy Bình Tĩnh Và Nấu Cà Ri",
-      "originName": "Kein Herz für Inder / Keep Calm And Curry On",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261106/hay-binh-tinh-va-nau-ca-ri-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261106/hay-binh-tinh-va-nau-ca-ri-thumb.webp",
-      "year": 2017,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "TV Shows",
-          "slug": "tv-shows"
-        },
-        {
-          "name": "Gia Đình",
-          "slug": "gia-dinh"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Đức",
-          "slug": "duc"
-        }
-      ]
-    },
-    {
-      "id": "power-season-4-2017-95a8ca98",
-      "source": "phimapi",
-      "slug": "quyen-luc-phan-4",
-      "name": "Quyền Lực (Phần 4)",
-      "originName": "Power (Season 4)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-phan-4-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-phan-4-thumb.webp",
-      "year": 2017,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (10/10)",
-      "categories": [
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "power-season-3-2016-dc223c4e",
-      "source": "phimapi",
-      "slug": "quyen-luc-phan-3",
-      "name": "Quyền Lực (Phần 3)",
-      "originName": "Power (Season 3)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-phan-3-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-phan-3-thumb.webp",
-      "year": 2016,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (10/10)",
-      "categories": [
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "me-before-you-2016-476c6141",
-      "source": "phimapi",
-      "slug": "truoc-ngay-em-den",
-      "name": "Trước Ngày Em Đến",
-      "originName": "Me Before You",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261106/truoc-ngay-em-den-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261106/truoc-ngay-em-den-thumb.webp",
-      "year": 2016,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tình Cảm",
-          "slug": "tinh-cam"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "goodnight-mommy-2015-383efc7a",
-      "source": "phimapi",
-      "slug": "chuc-me-ngu-ngon",
-      "name": "Chúc Mẹ Ngủ Ngon",
-      "originName": "Goodnight Mommy",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261107/chuc-me-ngu-ngon-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261107/chuc-me-ngu-ngon-thumb.webp",
-      "year": 2015,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Kinh Dị",
-          "slug": "kinh-di"
-        },
-        {
-          "name": "Bí Ẩn",
-          "slug": "bi-an"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Áo",
-          "slug": "ao"
-        }
-      ]
-    },
-    {
-      "id": "eastsiders-season-2-2015-d896f83c",
-      "source": "phimapi",
-      "slug": "chuyen-ngoai-tinh-phan-2",
-      "name": "Chuyện Ngoại Tình (Phần 2)",
-      "originName": "Eastsiders (Season 2)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261111/chuyen-ngoai-tinh-phan-2-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261111/chuyen-ngoai-tinh-phan-2-thumb.webp",
-      "year": 2015,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (6/6)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "mask-the-mask-2015-f1d8e5e7",
-      "source": "phimapi",
-      "slug": "mat-na-2015",
-      "name": "Mặt Nạ",
-      "originName": "Mask / The Mask",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261122/mat-na-2015-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261122/mat-na-2015-thumb.webp",
-      "year": 2015,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (20/20)",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Hàn Quốc",
-          "slug": "han-quoc"
-        }
-      ]
-    },
-    {
-      "id": "power-season-2-2015-5d341dd9",
-      "source": "phimapi",
-      "slug": "quyen-luc-phan-2",
-      "name": "Quyền Lực (Phần 2)",
-      "originName": "Power (Season 2)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-phan-2-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261111/quyen-luc-phan-2-thumb.webp",
-      "year": 2015,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (10/10)",
-      "categories": [
-        {
-          "name": "Hình Sự",
-          "slug": "hinh-su"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "high-society-2015-68984592",
-      "source": "phimapi",
-      "slug": "xa-hoi-thuong-luu-gioi-thuong-luu",
-      "name": "Xã Hội Thượng Lưu / Giới Thượng Lưu",
-      "originName": "High Society",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261118/xa-hoi-thuong-luu-gioi-thuong-luu-poster.webp",
-      "thumbUrl": "https://phimimg.com/upload/vod/20250224-1/0aa3d808b924df01ab043bafe4aac934.jpg",
-      "year": 2015,
-      "type": "series",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (16/16)",
-      "categories": [
-        {
-          "name": "Tình Cảm",
-          "slug": "tinh-cam"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Hàn Quốc",
-          "slug": "han-quoc"
-        }
-      ]
-    },
-    {
-      "id": "yowamushi-pedal-season-2-2014-a9a1be62",
-      "source": "phimapi",
-      "slug": "cua-ro-trung-hoc-phan-2",
-      "name": "Cua-rơ Trung Học (Phần 2)",
-      "originName": "Yowamushi Pedal (Season 2)",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261113/cua-ro-trung-hoc-phan-2-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261113/cua-ro-trung-hoc-phan-2-thumb.webp",
-      "year": 2014,
-      "type": "anime",
-      "status": "completed",
-      "episodeCurrent": "Hoàn Tất (24/24)",
-      "categories": [
-        {
-          "name": "Hài Hước",
-          "slug": "hai-huoc"
-        },
-        {
-          "name": "Hoạt Hình",
-          "slug": "hoat-hinh"
-        },
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
         }
       ]
     }

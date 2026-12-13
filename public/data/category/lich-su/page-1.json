@@ -5,13 +5,50 @@
   "totalPages": 1,
   "items": [
     {
-      "id": "the-ghost-and-the-gun-2026-e988874c",
+      "id": "pressure-2026-0b80086c",
       "source": "phimapi",
-      "slug": "bong-ma-va-khau-sung",
-      "name": "Bóng Ma Và Khẩu Súng",
-      "originName": "The Ghost And The Gun",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261128/bong-ma-va-khau-sung-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261128/bong-ma-va-khau-sung-thumb.webp",
+      "slug": "ap-luc",
+      "name": "Áp Lực",
+      "originName": "Pressure",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/ap-luc-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/ap-luc-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        },
+        {
+          "name": "Lịch Sử",
+          "slug": "lich-su"
+        },
+        {
+          "name": "Chiến Tranh",
+          "slug": "chien-tranh"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Anh",
+          "slug": "anh"
+        },
+        {
+          "name": "Pháp",
+          "slug": "phap"
+        }
+      ]
+    },
+    {
+      "id": "the-ghost-and-the-gun-2026-13b77143",
+      "source": "phimapi",
+      "slug": "the-ghost-and-the-gun",
+      "name": "Bóng Ma Và Khẩu Súng",
+      "originName": "The Ghost and the Gun",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/the-ghost-and-the-gun-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/the-ghost-and-the-gun-thumb.webp",
       "year": 2026,
       "type": "single",
       "status": "completed",
@@ -36,12 +73,94 @@
       ],
       "countries": [
         {
+          "name": "Singapore",
+          "slug": "singapore"
+        },
+        {
           "name": "Indonesia",
           "slug": "indonesia"
         },
         {
+          "name": "Canada",
+          "slug": "canada"
+        },
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        },
+        {
           "name": "Bangladesh",
           "slug": "bangladesh"
+        }
+      ]
+    },
+    {
+      "id": "tantara-2026-fb814352",
+      "source": "phimapi",
+      "slug": "tantara",
+      "name": "Tantara: Chậm Mà Mãnh Liệt",
+      "originName": "Tantara",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261212/tantara-poster-2.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261212/tantara-thumb-2.webp",
+      "year": 2026,
+      "type": "series",
+      "status": "ongoing",
+      "episodeCurrent": "Hoàn Tất (8/8)",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Âm Nhạc",
+          "slug": "am-nhac"
+        },
+        {
+          "name": "Lịch Sử",
+          "slug": "lich-su"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Hàn Quốc",
+          "slug": "han-quoc"
+        }
+      ]
+    },
+    {
+      "id": "tenzing-2026-f9fb6b53",
+      "source": "phimapi",
+      "slug": "tenzing-vuon-toi-dinh-everest",
+      "name": "Tenzing: Vươn Tới Đỉnh Everest",
+      "originName": "Tenzing",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/tenzing-vuon-toi-dinh-everest-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/tenzing-vuon-toi-dinh-everest-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Lịch Sử",
+          "slug": "lich-su"
+        },
+        {
+          "name": "Phiêu Lưu",
+          "slug": "phieu-luu"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Úc",
+          "slug": "uc"
+        },
+        {
+          "name": "Mỹ",
+          "slug": "my"
         }
       ]
     },
@@ -76,6 +195,47 @@
         }
       ],
       "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        }
+      ]
+    },
+    {
+      "id": "the-uprising-2026-56169f37",
+      "source": "phimapi",
+      "slug": "tro-tan-vung-len",
+      "name": "Tro Tàn Vùng Lên",
+      "originName": "The Uprising",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/tro-tan-vung-len-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/tro-tan-vung-len-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Lịch Sử",
+          "slug": "lich-su"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Đức",
+          "slug": "duc"
+        },
+        {
+          "name": "Anh",
+          "slug": "anh"
+        },
         {
           "name": "Mỹ",
           "slug": "my"

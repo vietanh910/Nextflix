@@ -34,17 +34,17 @@
       ]
     },
     {
-      "id": "breeder-2026-26bcb08c",
+      "id": "hokum-2026-e2c7fbf5",
       "source": "phimapi",
-      "slug": "breeder",
-      "name": "Breeder",
-      "originName": "Breeder",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261205/breeder-poster-2.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261205/breeder-thumb-2.webp",
+      "slug": "ba-tron",
+      "name": "Ba Trợn",
+      "originName": "Hokum",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/ba-tron-poster-2.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/ba-tron-thumb-2.webp",
       "year": 2026,
       "type": "single",
       "status": "completed",
-      "episodeCurrent": "Hoàn Tất (1/1)",
+      "episodeCurrent": "Full",
       "categories": [
         {
           "name": "Kinh Dị",
@@ -57,12 +57,90 @@
       ],
       "countries": [
         {
+          "name": "Ireland",
+          "slug": "ireland"
+        },
+        {
+          "name": "Ả rập Thống nhất",
+          "slug": "a-rap-thong-nhat"
+        },
+        {
           "name": "Mỹ",
           "slug": "my"
         },
         {
-          "name": "Canada",
-          "slug": "canada"
+          "name": "Hồng Kông",
+          "slug": "hong-kong"
+        }
+      ]
+    },
+    {
+      "id": "buddy-2026-cc7c2fe1",
+      "source": "phimapi",
+      "slug": "buddy",
+      "name": "Buddy: Sát Nhân Kỳ Lân",
+      "originName": "Buddy",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/buddy-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/buddy-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        },
+        {
+          "name": "Israel",
+          "slug": "israel"
+        }
+      ]
+    },
+    {
+      "id": "whalefall-2026-5a25e044",
+      "source": "phimapi",
+      "slug": "ca-voi-nuot-chung",
+      "name": "Cá Voi Nuốt Chửng",
+      "originName": "Whalefall",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261018/ca-voi-nuot-chung-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261018/ca-voi-nuot-chung-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        },
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my"
         }
       ]
     },
@@ -104,43 +182,6 @@
       ]
     },
     {
-      "id": "a-story-of-derry-2026-af90da88",
-      "source": "phimapi",
-      "slug": "cau-chuyen-ve-derry",
-      "name": "Câu Chuyện Về Derry",
-      "originName": "A Story of Derry",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261109/cau-chuyen-ve-derry-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261109/cau-chuyen-ve-derry-thumb.webp",
-      "year": 2026,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Chính Kịch",
-          "slug": "chinh-kich"
-        },
-        {
-          "name": "Kinh Dị",
-          "slug": "kinh-di"
-        },
-        {
-          "name": "Bí Ẩn",
-          "slug": "bi-an"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
-        }
-      ]
-    },
-    {
       "id": "clayface-2026-35db5102",
       "source": "phimapi",
       "slug": "clayface",
@@ -168,6 +209,39 @@
         {
           "name": "Viễn Tưởng",
           "slug": "vien-tuong"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        }
+      ]
+    },
+    {
+      "id": "the-bride-2026-de3106aa",
+      "source": "phimapi",
+      "slug": "co-dau",
+      "name": "Cô Dâu!",
+      "originName": "The Bride!",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/co-dau-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/co-dau-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
         }
       ],
       "countries": [
@@ -211,13 +285,13 @@
       ]
     },
     {
-      "id": "the-shrine-2026-474c6ef2",
+      "id": "unholy-night-2026-7a0b31e0",
       "source": "phimapi",
-      "slug": "den-la-sat",
-      "name": "Đền La Sát",
-      "originName": "The Shrine",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261109/den-la-sat-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261109/den-la-sat-thumb.webp",
+      "slug": "unholy-night",
+      "name": "Đêm Giáng Sinh Ma Quái",
+      "originName": "Unholy Night",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261212/unholy-night-poster-3.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261212/unholy-night-thumb-3.webp",
       "year": 2026,
       "type": "single",
       "status": "completed",
@@ -228,22 +302,14 @@
           "slug": "kinh-di"
         },
         {
-          "name": "Bí Ẩn",
-          "slug": "bi-an"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
         }
       ],
       "countries": [
         {
-          "name": "Hàn Quốc",
-          "slug": "han-quoc"
-        },
-        {
-          "name": "Nhật Bản",
-          "slug": "nhat-ban"
+          "name": "Canada",
+          "slug": "canada"
         }
       ]
     },
@@ -277,6 +343,113 @@
         {
           "name": "Hàn Quốc",
           "slug": "han-quoc"
+        }
+      ]
+    },
+    {
+      "id": "breeder-2026-26bcb08c",
+      "source": "phimapi",
+      "slug": "breeder",
+      "name": "Kẻ Nhân Giống",
+      "originName": "Breeder",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/breeder-poster-2.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/breeder-thumb-2.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        },
+        {
+          "name": "Canada",
+          "slug": "canada"
+        }
+      ]
+    },
+    {
+      "id": "apocalypse-z-new-world-2026-7fa1aec9",
+      "source": "phimapi",
+      "slug": "khai-huyen-z-the-gioi-moi",
+      "name": "Khải Huyền Z: Thế Giới Mới",
+      "originName": "Apocalypse Z: New World",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/khai-huyen-z-the-gioi-moi-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/khai-huyen-z-the-gioi-moi-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        },
+        {
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Tây Ban Nha",
+          "slug": "tay-ban-nha"
+        }
+      ]
+    },
+    {
+      "id": "cold-storage-2026-fef795c2",
+      "source": "phimapi",
+      "slug": "kho-lanh-chet-choc",
+      "name": "Kho Lạnh Chết Chóc",
+      "originName": "Cold Storage",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/kho-lanh-chet-choc-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/kho-lanh-chet-choc-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
+        },
+        {
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Anh",
+          "slug": "anh"
+        },
+        {
+          "name": "Mỹ",
+          "slug": "my"
         }
       ]
     },
@@ -351,6 +524,117 @@
       ]
     },
     {
+      "id": "crawlers-2026-750d183b",
+      "source": "phimapi",
+      "slug": "crawlers-2026",
+      "name": "Sinh Vật Bóng Đêm",
+      "originName": "Crawlers",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/crawlers-2026-poster-4.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/crawlers-2026-thumb-4.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        }
+      ]
+    },
+    {
+      "id": "the-night-driver-2026-5707176a",
+      "source": "phimapi",
+      "slug": "the-night-driver",
+      "name": "Tài Xế Đêm",
+      "originName": "The Night Driver",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261212/the-night-driver-poster-3.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261212/the-night-driver-thumb-3.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        },
+        {
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        }
+      ]
+    },
+    {
+      "id": "deep-water-2026-858dbbd6",
+      "source": "phimapi",
+      "slug": "vung-bien-chet-choc",
+      "name": "Vùng Biển Chết Chóc",
+      "originName": "Deep Water",
+      "posterUrl": "https://phimimg.com/uploads/movies/20261213/vung-bien-chet-choc-poster.webp",
+      "thumbUrl": "https://phimimg.com/uploads/movies/20261213/vung-bien-chet-choc-thumb.webp",
+      "year": 2026,
+      "type": "single",
+      "status": "completed",
+      "episodeCurrent": "Full",
+      "categories": [
+        {
+          "name": "Kinh Dị",
+          "slug": "kinh-di"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        },
+        {
+          "name": "Phiêu Lưu",
+          "slug": "phieu-luu"
+        }
+      ],
+      "countries": [
+        {
+          "name": "Mỹ",
+          "slug": "my"
+        },
+        {
+          "name": "Tây Ban Nha",
+          "slug": "tay-ban-nha"
+        },
+        {
+          "name": "Úc",
+          "slug": "uc"
+        },
+        {
+          "name": "Trung Quốc",
+          "slug": "trung-quoc"
+        },
+        {
+          "name": "Ukraine",
+          "slug": "ukraine"
+        }
+      ]
+    },
+    {
       "id": "the-bride-2025-e5c0adf5",
       "source": "phimapi",
       "slug": "co-dau-ma",
@@ -379,39 +663,6 @@
         {
           "name": "Việt Nam",
           "slug": "viet-nam"
-        }
-      ]
-    },
-    {
-      "id": "final-destination-bloodl-2025-f66ad9e7",
-      "source": "phimapi",
-      "slug": "luoi-hai-tu-than-huyet-thong",
-      "name": "Lưỡi Hái Tử Thần: Huyết thống",
-      "originName": "Final Destination Bloodlines",
-      "posterUrl": "https://phimimg.com/upload/vod/20250519-1/a2d2f2834b4b34f20b0c3bb7e26a9e73.jpg",
-      "thumbUrl": "https://phimimg.com/upload/vod/20250519-1/872f6d309a41198178ccfa786a09b23f.jpg",
-      "year": 2025,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Kinh Dị",
-          "slug": "kinh-di"
-        },
-        {
-          "name": "Bí Ẩn",
-          "slug": "bi-an"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Âu Mỹ",
-          "slug": "au-my"
         }
       ]
     },
@@ -597,39 +848,6 @@
         {
           "name": "Âu Mỹ",
           "slug": "au-my"
-        }
-      ]
-    },
-    {
-      "id": "goodnight-mommy-2015-383efc7a",
-      "source": "phimapi",
-      "slug": "chuc-me-ngu-ngon",
-      "name": "Chúc Mẹ Ngủ Ngon",
-      "originName": "Goodnight Mommy",
-      "posterUrl": "https://phimimg.com/uploads/movies/20261107/chuc-me-ngu-ngon-poster.webp",
-      "thumbUrl": "https://phimimg.com/uploads/movies/20261107/chuc-me-ngu-ngon-thumb.webp",
-      "year": 2015,
-      "type": "single",
-      "status": "completed",
-      "episodeCurrent": "Full",
-      "categories": [
-        {
-          "name": "Kinh Dị",
-          "slug": "kinh-di"
-        },
-        {
-          "name": "Bí Ẩn",
-          "slug": "bi-an"
-        },
-        {
-          "name": "Tâm Lý",
-          "slug": "tam-ly"
-        }
-      ],
-      "countries": [
-        {
-          "name": "Áo",
-          "slug": "ao"
         }
       ]
     }

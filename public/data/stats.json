@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-06T11:16:20.521Z",
+  "updatedAt": "2026-12-13T16:56:05.544Z",
   "totalMovies": 480,
   "bySource": {
     "phimapi": 480
   },
   "byType": {
-    "series": 226,
-    "single": 108,
-    "anime": 129,
+    "series": 202,
+    "single": 134,
+    "anime": 127,
     "tvshow": 17
   },
   "byStatus": {
-    "completed": 299,
-    "ongoing": 181
+    "completed": 305,
+    "ongoing": 175
   },
   "byCategory": [
     {
       "slug": "tam-ly",
       "name": "Tâm Lý",
-      "count": 352
+      "count": 316
     },
     {
       "slug": "chinh-kich",
       "name": "Chính Kịch",
-      "count": 321
+      "count": 300
     },
     {
       "slug": "hai-huoc",
@@ -31,49 +31,54 @@
       "count": 120
     },
     {
-      "slug": "vien-tuong",
-      "name": "Viễn Tưởng",
-      "count": 102
-    },
-    {
       "slug": "hanh-dong",
       "name": "Hành Động",
-      "count": 99
+      "count": 109
     },
     {
-      "slug": "phieu-luu",
-      "name": "Phiêu Lưu",
-      "count": 96
-    },
-    {
-      "slug": "hoat-hinh",
-      "name": "Hoạt Hình",
-      "count": 91
+      "slug": "vien-tuong",
+      "name": "Viễn Tưởng",
+      "count": 109
     },
     {
       "slug": "khoa-hoc",
       "name": "Khoa Học",
-      "count": 88
+      "count": 94
+    },
+    {
+      "slug": "phieu-luu",
+      "name": "Phiêu Lưu",
+      "count": 93
+    },
+    {
+      "slug": "hoat-hinh",
+      "name": "Hoạt Hình",
+      "count": 89
     },
     {
       "slug": "hinh-su",
       "name": "Hình Sự",
-      "count": 72
+      "count": 70
     },
     {
       "slug": "bi-an",
       "name": "Bí Ẩn",
-      "count": 59
+      "count": 50
     },
     {
       "slug": "tinh-cam",
       "name": "Tình Cảm",
-      "count": 55
+      "count": 49
+    },
+    {
+      "slug": "kinh-di",
+      "name": "Kinh Dị",
+      "count": 24
     },
     {
       "slug": "gia-dinh",
       "name": "Gia Đình",
-      "count": 21
+      "count": 22
     },
     {
       "slug": "tai-lieu",
@@ -81,14 +86,9 @@
       "count": 21
     },
     {
-      "slug": "kinh-di",
-      "name": "Kinh Dị",
-      "count": 18
-    },
-    {
       "slug": "co-trang",
       "name": "Cổ Trang",
-      "count": 14
+      "count": 12
     },
     {
       "slug": "tre-em",
@@ -96,13 +96,23 @@
       "count": 12
     },
     {
-      "slug": "am-nhac",
-      "name": "Âm Nhạc",
+      "slug": "lich-su",
+      "name": "Lịch Sử",
       "count": 6
     },
     {
       "slug": "chien-tranh",
       "name": "Chiến Tranh",
+      "count": 6
+    },
+    {
+      "slug": "am-nhac",
+      "name": "Âm Nhạc",
+      "count": 6
+    },
+    {
+      "slug": "tv-shows",
+      "name": "TV Shows",
       "count": 4
     },
     {
@@ -111,19 +121,39 @@
       "count": 3
     },
     {
-      "slug": "than-thoai",
-      "name": "Thần Thoại",
-      "count": 3
+      "slug": "khac",
+      "name": "Khac",
+      "count": 2
     },
     {
-      "slug": "lich-su",
-      "name": "Lịch Sử",
+      "slug": "than-thoai",
+      "name": "Thần Thoại",
       "count": 2
+    },
+    {
+      "slug": "79759f0df30d13932fbd36e468db94f9",
+      "name": "79759f0df30d13932fbd36e468db94f9",
+      "count": 1
+    },
+    {
+      "slug": "11bf7e815a3e44045e9fa63872b786c1",
+      "name": "11bf7e815a3e44045e9fa63872b786c1",
+      "count": 1
+    },
+    {
+      "slug": "6bf85dc281995af567e44a2101b22e37",
+      "name": "6bf85dc281995af567e44a2101b22e37",
+      "count": 1
+    },
+    {
+      "slug": "d9c89a18a2f73e4a23a8015e41ae7311",
+      "name": "d9c89a18a2f73e4a23a8015e41ae7311",
+      "count": 1
     },
     {
       "slug": "war-politics",
       "name": "War & Politics",
-      "count": 2
+      "count": 1
     },
     {
       "slug": "talk",
@@ -136,23 +166,13 @@
       "count": 1
     },
     {
+      "slug": "gay-can",
+      "name": "Gây Cấn",
+      "count": 1
+    },
+    {
       "slug": "gia-tuong",
       "name": "Giả Tượng",
-      "count": 1
-    },
-    {
-      "slug": "khac",
-      "name": "Khac",
-      "count": 1
-    },
-    {
-      "slug": "tv-shows",
-      "name": "TV Shows",
-      "count": 1
-    },
-    {
-      "slug": "mien-tay",
-      "name": "Miền Tây",
       "count": 1
     }
   ]
